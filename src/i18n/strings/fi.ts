@@ -46,7 +46,7 @@ export const fi: UiStrings = {
     countries: 'Maat',
     faq: 'UKK',
     language: 'Kieli',
-    github: 'Näytä GitHubissa',
+    github: 'Anna tähti GitHubissa',
     menu: 'Valikko'
   },
   hero: {

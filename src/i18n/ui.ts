@@ -208,7 +208,7 @@ const en: UiStrings = {
     countries: 'Countries',
     faq: 'FAQ',
     language: 'Language',
-    github: 'View on GitHub',
+    github: 'Star on GitHub',
     menu: 'Menu'
   },
   hero: {

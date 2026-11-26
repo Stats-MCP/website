@@ -46,7 +46,7 @@ export const isl: UiStrings = {
     countries: 'Lönd',
     faq: 'Spurningar og svör',
     language: 'Tungumál',
-    github: 'Skoða á GitHub',
+    github: 'Gefðu stjörnu á GitHub',
     menu: 'Valmynd'
   },
   hero: {

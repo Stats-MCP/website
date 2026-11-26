@@ -46,7 +46,7 @@ export const da: UiStrings = {
     countries: 'Lande',
     faq: 'Spørgsmål',
     language: 'Sprog',
-    github: 'Se på GitHub',
+    github: 'Giv en stjerne på GitHub',
     menu: 'Menu'
   },
   hero: {

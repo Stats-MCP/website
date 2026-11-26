@@ -46,7 +46,7 @@ export const sl: UiStrings = {
     countries: 'Države',
     faq: 'Vprašanja',
     language: 'Jezik',
-    github: 'Ogled na GitHubu',
+    github: 'Dodajte zvezdico na GitHubu',
     menu: 'Meni'
   },
   hero: {

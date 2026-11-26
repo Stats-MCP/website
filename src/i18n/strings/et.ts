@@ -46,7 +46,7 @@ export const et: UiStrings = {
     countries: 'Riigid',
     faq: 'KKK',
     language: 'Keel',
-    github: 'Vaata GitHubis',
+    github: 'Anna GitHubis täht',
     menu: 'Menüü'
   },
   hero: {

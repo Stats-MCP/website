@@ -46,7 +46,7 @@ export const fo: UiStrings = {
     countries: 'Lond',
     faq: 'Spurningar',
     language: 'Mál',
-    github: 'Sí á GitHub',
+    github: 'Gev eina stjørnu á GitHub',
     menu: 'Valmynd'
   },
   hero: {

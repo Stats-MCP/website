@@ -46,7 +46,7 @@ export const de: UiStrings = {
     countries: 'Länder',
     faq: 'FAQ',
     language: 'Sprache',
-    github: 'Auf GitHub ansehen',
+    github: 'Auf GitHub einen Stern geben',
     menu: 'Menü'
   },
   hero: {
