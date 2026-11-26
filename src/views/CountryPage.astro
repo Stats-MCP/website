@@ -53,12 +53,11 @@ const sources = String(liveCountries.length);
     locale={locale}
     countries={countries}
     selected={country}
-    restore={false}
     title={title}
     lead={lead}
   />
   <HowItWorks locale={locale} />
-  <Connect locale={locale} countries={countries} selected={country} restore={false} />
+  <Connect locale={locale} countries={countries} selected={country} />
   <p class="all">
     <a href={localePath(locale, 'countries/')}>
       {fill(page.seeAll, { count: sources })}

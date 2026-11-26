@@ -3,7 +3,6 @@ import CopyButton from '@/components/ui/CopyButton.astro';
 import Flag from '@/components/ui/Flag.astro';
 import LinkButton from '@/components/ui/LinkButton.astro';
 import Sparkline from '@/components/ui/Sparkline.astro';
-import TabPanel from '@/components/ui/TabPanel.astro';
 import Tabs from '@/components/ui/Tabs.astro';
 import { endpoint, statusKey, type Country } from '@/data/countries';
 import { repoUrl } from '@/data/site';
@@ -19,19 +18,20 @@ interface Props {
   locale: Locale;
   countries: Country[];
   selected: Country;
-  /** False on a country page, where the page's country must win over a stored choice. */
-  restore?: boolean;
   title: string;
   lead: string;
 }
 
-const { locale, countries, selected, restore = true, title, lead } = Astro.props;
+const { locale, countries, selected: country, title, lead } = Astro.props;
 const t = ui[locale];
-const live = countries.filter((country) => country.status === 'live');
+const live = countries.filter((item) => item.status === 'live');
 const coverage = byName(live, locale)
-  .map((country) => localized(country.name, locale))
+  .map((item) => localized(item.name, locale))
   .join(' · ');
-const tabs = countryTabItems(countries, locale, { compact: true });
+const tabs = countryTabItems(countries, locale, {
+  compact: true,
+  href: (item) => localePath(locale, `${item.slug}/`)
+});
 const toolNames = t.howItWorks.steps.map((step) => step.tool);
 const toolCalls = fill(t.figure.toolCalls, { count: String(toolNames.length) });
 const formatValue = (decimals = 1) => {
@@ -55,33 +55,28 @@ const formatValue = (decimals = 1) => {
         idPrefix="hero"
         label={t.hero.countryTabs}
         items={tabs}
-        selected={selected.id}
-        restore={restore}
+        selected={country.id}
         layout="wrap"
       />
-      {
-        countries.map((country) => (
-          <TabPanel group="country" idPrefix="hero" value={country.id} selected={selected.id}>
-            <p class="picked">
-              <Flag code={country.code} />
-              <span>
-                <strong>{localized(country.name, locale)}</strong> · {localized(country.office.fullName, locale)}
-              </span>
-            </p>
-            <div class="endpoint">
-              <span class="mono-label">{t.hero.endpointLabel}</span>
-              <code>{endpoint(country)}</code>
-              <span class:list={['status', statusKey(country)]}>
-                {t.hero.status[statusKey(country)]}
-              </span>
-              {country.status === 'live' && (
-                <CopyButton text={endpoint(country)} label={t.copy.copy} copiedLabel={t.copy.copied} />
-              )}
-            </div>
-            {country.limited && <p class="note">{t.hero.limitedNote}</p>}
-          </TabPanel>
-        ))
-      }
+      <div>
+        <p class="picked">
+          <Flag code={country.code} />
+          <span>
+            <strong>{localized(country.name, locale)}</strong> · {localized(country.office.fullName, locale)}
+          </span>
+        </p>
+        <div class="endpoint">
+          <span class="mono-label">{t.hero.endpointLabel}</span>
+          <code>{endpoint(country)}</code>
+          <span class:list={['status', statusKey(country)]}>
+            {t.hero.status[statusKey(country)]}
+          </span>
+          {country.status === 'live' && (
+            <CopyButton text={endpoint(country)} label={t.copy.copy} copiedLabel={t.copy.copied} />
+          )}
+        </div>
+        {country.limited && <p class="note">{t.hero.limitedNote}</p>}
+      </div>
     </div>
 
     <div class="actions">
@@ -98,71 +93,62 @@ const formatValue = (decimals = 1) => {
 
   <figure class="figure">
     <figcaption class="mono-label">{t.figure.caption}</figcaption>
-    {
-      countries.map((country) => (
-        <TabPanel
-          group="country"
-          idPrefix="hero-figure"
-          value={country.id}
-          selected={selected.id}
-          labelledBy={`tab-hero-${country.id}`}>
-          {country.example ? (
-            <div class="body">
-              <div class="turn">
-                <p class="speaker">{t.figure.you}</p>
-                <p class="question">{localized(country.example.question, locale)}</p>
-              </div>
-              <div class="turn">
-                <p class="speaker">{t.figure.assistant}</p>
-                <div class="tools">
-                  <span class="mono-label">{toolCalls}</span>
-                  <ol aria-label={toolCalls}>
-                    {toolNames.map((tool) => (
-                      <li>
-                        <code>{tool}</code>
-                        <span class="check" aria-hidden="true">✓</span>
-                      </li>
-                    ))}
-                  </ol>
-                </div>
-                <div class="chart">
-                  <p class="mono-label">{localized(country.example.seriesLabel, locale)}</p>
-                  <Sparkline
-                    values={country.example.series.map((point) => point.value)}
-                    formatValue={formatValue(country.example.decimals)}
-                    startLabel={formatPeriod(country.example.series[0]?.period ?? '', locale)}
-                    endLabel={formatPeriod(country.example.series.at(-1)?.period ?? '', locale)}
-                    label={`${localized(country.example.seriesLabel, locale)}: ${country.example.series
-                      .map((point) => `${formatPeriod(point.period, locale)} ${formatValue(country.example?.decimals)(point.value)}`)
-                      .join(', ')}`}
-                  />
-                </div>
-                <p class="answer">
-                  {splitHighlight(keepNumbersTogether(localized(country.example.answer, locale)), keepNumbersTogether(localized(country.example.highlight, locale))).map(
-                    (part) => (part.highlight ? <strong>{part.text}</strong> : part.text)
-                  )}
-                </p>
-                <p class="source">
-                  {t.figure.sourceLabel}{' '}
-                  <a href={country.example.sourceUrl}>
-                    {country.example.source}
-                    <span aria-hidden="true"> ↗</span>
-                  </a>
-                </p>
-              </div>
+    <div>
+      {country.example ? (
+        <div class="body">
+          <div class="turn">
+            <p class="speaker">{t.figure.you}</p>
+            <p class="question">{localized(country.example.question, locale)}</p>
+          </div>
+          <div class="turn">
+            <p class="speaker">{t.figure.assistant}</p>
+            <div class="tools">
+              <span class="mono-label">{toolCalls}</span>
+              <ol aria-label={toolCalls}>
+                {toolNames.map((tool) => (
+                  <li>
+                    <code>{tool}</code>
+                    <span class="check" aria-hidden="true">✓</span>
+                  </li>
+                ))}
+              </ol>
             </div>
-          ) : (
-            <div class="body">
-              <p class="answer">
-                {fill(t.figure.plannedTitle, { country: localized(country.name, locale) })}
-              </p>
-              <p>{fill(t.figure.plannedText, { database: country.database.name })}</p>
-              <a href={repoUrl}>{t.figure.plannedLink}</a>
+            <div class="chart">
+              <p class="mono-label">{localized(country.example.seriesLabel, locale)}</p>
+              <Sparkline
+                values={country.example.series.map((point) => point.value)}
+                formatValue={formatValue(country.example.decimals)}
+                startLabel={formatPeriod(country.example.series[0]?.period ?? '', locale)}
+                endLabel={formatPeriod(country.example.series.at(-1)?.period ?? '', locale)}
+                label={`${localized(country.example.seriesLabel, locale)}: ${country.example.series
+                  .map((point) => `${formatPeriod(point.period, locale)} ${formatValue(country.example?.decimals)(point.value)}`)
+                  .join(', ')}`}
+              />
             </div>
-          )}
-        </TabPanel>
-      ))
-    }
+            <p class="answer">
+              {splitHighlight(keepNumbersTogether(localized(country.example.answer, locale)), keepNumbersTogether(localized(country.example.highlight, locale))).map(
+                (part) => (part.highlight ? <strong>{part.text}</strong> : part.text)
+              )}
+            </p>
+            <p class="source">
+              {t.figure.sourceLabel}{' '}
+              <a href={country.example.sourceUrl}>
+                {country.example.source}
+                <span aria-hidden="true"> ↗</span>
+              </a>
+            </p>
+          </div>
+        </div>
+      ) : (
+        <div class="body">
+          <p class="answer">
+            {fill(t.figure.plannedTitle, { country: localized(country.name, locale) })}
+          </p>
+          <p>{fill(t.figure.plannedText, { database: country.database.name })}</p>
+          <a href={repoUrl}>{t.figure.plannedLink}</a>
+        </div>
+      )}
+    </div>
   </figure>
 </section>
 
@@ -202,7 +188,7 @@ const formatValue = (decimals = 1) => {
     border: 1px solid var(--ink);
     background: var(--surface);
   }
-  .switch :global([role='tablist']) {
+  .switch :global(.tabs) {
     border: 0;
     border-bottom: 1px solid var(--ink);
   }

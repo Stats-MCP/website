@@ -6,6 +6,8 @@ export interface TabItem {
   icon?: string;
   /** Full name when the label is short, for example a country code. */
   title?: string;
+  /** Page of this item; when set, the tab is a link to another page. */
+  href?: string;
 }
 
 interface Props {
@@ -30,32 +32,50 @@ const {
   restore = true,
   layout = 'scroll'
 } = Astro.props;
+const isNav = items.every((item) => item.href);
 ---
 
-<div
-  class:list={['tabs', layout]}
-  role="tablist"
-  aria-label={label}
-  data-tab-restore={String(restore)}>
-  {
-    items.map((item) => (
-      <button
-        type="button"
-        role="tab"
-        id={`tab-${idPrefix}-${item.value}`}
-        aria-controls={`panel-${idPrefix}-${item.value}`}
-        aria-selected={item.value === selected ? 'true' : 'false'}
-        tabindex={item.value === selected ? 0 : -1}
-        data-tab-group={group}
-        data-tab-value={item.value}
-        title={item.title}
-        aria-label={item.title}>
-        {item.icon && <img src={item.icon} alt="" width="20" height="15" />}
-        {item.label}
-      </button>
-    ))
-  }
-</div>
+{
+  isNav ? (
+    <nav class:list={['tabs', layout]} aria-label={label}>
+      {items.map((item) => (
+        <a
+          href={item.href}
+          aria-current={item.value === selected ? 'page' : undefined}
+          title={item.title}
+          aria-label={item.title}>
+          {item.icon && <img src={item.icon} alt="" width="20" height="15" />}
+          {item.label}
+        </a>
+      ))}
+    </nav>
+  ) : (
+    <div
+      class:list={['tabs', layout]}
+      role="tablist"
+      aria-label={label}
+      data-tab-restore={String(restore)}>
+      {
+        items.map((item) => (
+          <button
+            type="button"
+            role="tab"
+            id={`tab-${idPrefix}-${item.value}`}
+            aria-controls={`panel-${idPrefix}-${item.value}`}
+            aria-selected={item.value === selected ? 'true' : 'false'}
+            tabindex={item.value === selected ? 0 : -1}
+            data-tab-group={group}
+            data-tab-value={item.value}
+            title={item.title}
+            aria-label={item.title}>
+            {item.icon && <img src={item.icon} alt="" width="20" height="15" />}
+            {item.label}
+          </button>
+        ))
+      }
+    </div>
+  )
+}
 
 <script>
   import { initTabs } from '@/scripts/tabs';
@@ -70,7 +90,8 @@ const {
     scrollbar-width: thin;
     border: 1px solid var(--ink);
   }
-  button {
+  button,
+  a {
     flex: none;
     white-space: nowrap;
     font: inherit;
@@ -82,11 +103,19 @@ const {
     background: transparent;
     color: var(--ink);
     cursor: pointer;
+    text-decoration: none;
   }
-  button:last-child {
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  button:last-child,
+  a:last-child {
     border-right: 0;
   }
-  button img {
+  button img,
+  a img {
     margin-right: 8px;
     vertical-align: -2px;
     box-shadow: 0 0 0 1px var(--rule);
@@ -95,13 +124,15 @@ const {
     flex-wrap: wrap;
     overflow: hidden;
   }
-  .wrap button {
+  .wrap button,
+  .wrap a {
     flex: 1 0 auto;
     padding: 12px;
     border-bottom: 1px solid var(--ink);
     margin: 0 -1px -1px 0;
   }
-  button[aria-selected='true'] {
+  button[aria-selected='true'],
+  a[aria-current='page'] {
     background: var(--ink);
     color: var(--paper);
     font-weight: 600;

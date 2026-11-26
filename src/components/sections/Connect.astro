@@ -1,22 +1,24 @@
 ---
 import ClientTabs from '@/components/sections/ClientTabs.astro';
 import Section from '@/components/ui/Section.astro';
-import TabPanel from '@/components/ui/TabPanel.astro';
 import Tabs from '@/components/ui/Tabs.astro';
 import { countryTarget } from '@/data/connect-target';
 import type { Country } from '@/data/countries';
 import { type Locale, localized } from '@/i18n/locales';
 import { fill, ui } from '@/i18n/ui';
+import { localePath } from '@/i18n/urls';
 import { countryTabItems } from '@/lib/country-tabs';
 
 interface Props {
   locale: Locale;
   countries: Country[];
   selected: Country;
-  restore?: boolean;
 }
 
-const { locale, countries, selected, restore = true } = Astro.props;
+const { locale, countries, selected } = Astro.props;
+const tabs = countryTabItems(countries, locale, {
+  href: (item) => `${localePath(locale, `${item.slug}/`)}#connect`
+});
 const t = ui[locale];
 ---
 
@@ -25,24 +27,19 @@ const t = ui[locale];
     group="country"
     idPrefix="connect"
     label={t.hero.countryTabs}
-    items={countryTabItems(countries, locale)}
+    items={tabs}
     selected={selected.id}
-    restore={restore}
     layout="wrap"
   />
   {
-    countries.map((country) => (
-      <TabPanel group="country" idPrefix="connect" value={country.id} selected={selected.id}>
-        {country.status === 'live' ? (
-          <ClientTabs locale={locale} target={countryTarget(country, locale)} />
-        ) : (
-          <p class="planned">
-            {fill(t.figure.plannedTitle, { country: localized(country.name, locale) })}{' '}
-            {fill(t.figure.plannedText, { database: country.database.name })}
-          </p>
-        )}
-      </TabPanel>
-    ))
+    selected.status === 'live' ? (
+      <ClientTabs locale={locale} target={countryTarget(selected, locale)} />
+    ) : (
+      <p class="planned">
+        {fill(t.figure.plannedTitle, { country: localized(selected.name, locale) })}{' '}
+        {fill(t.figure.plannedText, { database: selected.database.name })}
+      </p>
+    )
   }
 </Section>
 
