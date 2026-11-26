@@ -143,6 +143,54 @@ export const topics: Topic[] = [
         code: 'CPI_M',
         label: 'Monthly Consumer Price Index (CPI) indicator',
         url: 'https://dataexplorer.abs.gov.au/vis?df[ds]=ABS_ABS_TOPICS&df[id]=CPI_M&df[ag]=ABS'
+      },
+      {
+        country: 'ax',
+        code: 'KO011',
+        label: 'Consumer price index, monthly',
+        url: 'https://pxweb.asub.ax/PXWeb/pxweb/en/Statistik/Statistik__KO/KO011.px/'
+      },
+      {
+        country: 'mk',
+        code: '121_CeniTr_Mk_IndTroZi_ecoicop_ml',
+        label: 'Consumer price index (ECOICOP), monthly',
+        url: 'https://makstat.stat.gov.mk/PXWeb/pxweb/en/MakStat/MakStat__Ceni__IndeksTrosZivot__TrosociZivot/121_CeniTr_Mk_IndTroZi_ecoicop_ml.px/'
+      },
+      {
+        country: 'xk',
+        code: 'cpinew2',
+        label: 'Annual CPI and HICP changes, monthly',
+        url: 'https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Prices__Consumer%20Price%20Index__Monthly%20indicators/cpinew2.px/'
+      },
+      {
+        country: 'md',
+        code: 'PRE012400',
+        label: 'Consumer price indices, same period of the previous year = 100',
+        url: 'https://statbank.statistica.md/PxWeb/pxweb/en/40%20Statistica%20economica/40%20Statistica%20economica__05%20PRE__PRE010__serii%20lunare/PRE012400.px/'
+      },
+      {
+        country: 'lu',
+        code: 'DF_E5405',
+        label: 'National consumer price index (NCPI), monthly',
+        url: 'https://lustat.statec.lu/vis?df[ds]=ds-release&df[id]=DSD_ECOICOP_PRIX%40DF_E5405&df[ag]=LU1&lc=en'
+      },
+      {
+        country: 'es',
+        code: '24077',
+        label: 'Consumer price index (CPI), general national index, monthly',
+        url: 'https://www.ine.es/jaxiT3/Tabla.htm?t=24077&L=1'
+      },
+      {
+        country: 'pt',
+        code: '0014639',
+        label: 'Consumer price index (CPI), monthly',
+        url: 'https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0014639&contexto=bd&selTab=tab2&xlang=en'
+      },
+      {
+        country: 'fr',
+        code: 'DS_IPC_PRINC',
+        label: 'Consumer price index (CPI), main dataset',
+        url: 'https://catalogue-donnees.insee.fr/en/catalogue/recherche/DS_IPC_PRINC'
       }
     ]
   },
@@ -175,9 +223,9 @@ export const topics: Topic[] = [
           'Yes, when the office publishes it. Eurostat has unemployment rates by NUTS 2 region for all EU countries.'
       },
       {
-        question: 'Why is Croatia not in the list?',
+        question: 'Why are Croatia and Kosovo not in the list?',
         answer:
-          'The Croatian Bureau of Statistics does not publish a monthly unemployment table in its PX-Web database. Use the Eurostat endpoint for Croatia.'
+          'The Croatian Bureau of Statistics does not publish a monthly unemployment table in its PX-Web database. Use the Eurostat endpoint for Croatia. The unemployment tables in ASKdata, the database of the Kosovo Agency of Statistics, end in 2021.'
       }
     ],
     tables: [
@@ -258,6 +306,48 @@ export const topics: Topic[] = [
         code: 'LF',
         label: 'Labour Force',
         url: 'https://dataexplorer.abs.gov.au/vis?df[ds]=ABS_ABS_TOPICS&df[id]=LF&df[ag]=ABS'
+      },
+      {
+        country: 'ax',
+        code: 'AR005',
+        label: 'Unemployed jobseekers and unemployment rate, annual',
+        url: 'https://pxweb.asub.ax/PXWeb/pxweb/en/Statistik/Statistik__AR__Arbetsl%C3%B6shet/AR005.px/'
+      },
+      {
+        country: 'mk',
+        code: '088_PazTrud_Mk_StapNev_ml',
+        label: 'Unemployment rate, population aged 15 and over, annual',
+        url: 'https://makstat.stat.gov.mk/PXWeb/pxweb/en/MakStat/MakStat__PazarNaTrud__PazarTrudRevizija__StapkiDrugiIndikatori/088_PazTrud_Mk_StapNev_ml.px/'
+      },
+      {
+        country: 'md',
+        code: 'MUN160100',
+        label: 'Unemployment rate, quarterly',
+        url: 'https://statbank.statistica.md/PxWeb/pxweb/en/30%20Statistica%20sociala/30%20Statistica%20sociala__03%20FM__03%20MUN__MUN060/MUN160100.px/'
+      },
+      {
+        country: 'lu',
+        code: 'DF_B3019',
+        label: 'Unemployment rate per month, seasonally adjusted',
+        url: 'https://lustat.statec.lu/vis?df[ds]=ds-release&df[id]=DF_B3019&df[ag]=LU1&lc=en'
+      },
+      {
+        country: 'es',
+        code: '65219',
+        label: 'Unemployment rates by sex and age group, quarterly',
+        url: 'https://www.ine.es/jaxiT3/Tabla.htm?t=65219&L=1'
+      },
+      {
+        country: 'pt',
+        code: '0007975',
+        label: 'Unemployment rate, aged 16 to 74, monthly',
+        url: 'https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0007975&contexto=bd&selTab=tab2&xlang=en'
+      },
+      {
+        country: 'fr',
+        code: 'DD_EEC_SERIES',
+        label: 'Activity, employment and unemployment, time series',
+        url: 'https://catalogue-donnees.insee.fr/en/catalogue/recherche/DD_EEC_SERIES'
       }
     ]
   },
@@ -379,6 +469,48 @@ export const topics: Topic[] = [
         code: 'ERP_Q',
         label: 'Quarterly population estimates (ERP)',
         url: 'https://dataexplorer.abs.gov.au/vis?df[ds]=ABS_ABS_TOPICS&df[id]=ERP_Q&df[ag]=ABS'
+      },
+      {
+        country: 'ax',
+        code: 'BE004',
+        label: 'Population by municipality, annual',
+        url: 'https://pxweb.asub.ax/PXWeb/pxweb/en/Statistik/Statistik__BE__Befolkningens%20storlek%20och%20struktur/BE004.px/'
+      },
+      {
+        country: 'mk',
+        code: '31122021_MKD_Za_PX',
+        label: 'Estimated resident population on 31 December',
+        url: 'https://makstat.stat.gov.mk/PXWeb/pxweb/en/MakStat/MakStat__Naselenie__ProcenkiNaselenie__ProcenkiPopis2021__Proceni31Dekemvri/31122021_MKD_Za_PX.px/'
+      },
+      {
+        country: 'md',
+        code: 'POP010100rcl',
+        label: 'Usually resident population on 1 January',
+        url: 'https://statbank.statistica.md/PxWeb/pxweb/en/20%20Populatia%20si%20procesele%20demografice/20%20Populatia%20si%20procesele%20demografice__POP010__POPro/POP010100rcl.px/'
+      },
+      {
+        country: 'lu',
+        code: 'DF_B1101',
+        label: 'Population by sex and nationality on 1 January',
+        url: 'https://lustat.statec.lu/vis?df[ds]=ds-release&df[id]=DF_B1101&df[ag]=LU1&lc=en'
+      },
+      {
+        country: 'es',
+        code: '56934',
+        label: 'Resident population by date, sex and age',
+        url: 'https://www.ine.es/jaxiT3/Tabla.htm?t=56934&L=1'
+      },
+      {
+        country: 'pt',
+        code: '0001276',
+        label: 'Resident population by age group, annual',
+        url: 'https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0001276&contexto=bd&selTab=tab2&xlang=en'
+      },
+      {
+        country: 'fr',
+        code: 'DS_POP_STRUCT_SERIES',
+        label: 'Population and population structure, long-term series',
+        url: 'https://catalogue-donnees.insee.fr/en/catalogue/recherche/DS_POP_STRUCT_SERIES'
       }
     ]
   },
@@ -500,6 +632,24 @@ export const topics: Topic[] = [
         code: 'RES_DWELL_ST',
         label: 'Residential dwellings: values and mean price',
         url: 'https://dataexplorer.abs.gov.au/vis?df[ds]=ABS_ABS_TOPICS&df[id]=RES_DWELL_ST&df[ag]=ABS'
+      },
+      {
+        country: 'ax',
+        code: 'BO009',
+        label: 'Purchases of dwellings in housing companies, annual',
+        url: 'https://pxweb.asub.ax/PXWeb/pxweb/en/Statistik/Statistik__BOBY__BO/BO009.px/'
+      },
+      {
+        country: 'es',
+        code: '79540',
+        label: 'Housing price index by autonomous community, quarterly',
+        url: 'https://www.ine.es/jaxiT3/Tabla.htm?t=79540&L=1'
+      },
+      {
+        country: 'pt',
+        code: '0014765',
+        label: 'Housing price index, quarterly',
+        url: 'https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0014765&contexto=bd&selTab=tab2&xlang=en'
       }
     ]
   }
