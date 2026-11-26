@@ -406,7 +406,7 @@ const baseCountries: Country[] = [
       url: 'https://creativecommons.org/publicdomain/zero/1.0/'
     },
     dataLanguages: ['sv', 'en'],
-    tables: 4278,
+    tables: 4307,
     status: 'live',
     localPackage: '@statsmcp/scb',
     example: {
@@ -456,7 +456,7 @@ const baseCountries: Country[] = [
       url: 'https://www.dst.dk/en/Statistik/brug-statistikken/kildeangivelse'
     },
     dataLanguages: ['da', 'en'],
-    tables: 2311,
+    tables: 2325,
     status: 'live',
     localPackage: '@statsmcp/dst',
     example: {
@@ -505,7 +505,7 @@ const baseCountries: Country[] = [
       url: 'https://www.cbs.nl/en-gb/about-us/website/copyright'
     },
     dataLanguages: ['nl', 'en'],
-    tables: 4890,
+    tables: 4925,
     status: 'live',
     localPackage: '@statsmcp/cbs',
     example: {
@@ -561,7 +561,7 @@ const baseCountries: Country[] = [
       url: 'https://ec.europa.eu/eurostat/help/copyright-notice'
     },
     dataLanguages: ['en', 'de', 'fr'],
-    tables: 7603,
+    tables: 7616,
     status: 'live',
     localPackage: '@statsmcp/eurostat',
     seoEn: {
@@ -661,7 +661,7 @@ const baseCountries: Country[] = [
       url: 'https://www.statcan.gc.ca/en/reference/licence'
     },
     dataLanguages: ['en', 'fr'],
-    tables: 8280,
+    tables: 8225,
     status: 'live',
     localPackage: '@statsmcp/statcan',
     example: {
@@ -714,7 +714,7 @@ const baseCountries: Country[] = [
       url: 'https://statice.is/publications/open-data-access'
     },
     dataLanguages: ['is', 'en'],
-    tables: 1906,
+    tables: 1877,
     status: 'live',
     localPackage: '@statsmcp/statice',
     example: {
@@ -771,7 +771,7 @@ const baseCountries: Country[] = [
       url: 'https://web.dzs.hr/Hrv/about_us/Legals/Open%20Licence.pdf'
     },
     dataLanguages: ['hr', 'en'],
-    tables: 874,
+    tables: 867,
     status: 'live',
     localPackage: '@statsmcp/dzs',
     example: {
@@ -821,7 +821,7 @@ const baseCountries: Country[] = [
       url: 'https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/'
     },
     dataLanguages: ['en'],
-    tables: 13164,
+    tables: 13286,
     status: 'live',
     localPackage: '@statsmcp/cso',
     example: {
