@@ -166,7 +166,8 @@ export const fr: UiStrings = {
       'Interrogez {tables} tableaux. Source : {office}. Licence : {licence}. Gratuit, sans inscription.',
     leadOffice:
       'Interrogez les tableaux de l’office. Source : {office}. Licence : {licence}. Gratuit, sans inscription.',
-    seeAll: 'Voir les {count} sources'
+    seeAll: 'Voir les {count} sources',
+    popularTables: 'Tableaux populaires'
   },
   countries: {
     title: 'Pays',

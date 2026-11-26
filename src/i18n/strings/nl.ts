@@ -158,7 +158,8 @@ export const nl: UiStrings = {
       'Doorzoek {tables} tabellen. Bron: {office}. Licentie: {licence}. Gratis, zonder aanmelding.',
     leadOffice:
       'Doorzoek de tabellen van het bureau. Bron: {office}. Licentie: {licence}. Gratis, zonder aanmelding.',
-    seeAll: 'Alle {count} bronnen bekijken'
+    seeAll: 'Alle {count} bronnen bekijken',
+    popularTables: 'Populaire tabellen'
   },
   countries: {
     title: 'Landen',

@@ -159,7 +159,8 @@ export const de: UiStrings = {
       'Durchsuchen Sie {tables} Tabellen. Quelle: {office}. Lizenz: {licence}. Kostenlos, ohne Anmeldung.',
     leadOffice:
       'Durchsuchen Sie die Tabellen des Amts. Quelle: {office}. Lizenz: {licence}. Kostenlos, ohne Anmeldung.',
-    seeAll: 'Alle {count} Quellen ansehen'
+    seeAll: 'Alle {count} Quellen ansehen',
+    popularTables: 'Beliebte Tabellen'
   },
   countries: {
     title: 'Länder',

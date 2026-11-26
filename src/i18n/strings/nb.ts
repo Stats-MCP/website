@@ -157,7 +157,8 @@ export const nb: UiStrings = {
       'Søk i {tables} tabeller fra {office}. Datalisens: {licence}. Gratis, ingen registrering.',
     leadOffice:
       'Søk i tabellene til {office}. Datalisens: {licence}. Gratis, ingen registrering.',
-    seeAll: 'Se alle {count} kildene'
+    seeAll: 'Se alle {count} kildene',
+    popularTables: 'Populære tabeller'
   },
   countries: {
     title: 'Land',

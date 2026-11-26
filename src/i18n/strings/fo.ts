@@ -157,7 +157,8 @@ export const fo: UiStrings = {
       'Leita í {tables} talvum. Kelda: {office}. Loyvi: {licence}. Ókeypis, eingin innritan.',
     leadOffice:
       'Leita í talvunum. Kelda: {office}. Loyvi: {licence}. Ókeypis, eingin innritan.',
-    seeAll: 'Sí allar keldur ({count})'
+    seeAll: 'Sí allar keldur ({count})',
+    popularTables: 'Vælumtóktar talvur'
   },
   countries: {
     title: 'Lond',

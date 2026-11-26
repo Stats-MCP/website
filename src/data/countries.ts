@@ -22,6 +22,15 @@ export interface Country {
   /** Search works, but the hosted endpoint cannot query table data. */
   limited?: true;
   example?: CountryExample;
+  /** English title and description that replace the shared country template. */
+  seoEn?: { title: string; description: string };
+  popularTables?: PopularTable[];
+}
+
+export interface PopularTable {
+  code: string;
+  label: Localized;
+  url: string;
 }
 
 export interface CountryExample {
@@ -541,6 +550,53 @@ const baseCountries: Country[] = [
     tables: 7603,
     status: 'live',
     localPackage: '@statsmcp/eurostat',
+    seoEn: {
+      title: 'Eurostat MCP server: EU statistics for AI — StatsMCP',
+      description:
+        'Connect Claude, ChatGPT or Cursor to the Eurostat API. Search 7,600+ Eurostat datasets on the EU and EFTA, and get each figure with its source.'
+    },
+    popularTables: [
+      {
+        code: 'une_rt_m',
+        label: { en: 'Unemployment by sex and age, monthly' },
+        url: 'https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en'
+      },
+      {
+        code: 'prc_hicp_minr',
+        label: { en: 'Inflation (HICP), indices and rates of change, monthly' },
+        url: 'https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en'
+      },
+      {
+        code: 'nama_10_gdp',
+        label: { en: 'GDP and main components' },
+        url: 'https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=en'
+      },
+      {
+        code: 'demo_pjan',
+        label: { en: 'Population on 1 January by age and sex' },
+        url: 'https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=en'
+      },
+      {
+        code: 'prc_hpi_q',
+        label: { en: 'House price index, quarterly' },
+        url: 'https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_q/default/table?lang=en'
+      },
+      {
+        code: 'ilc_li02',
+        label: { en: 'At-risk-of-poverty rate by age and sex' },
+        url: 'https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table?lang=en'
+      },
+      {
+        code: 'gov_10dd_edpt1',
+        label: { en: 'Government deficit, surplus and debt' },
+        url: 'https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en'
+      },
+      {
+        code: 'nrg_ind_ren',
+        label: { en: 'Share of energy from renewable sources' },
+        url: 'https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table?lang=en'
+      }
+    ],
     example: {
       question: { en: 'What is the unemployment rate in the EU?' },
       answer: {

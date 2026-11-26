@@ -157,7 +157,8 @@ export const da: UiStrings = {
       'Søg i {tables} tabeller fra {office}. Datalicens: {licence}. Gratis, ingen tilmelding.',
     leadOffice:
       'Søg i tabellerne fra {office}. Datalicens: {licence}. Gratis, ingen tilmelding.',
-    seeAll: 'Se alle {count} kilder'
+    seeAll: 'Se alle {count} kilder',
+    popularTables: 'Populære tabeller'
   },
   countries: {
     title: 'Lande',

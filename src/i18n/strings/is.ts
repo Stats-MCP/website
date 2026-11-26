@@ -161,7 +161,8 @@ export const isl: UiStrings = {
       'Leitaðu í {tables} töflum. Heimild: {office}. Gagnaleyfi: {licence}. Ókeypis, engin skráning.',
     leadOffice:
       'Leitaðu í töflum hagstofunnar. Heimild: {office}. Gagnaleyfi: {licence}. Ókeypis, engin skráning.',
-    seeAll: 'Sjá allar heimildir ({count})'
+    seeAll: 'Sjá allar heimildir ({count})',
+    popularTables: 'Vinsælar töflur'
   },
   countries: {
     title: 'Lönd',

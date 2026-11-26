@@ -17,12 +17,16 @@ interface Props {
 
 const { locale, country } = Astro.props;
 const countryName = localized(country.name, locale);
-const seo = country.status === 'live' ? ui[locale].seo.countryLive : ui[locale].seo.countryPlanned;
+const template = country.status === 'live' ? ui[locale].seo.countryLive : ui[locale].seo.countryPlanned;
 const values = {
   country: countryName,
   database: country.database.name,
   office: country.office.name
 };
+const seo =
+  locale === 'en' && country.seoEn
+    ? country.seoEn
+    : { title: fill(template.title, values), description: fill(template.description, values) };
 const absolute = (path: string) => new URL(path, Astro.site).href;
 const page = ui[locale].countryPage;
 const pageValues = {
@@ -38,8 +42,8 @@ const sources = String(liveCountries.length);
 
 <Base
   locale={locale}
-  title={fill(seo.title, values)}
-  description={fill(seo.description, values)}
+  title={seo.title}
+  description={seo.description}
   path={`${country.slug}/`}
   ogSlug={country.slug}
   countrySlug={country.slug}
@@ -57,6 +61,23 @@ const sources = String(liveCountries.length);
     lead={lead}
   />
   <HowItWorks locale={locale} />
+  {
+    country.popularTables && (
+      <section class="tables">
+        <h2>{page.popularTables}</h2>
+        <ul>
+          {country.popularTables.map((table) => (
+            <li>
+              <a href={table.url}>
+                <code>{table.code}</code>
+                <span>{localized(table.label, locale)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
   <Connect locale={locale} countries={countries} selected={country} />
   <p class="all">
     <a href={localePath(locale, 'countries/')}>
@@ -68,6 +89,37 @@ const sources = String(liveCountries.length);
 </Base>
 
 <style>
+  .tables {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 64px 0;
+    border-bottom: 1px solid var(--ink);
+  }
+  .tables h2 {
+    font-size: 44px;
+  }
+  .tables ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 0 32px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .tables a {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--rule);
+    text-decoration: none;
+  }
+  .tables code {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--accent);
+  }
   .all {
     margin: 0;
     padding: 32px 0;

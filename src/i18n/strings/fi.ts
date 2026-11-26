@@ -161,7 +161,8 @@ export const fi: UiStrings = {
       'Hae {tables} taulukosta. Lähde: {office}. Datan lisenssi: {licence}. Maksuton, ei rekisteröitymistä.',
     leadOffice:
       'Hae tilastoviraston taulukoista. Lähde: {office}. Datan lisenssi: {licence}. Maksuton, ei rekisteröitymistä.',
-    seeAll: 'Näytä kaikki lähteet ({count})'
+    seeAll: 'Näytä kaikki lähteet ({count})',
+    popularTables: 'Suositut taulukot'
   },
   countries: {
     title: 'Maat',

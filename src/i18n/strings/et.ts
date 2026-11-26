@@ -154,7 +154,8 @@ export const et: UiStrings = {
       'Otsi {tables} tabeli seast. Allikas: {office}. Litsents: {licence}. Tasuta, registreerumiseta.',
     leadOffice:
       'Otsi tabeleid. Allikas: {office}. Litsents: {licence}. Tasuta, registreerumiseta.',
-    seeAll: 'Vaata kõiki allikaid ({count})'
+    seeAll: 'Vaata kõiki allikaid ({count})',
+    popularTables: 'Populaarsed tabelid'
   },
   countries: {
     title: 'Riigid',

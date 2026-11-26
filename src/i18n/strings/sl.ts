@@ -155,7 +155,8 @@ export const sl: UiStrings = {
       'Iščite med {tables} tabelami. Vir: {office}. Licenca za podatke: {licence}. Brezplačno, brez registracije.',
     leadOffice:
       'Iščite po tabelah statističnega urada. Vir: {office}. Licenca za podatke: {licence}. Brezplačno, brez registracije.',
-    seeAll: 'Vsi viri ({count})'
+    seeAll: 'Vsi viri ({count})',
+    popularTables: 'Priljubljene tabele'
   },
   countries: {
     title: 'Države',

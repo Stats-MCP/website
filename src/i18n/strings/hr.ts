@@ -158,7 +158,8 @@ export const hr: UiStrings = {
       'Pretražujte {tables} tablica. Izvor: {office}. Licencija: {licence}. Besplatno, bez registracije.',
     leadOffice:
       'Pretražujte tablice. Izvor: {office}. Licencija: {licence}. Besplatno, bez registracije.',
-    seeAll: 'Pogledajte sve izvore ({count})'
+    seeAll: 'Pogledajte sve izvore ({count})',
+    popularTables: 'Popularne tablice'
   },
   countries: {
     title: 'Zemlje',

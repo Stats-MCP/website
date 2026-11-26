@@ -114,6 +114,7 @@ export interface UiStrings {
     leadOffice: string;
     /** `{count}` is the number of sources. */
     seeAll: string;
+    popularTables: string;
   };
   countries: {
     title: string;
@@ -318,7 +319,8 @@ const en: UiStrings = {
       'Search {tables} tables from {office}. Data under {licence}. Free, no sign-up.',
     leadOffice:
       'Search the tables of {office}. Data under {licence}. Free, no sign-up.',
-    seeAll: 'See all {count} sources'
+    seeAll: 'See all {count} sources',
+    popularTables: 'Popular tables'
   },
   countries: {
     title: 'Countries',

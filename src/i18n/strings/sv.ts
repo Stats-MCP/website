@@ -161,7 +161,8 @@ export const sv: UiStrings = {
       'Sök i {tables} tabeller från {office}. Datalicens: {licence}. Gratis, ingen registrering.',
     leadOffice:
       'Sök i tabellerna från {office}. Datalicens: {licence}. Gratis, ingen registrering.',
-    seeAll: 'Se alla {count} källor'
+    seeAll: 'Se alla {count} källor',
+    popularTables: 'Populära tabeller'
   },
   countries: {
     title: 'Länder',
