@@ -170,7 +170,7 @@ const en: UiStrings = {
         'Connect Claude, ChatGPT and Cursor to national statistics offices and Eurostat with one free, read-only MCP server. Every answer cites the source.'
     },
     privacy: {
-      title: 'Privacy — StatsMCP',
+      title: 'Privacy: no logs, no cookies, no sign-up — StatsMCP',
       description:
         'StatsMCP logs nothing: no request logs, no cookies, no analytics. Read what the endpoint and this website do with your data.'
     },
@@ -180,7 +180,7 @@ const en: UiStrings = {
         'The MCP endpoint, data languages, number of tables and licence of each statistics office in StatsMCP. Copy one endpoint, or connect every office at once.'
     },
     licences: {
-      title: 'Data licences — StatsMCP',
+      title: 'Data licences of official statistics — StatsMCP',
       description:
         'The data licence and attribution rules of every statistics office in StatsMCP, with links to the official terms of reuse for each country.'
     },
