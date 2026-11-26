@@ -1,5 +1,6 @@
 import { clientGuides, guidesHub } from '@/data/client-guides';
 import { countries, liveCountries, endpoint } from '@/data/countries';
+import { topics } from '@/data/topics';
 import { locales, localized } from '@/i18n/locales';
 import { fill, ui } from '@/i18n/ui';
 import { renderOgImage, type OgCard } from '@/og/render';
@@ -65,6 +66,10 @@ export const getStaticPaths = (() =>
         ...clientGuides.map((guide) => ({
           slug: `connect-${guide.clientId}`,
           card: { title: guide.title, footer: guide.intro }
+        })),
+        ...topics.map((topic) => ({
+          slug: `topic-${topic.slug}`,
+          card: { title: topic.title, footer: topic.description }
         }))
       );
     }

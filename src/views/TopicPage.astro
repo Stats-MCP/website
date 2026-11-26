@@ -1,0 +1,236 @@
+---
+import Base from '@/layouts/Base.astro';
+import CodeBlock from '@/components/ui/CodeBlock.astro';
+import Section from '@/components/ui/Section.astro';
+import { clientGuides, guidePath, guidesPath } from '@/data/client-guides';
+import { ALL_COUNTRIES_URL } from '@/data/connect-target';
+import { countries } from '@/data/countries';
+import { topicPath, topics, type Topic } from '@/data/topics';
+import { ui } from '@/i18n/ui';
+import { breadcrumbData, faqData } from '@/lib/structured-data';
+
+interface Props {
+  topic: Topic;
+}
+
+const { topic } = Astro.props;
+const t = ui.en;
+const rows = topic.tables.flatMap((table) => {
+  const country = countries.find((item) => item.id === table.country);
+  return country ? [{ table, country }] : [];
+});
+const others = topics.filter((item) => item !== topic);
+const absolute = (path: string) => new URL(path, Astro.site).href;
+---
+
+<Base
+  locale="en"
+  languages={['en']}
+  title={topic.seoTitle}
+  description={topic.description}
+  path={topicPath(topic)}
+  ogSlug={`topic-${topic.slug}`}
+  jsonLd={[
+    breadcrumbData([
+      { name: 'StatsMCP', url: absolute('/') },
+      { name: topic.name, url: absolute(`/${topicPath(topic)}`) }
+    ]),
+    faqData(topic.faq)
+  ]}>
+  <nav class="crumbs mono-label" aria-label="Breadcrumb">
+    <a href="/">StatsMCP</a> / <span aria-current="page">{topic.name}</span>
+  </nav>
+  <Section level="h1" title={topic.title}>
+    <p class="intro">{topic.intro}</p>
+    <div class="connect">
+      <h2>Connect once, ask about any country</h2>
+      <CodeBlock code={ALL_COUNTRIES_URL} copyLabel={t.copy.copy} copiedLabel={t.copy.copied} />
+      <p>
+        Free, read-only, no sign-up. Setup guides:{' '}
+        {
+          clientGuides.map((guide, index) => (
+            <>
+              {index > 0 && ', '}
+              <a href={`/${guidePath(guide)}`}>{guide.name}</a>
+            </>
+          ))
+        }
+        .
+      </p>
+    </div>
+  </Section>
+  <Section title="Try asking">
+    <ul class="prompts">
+      {topic.prompts.map((prompt) => <li>{prompt}</li>)}
+    </ul>
+  </Section>
+  <Section title={`Official ${topic.name.toLowerCase()} tables`} meta={`${rows.length} sources`}>
+    <p class="lead">
+      StatsMCP can read these tables, and many more. Each link opens the table on the website of the office.
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Country</th>
+          <th scope="col">Official table</th>
+          <th scope="col">Office</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          rows.map(({ table, country }) => (
+            <tr>
+              <th scope="row">
+                <a href={`/${country.slug}/`}>{country.name.en}</a>
+              </th>
+              <td>
+                <a href={table.url}>{table.label}</a>
+                <code>{table.code}</code>
+              </td>
+              <td>{country.office.name}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </Section>
+  <Section title="About the data">
+    <p class="lead">{topic.about}</p>
+  </Section>
+  <Section title={`${topic.name} questions`}>
+    <div class="faq">
+      {
+        topic.faq.map((item) => (
+          <details>
+            <summary>{item.question}</summary>
+            <p>{item.answer}</p>
+          </details>
+        ))
+      }
+    </div>
+  </Section>
+  <Section title="Other topics">
+    <ul class="others">
+      {
+        others.map((item) => (
+          <li>
+            <a href={`/${topicPath(item)}`}>
+              {item.name} <span aria-hidden="true">→</span>
+            </a>
+          </li>
+        ))
+      }
+      <li>
+        <a href={`/${guidesPath}`}>
+          Setup guides <span aria-hidden="true">→</span>
+        </a>
+      </li>
+    </ul>
+  </Section>
+</Base>
+
+<style>
+  .crumbs {
+    padding-top: 24px;
+  }
+  .crumbs a {
+    text-decoration: none;
+  }
+  .intro {
+    font-family: var(--font-display);
+    font-size: 24px;
+    margin: 0;
+    max-width: 760px;
+  }
+  .connect {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 760px;
+  }
+  .connect p {
+    margin: 0;
+  }
+  h2 {
+    font-size: 24px;
+    margin: 0;
+  }
+  .prompts {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: var(--font-display);
+    font-size: 22px;
+  }
+  .prompts li::before {
+    content: '“';
+  }
+  .prompts li::after {
+    content: '”';
+  }
+  .lead {
+    margin: 0;
+    max-width: 760px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th,
+  td {
+    padding: 10px 12px 10px 0;
+    border-bottom: 1px solid var(--rule);
+    text-align: left;
+    vertical-align: top;
+  }
+  thead th {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+  tbody th {
+    font-weight: 500;
+  }
+  td code {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--subtle);
+    word-break: break-all;
+  }
+  @media (max-width: 640px) {
+    thead th:last-child,
+    td:last-child {
+      display: none;
+    }
+  }
+  .faq {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 760px;
+  }
+  summary {
+    font-weight: 600;
+    cursor: pointer;
+  }
+  details p {
+    margin: 8px 0 0;
+  }
+  .others {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 17px;
+  }
+  .others a {
+    text-decoration: none;
+  }
+</style>

@@ -1,0 +1,9 @@
+---
+import TopicPage from '@/views/TopicPage.astro';
+import { topics } from '@/data/topics';
+
+const topic = topics.find((item) => item.slug === 'population');
+if (!topic) throw new Error('Missing topic population');
+---
+
+<TopicPage topic={topic} />

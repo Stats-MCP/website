@@ -4,6 +4,7 @@ import CodeBlock from '@/components/ui/CodeBlock.astro';
 import Section from '@/components/ui/Section.astro';
 import { clientGuides, guidePath, guidesHub, guidesPath } from '@/data/client-guides';
 import { ALL_COUNTRIES_URL } from '@/data/connect-target';
+import { topicPath, topics } from '@/data/topics';
 import { ui } from '@/i18n/ui';
 import { breadcrumbData } from '@/lib/structured-data';
 
@@ -47,6 +48,18 @@ const absolute = (path: string) => new URL(path, Astro.site).href;
     <p class="more">
       Other assistants: add a remote MCP server of type http or streamable-http with the endpoint above. Choose no authentication.
       <a href="/countries/">Endpoints for one office <span aria-hidden="true">→</span></a>
+    </p>
+    <p class="more">
+      Official tables by topic:{' '}
+      {
+        topics.map((topic, index) => (
+          <>
+            {index > 0 && ', '}
+            <a href={`/${topicPath(topic)}`}>{topic.name}</a>
+          </>
+        ))
+      }
+      .
     </p>
   </Section>
 </Base>

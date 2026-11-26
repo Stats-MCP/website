@@ -15,6 +15,7 @@ import {
   type InfoPage
 } from '@/data/info-pages';
 import { docsUrl, repoUrl, serverCardPath } from '@/data/site';
+import { topicPath, topics } from '@/data/topics';
 import { fill, ui } from '@/i18n/ui';
 
 const siteUrl = 'https://statsmcp.dev';
@@ -87,6 +88,10 @@ export function llmsText(): string {
     `- Setup guides: ${siteUrl}/${guidesPath}`,
     ...clientGuides.map(
       (guide) => `- ${guide.name} setup: ${siteUrl}/${guidePath(guide)}`
+    ),
+    ...topics.map(
+      (topic) =>
+        `- ${topic.name} tables by country: ${siteUrl}/${topicPath(topic)}`
     ),
     `- Countries as JSON: ${siteUrl}/countries.json`,
     `- MCP server card: ${siteUrl}${serverCardPath}`,

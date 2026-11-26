@@ -46,7 +46,21 @@ export interface CountryExample {
   decimals?: number;
 }
 
-const reservedSlugs = ['privacy', 'licences', 'countries', 'og', '404'];
+const reservedSlugs = [
+  'privacy',
+  'licences',
+  'countries',
+  'og',
+  '404',
+  'about',
+  'contact',
+  'terms',
+  'connect',
+  'inflation',
+  'unemployment',
+  'population',
+  'house-prices'
+];
 
 export function validateCountries(list: readonly Country[]): void {
   const ids = new Set<string>();

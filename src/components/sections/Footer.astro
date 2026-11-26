@@ -3,6 +3,7 @@ import type { Locale } from '@/i18n/locales';
 import { ui } from '@/i18n/ui';
 import { localePath } from '@/i18n/urls';
 import { countries } from '@/data/countries';
+import { topicPath, topics } from '@/data/topics';
 import { docsUrl, npmUrl, repoUrl, securityUrl, tiansphereUrl } from '@/data/site';
 
 interface Props {
@@ -26,6 +27,14 @@ const columns = [
       { href: '/contact/', label: t.footer.contact }
     ]
   },
+  ...(locale === 'en'
+    ? [
+        {
+          title: 'Data',
+          links: topics.map((topic) => ({ href: `/${topicPath(topic)}`, label: topic.name }))
+        }
+      ]
+    : []),
   {
     title: t.footer.openSource,
     links: [
