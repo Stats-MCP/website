@@ -168,5 +168,103 @@ export const sv: CountryText = {
       highlight: '4,3 %',
       seriesLabel: 'Konsumentpriser, förändring på tolv månader, %'
     }
+  },
+  ax: {
+    name: 'Åland',
+    office: 'Ålands statistik- och utredningsbyrå',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hur hög är inflationen på Åland just nu?',
+      answer:
+        'Konsumentpriserna på Åland steg med 2,5 % under de tolv månaderna fram till oktober 2026. I november 2025 var de 0,8 % lägre än ett år tidigare.',
+      highlight: '2,5 %',
+      seriesLabel: 'Konsumentpriser, förändring på tolv månader, %'
+    }
+  },
+  mk: {
+    name: 'Nordmakedonien',
+    office: 'Republiken Nordmakedoniens statistikmyndighet',
+    licence: 'Fri vidareanvändning med källhänvisning',
+    example: {
+      question: 'Hur hög är inflationen i Nordmakedonien?',
+      answer:
+        'Konsumentpriserna i Nordmakedonien steg med 3,3 % under de tolv månaderna fram till oktober 2026. I april 2026 var den årliga ökningen 5,7 %.',
+      highlight: '3,3 %',
+      seriesLabel: 'Konsumentpriser, förändring på tolv månader, %'
+    }
+  },
+  xk: {
+    name: 'Kosovo',
+    office: 'Kosovos statistikmyndighet',
+    licence: 'Fri vidareanvändning med källhänvisning',
+    example: {
+      question: 'Hur hög är inflationen i Kosovo?',
+      answer:
+        'Konsumentpriserna i Kosovo (HIKP) steg med 6,7 % under de tolv månaderna fram till mars 2026. I april 2025 var den årliga ökningen 3,0 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Konsumentpriser (HIKP), förändring på tolv månader, %'
+    }
+  },
+  md: {
+    name: 'Moldavien',
+    office: 'Republiken Moldaviens nationella statistikbyrå',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hur snabbt steg priserna i Moldavien förra året?',
+      answer:
+        'Konsumentpriserna i Moldavien steg med 7,8 % under 2025. Den största ökningen de senaste 12 åren var 28,7 %, år 2022.',
+      highlight: '7,8 %',
+      seriesLabel: 'Konsumentpriser, årlig förändring, %'
+    }
+  },
+  lu: {
+    name: 'Luxemburg',
+    office:
+      'Luxemburgs nationella institut för statistik och ekonomiska studier',
+    licence: 'CC0 1.0',
+    example: {
+      question: 'Hur hög är arbetslösheten i Luxemburg?',
+      answer:
+        'Arbetslösheten i Luxemburg var 6,4 % i oktober 2026, säsongsjusterat. I november 2025 var den 6,2 %.',
+      highlight: '6,4 %',
+      seriesLabel: 'Arbetslöshet, säsongsjusterad, %'
+    }
+  },
+  es: {
+    name: 'Spanien',
+    office: 'Spaniens nationella statistikinstitut',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hur hög är arbetslösheten i Spanien?',
+      answer:
+        'Arbetslösheten i Spanien var 10,18 % under tredje kvartalet 2026. Under tredje kvartalet 2025 var den 10,45 %.',
+      highlight: '10,18 %',
+      seriesLabel: 'Arbetslöshet, %'
+    }
+  },
+  pt: {
+    name: 'Portugal',
+    office: 'Portugals statistikmyndighet',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hur hög är arbetslösheten i Portugal?',
+      answer:
+        'Arbetslösheten i Portugal var 5,7 % i september 2026. I oktober 2025 var den 5,9 %.',
+      highlight: '5,7 %',
+      seriesLabel: 'Arbetslöshet, %'
+    }
+  },
+  fr: {
+    name: 'Frankrike',
+    office:
+      'Frankrikes nationella institut för statistik och ekonomiska studier',
+    licence: 'Öppen licens 2.0 (Etalab)',
+    example: {
+      question: 'Hur hög är inflationen i Frankrike?',
+      answer:
+        'Konsumentpriserna i Frankrike steg med 3,0 % under de tolv månaderna fram till september 2026. I oktober 2025 var den årliga ökningen 0,9 %.',
+      highlight: '3,0 %',
+      seriesLabel: 'Konsumentpriser, förändring på tolv månader, %'
+    }
   }
 };

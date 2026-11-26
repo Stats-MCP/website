@@ -168,5 +168,101 @@ export const isl: CountryText = {
       highlight: '4,3%',
       seriesLabel: 'Neysluverð, 12 mánaða breyting, %'
     }
+  },
+  ax: {
+    name: 'Álandseyjar',
+    office: 'Hagstofa og rannsóknastofnun Álandseyja',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hver er nýjasta verðbólgutalan á Álandseyjum?',
+      answer:
+        'Neysluverð á Álandseyjum hækkaði um 2,5% á 12 mánuðum fram að október 2026. Í nóvember 2025 var það 0,8% lægra en ári áður.',
+      highlight: '2,5%',
+      seriesLabel: 'Neysluverð, 12 mánaða breyting, %'
+    }
+  },
+  mk: {
+    name: 'Norður-Makedónía',
+    office: 'Hagstofa Lýðveldisins Norður-Makedóníu',
+    licence: 'Frjáls endurnot með tilvísun í heimild',
+    example: {
+      question: 'Hver er verðbólgan í Norður-Makedóníu?',
+      answer:
+        'Neysluverð í Norður-Makedóníu hækkaði um 3,3% á 12 mánuðum fram að október 2026. Í apríl 2026 var árshækkunin 5,7%.',
+      highlight: '3,3%',
+      seriesLabel: 'Neysluverð, 12 mánaða breyting, %'
+    }
+  },
+  xk: {
+    name: 'Kósovó',
+    office: 'Hagstofa Kósovó',
+    licence: 'Frjáls endurnot með tilvísun í heimild',
+    example: {
+      question: 'Hver er verðbólgan í Kósovó?',
+      answer:
+        'Samræmd vísitala neysluverðs í Kósovó hækkaði um 6,7% á 12 mánuðum fram að mars 2026. Í apríl 2025 var árshækkunin 3,0%.',
+      highlight: '6,7%',
+      seriesLabel: 'Samræmd vísitala neysluverðs, 12 mánaða breyting, %'
+    }
+  },
+  md: {
+    name: 'Moldóva',
+    office: 'Hagstofa Lýðveldisins Moldóvu',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hversu mikið hækkaði verðlag í Moldóvu á síðasta ári?',
+      answer:
+        'Neysluverð í Moldóvu hækkaði um 7,8% árið 2025. Mesta hækkunin síðustu 12 ár var 28,7%, árið 2022.',
+      highlight: '7,8%',
+      seriesLabel: 'Neysluverð, breyting á ári, %'
+    }
+  },
+  lu: {
+    name: 'Lúxemborg',
+    office: 'Hagstofa og efnahagsrannsóknastofnun Lúxemborgar',
+    licence: 'CC0 1.0',
+    example: {
+      question: 'Hvert er atvinnuleysið í Lúxemborg?',
+      answer:
+        'Atvinnuleysi í Lúxemborg var 6,4% í október 2026, árstíðaleiðrétt. Í nóvember 2025 var það 6,2%.',
+      highlight: '6,4%',
+      seriesLabel: 'Atvinnuleysi, árstíðaleiðrétt, %'
+    }
+  },
+  es: {
+    name: 'Spánn',
+    office: 'Hagstofa Spánar',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvert er atvinnuleysið á Spáni?',
+      answer:
+        'Atvinnuleysi á Spáni var 10,18% á 3. ársfjórðungi 2026. Á 3. ársfjórðungi 2025 var það 10,45%.',
+      highlight: '10,18%',
+      seriesLabel: 'Atvinnuleysi, %'
+    }
+  },
+  pt: {
+    name: 'Portúgal',
+    office: 'Hagstofa Portúgals',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvert er atvinnuleysið í Portúgal?',
+      answer:
+        'Atvinnuleysi í Portúgal var 5,7% í september 2026. Í október 2025 var það 5,9%.',
+      highlight: '5,7%',
+      seriesLabel: 'Atvinnuleysi, %'
+    }
+  },
+  fr: {
+    name: 'Frakkland',
+    office: 'Hagstofa og efnahagsrannsóknastofnun Frakklands',
+    licence: 'Opið leyfi 2.0 (Etalab)',
+    example: {
+      question: 'Hver er verðbólgan í Frakklandi?',
+      answer:
+        'Neysluverð í Frakklandi hækkaði um 3,0% á 12 mánuðum fram að september 2026. Í október 2025 var árshækkunin 0,9%.',
+      highlight: '3,0%',
+      seriesLabel: 'Neysluverð, 12 mánaða breyting, %'
+    }
   }
 };

@@ -168,5 +168,102 @@ export const da: CountryText = {
       highlight: '4,3 %',
       seriesLabel: 'Forbrugerpriser, 12-måneders ændring, %'
     }
+  },
+  ax: {
+    name: 'Åland',
+    office: 'Ålands statistik- og udredningskontor',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvor høj er inflationen på Åland?',
+      answer:
+        'Forbrugerpriserne på Åland steg 2,5 % i 12-månedersperioden frem til oktober 2026. I november 2025 var de 0,8 % lavere end året før.',
+      highlight: '2,5 %',
+      seriesLabel: 'Forbrugerpriser, 12-måneders ændring, %'
+    }
+  },
+  mk: {
+    name: 'Nordmakedonien',
+    office: 'Republikken Nordmakedoniens statistikkontor',
+    licence: 'Fri genbrug med kildeangivelse',
+    example: {
+      question: 'Hvor høj er inflationen i Nordmakedonien?',
+      answer:
+        'Forbrugerpriserne i Nordmakedonien steg 3,3 % i 12-månedersperioden frem til oktober 2026. I april 2026 var den årlige stigning 5,7 %.',
+      highlight: '3,3 %',
+      seriesLabel: 'Forbrugerpriser, 12-måneders ændring, %'
+    }
+  },
+  xk: {
+    name: 'Kosovo',
+    office: 'Kosovos statistikkontor',
+    licence: 'Fri genbrug med kildeangivelse',
+    example: {
+      question: 'Hvor høj er inflationen i Kosovo?',
+      answer:
+        'Forbrugerpriserne i Kosovo (HICP) steg 6,7 % i 12-månedersperioden frem til marts 2026. I april 2025 var den årlige stigning 3,0 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Forbrugerpriser (HICP), 12-måneders ændring, %'
+    }
+  },
+  md: {
+    name: 'Moldova',
+    office: 'Republikken Moldovas nationale statistikkontor',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvor hurtigt steg priserne i Moldova sidste år?',
+      answer:
+        'Forbrugerpriserne i Moldova steg 7,8 % i 2025. Den største stigning i de seneste 12 år var 28,7 % i 2022.',
+      highlight: '7,8 %',
+      seriesLabel: 'Forbrugerpriser, årlig ændring, %'
+    }
+  },
+  lu: {
+    name: 'Luxembourg',
+    office:
+      'Luxembourgs nationale institut for statistik og økonomiske studier',
+    licence: 'CC0 1.0',
+    example: {
+      question: 'Hvor høj er arbejdsløsheden i Luxembourg?',
+      answer:
+        'Ledighedsprocenten i Luxembourg var 6,4 % i oktober 2026, sæsonkorrigeret. I november 2025 var den 6,2 %.',
+      highlight: '6,4 %',
+      seriesLabel: 'Ledighedsprocent, sæsonkorrigeret, %'
+    }
+  },
+  es: {
+    name: 'Spanien',
+    office: 'Spaniens nationale statistikinstitut',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvor høj er arbejdsløsheden i Spanien?',
+      answer:
+        'Ledighedsprocenten i Spanien var 10,18 % i 3. kvartal 2026. I 3. kvartal 2025 var den 10,45 %.',
+      highlight: '10,18 %',
+      seriesLabel: 'Ledighedsprocent, %'
+    }
+  },
+  pt: {
+    name: 'Portugal',
+    office: 'Portugals statistikkontor',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvor høj er arbejdsløsheden i Portugal?',
+      answer:
+        'Ledighedsprocenten i Portugal var 5,7 % i september 2026. I oktober 2025 var den 5,9 %.',
+      highlight: '5,7 %',
+      seriesLabel: 'Ledighedsprocent, %'
+    }
+  },
+  fr: {
+    name: 'Frankrig',
+    office: 'Frankrigs nationale institut for statistik og økonomiske studier',
+    licence: 'Åben licens 2.0 (Etalab)',
+    example: {
+      question: 'Hvor høj er inflationen i Frankrig?',
+      answer:
+        'Forbrugerpriserne i Frankrig steg 3,0 % i 12-månedersperioden frem til september 2026. I oktober 2025 var den årlige stigning 0,9 %.',
+      highlight: '3,0 %',
+      seriesLabel: 'Forbrugerpriser, 12-måneders ændring, %'
+    }
   }
 };

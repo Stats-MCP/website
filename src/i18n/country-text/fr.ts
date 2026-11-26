@@ -172,5 +172,104 @@ export const fr: CountryText = {
       highlight: '4,3 %',
       seriesLabel: 'Prix à la consommation, variation sur 12 mois, %'
     }
+  },
+  ax: {
+    name: 'Îles Åland',
+    office: 'Bureau de statistique et d’études d’Åland',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Quel est le dernier taux d’inflation aux îles Åland ?',
+      answer:
+        'Les prix à la consommation aux îles Åland ont augmenté de 2,5 % sur les 12 mois jusqu’en octobre 2026. En novembre 2025, ils étaient inférieurs de 0,8 % à ceux de l’année précédente.',
+      highlight: '2,5 %',
+      seriesLabel: 'Prix à la consommation, variation sur 12 mois, %'
+    }
+  },
+  mk: {
+    name: 'Macédoine du Nord',
+    office:
+      'Office d’État de la statistique de la République de Macédoine du Nord',
+    licence: 'Réutilisation libre avec mention de la source',
+    example: {
+      question: 'Quel est le taux d’inflation en Macédoine du Nord ?',
+      answer:
+        'Les prix à la consommation en Macédoine du Nord ont augmenté de 3,3 % sur les 12 mois jusqu’en octobre 2026. En avril 2026, la hausse annuelle était de 5,7 %.',
+      highlight: '3,3 %',
+      seriesLabel: 'Prix à la consommation, variation sur 12 mois, %'
+    }
+  },
+  xk: {
+    name: 'Kosovo',
+    office: 'Agence de statistique du Kosovo',
+    licence: 'Réutilisation libre avec mention de la source',
+    example: {
+      question: 'Quel est le taux d’inflation au Kosovo ?',
+      answer:
+        'Les prix à la consommation au Kosovo (IPCH) ont augmenté de 6,7 % sur les 12 mois jusqu’en mars 2026. En avril 2025, la hausse annuelle était de 3,0 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Prix à la consommation (IPCH), variation sur 12 mois, %'
+    }
+  },
+  md: {
+    name: 'Moldavie',
+    office: 'Bureau national de la statistique de la République de Moldavie',
+    licence: 'CC BY 4.0',
+    example: {
+      question:
+        'À quel rythme les prix ont-ils augmenté en Moldavie l’an dernier ?',
+      answer:
+        'Les prix à la consommation en Moldavie ont augmenté de 7,8 % en 2025. La plus forte hausse des 12 dernières années a été de 28,7 %, en 2022.',
+      highlight: '7,8 %',
+      seriesLabel: 'Prix à la consommation, variation annuelle, %'
+    }
+  },
+  lu: {
+    name: 'Luxembourg',
+    office:
+      'Institut national de la statistique et des études économiques du Grand-Duché de Luxembourg',
+    licence: 'CC0 1.0',
+    example: {
+      question: 'Quel est le taux de chômage au Luxembourg ?',
+      answer:
+        'Le taux de chômage au Luxembourg était de 6,4 % en octobre 2026, en données corrigées des variations saisonnières. En novembre 2025, il était de 6,2 %.',
+      highlight: '6,4 %',
+      seriesLabel: 'Taux de chômage, CVS, %'
+    }
+  },
+  es: {
+    name: 'Espagne',
+    office: 'Institut national de la statistique d’Espagne',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Quel est le taux de chômage en Espagne ?',
+      answer:
+        'Le taux de chômage en Espagne était de 10,18 % au 3e trimestre 2026. Au 3e trimestre 2025, il était de 10,45 %.',
+      highlight: '10,18 %',
+      seriesLabel: 'Taux de chômage, %'
+    }
+  },
+  pt: {
+    name: 'Portugal',
+    office: 'Office statistique du Portugal',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Quel est le taux de chômage au Portugal ?',
+      answer:
+        'Le taux de chômage au Portugal était de 5,7 % en septembre 2026. En octobre 2025, il était de 5,9 %.',
+      highlight: '5,7 %',
+      seriesLabel: 'Taux de chômage, %'
+    }
+  },
+  fr: {
+    name: 'France',
+    office: 'Institut national de la statistique et des études économiques',
+    licence: 'Licence Ouverte 2.0 (Etalab)',
+    example: {
+      question: 'Quel est le taux d’inflation en France ?',
+      answer:
+        'Les prix à la consommation en France ont augmenté de 3,0 % sur les 12 mois jusqu’en septembre 2026. En octobre 2025, la hausse annuelle était de 0,9 %.',
+      highlight: '3,0 %',
+      seriesLabel: 'Prix à la consommation, variation sur 12 mois, %'
+    }
   }
 };

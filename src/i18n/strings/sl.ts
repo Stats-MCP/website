@@ -27,7 +27,7 @@ export const sl: UiStrings = {
       description: 'Ta stran na StatsMCP ne obstaja.'
     },
     countryLive: {
-      title: '{country}: strežnik MCP za uradno statistiko — StatsMCP',
+      title: '{country}: uradna statistika prek MCP — StatsMCP',
       description:
         '{country}: vprašajte Claude, ChatGPT ali Cursor o uradni statistiki iz baze {database} ({office}). Brezplačno in z navedbo virov.'
     },

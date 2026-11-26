@@ -168,5 +168,101 @@ export const hr: CountryText = {
       highlight: '4,3 %',
       seriesLabel: 'Potrošačke cijene, promjena u 12 mjeseci, %'
     }
+  },
+  ax: {
+    name: 'Ålandski otoci',
+    office: 'Ålandski ured za statistiku i istraživanja',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kolika je najnovija stopa inflacije na Ålandskim otocima?',
+      answer:
+        'Potrošačke cijene na Ålandskim otocima porasle su 2,5 % u 12 mjeseci do listopada 2026. U studenome 2025. bile su 0,8 % niže nego godinu prije.',
+      highlight: '2,5 %',
+      seriesLabel: 'Potrošačke cijene, promjena u 12 mjeseci, %'
+    }
+  },
+  mk: {
+    name: 'Sjeverna Makedonija',
+    office: 'Državni zavod za statistiku Republike Sjeverne Makedonije',
+    licence: 'Slobodna ponovna uporaba uz navođenje izvora',
+    example: {
+      question: 'Kolika je stopa inflacije u Sjevernoj Makedoniji?',
+      answer:
+        'Potrošačke cijene u Sjevernoj Makedoniji porasle su 3,3 % u 12 mjeseci do listopada 2026. U travnju 2026. godišnji je rast iznosio 5,7 %.',
+      highlight: '3,3 %',
+      seriesLabel: 'Potrošačke cijene, promjena u 12 mjeseci, %'
+    }
+  },
+  xk: {
+    name: 'Kosovo',
+    office: 'Kosovska agencija za statistiku',
+    licence: 'Slobodna ponovna uporaba uz navođenje izvora',
+    example: {
+      question: 'Kolika je stopa inflacije na Kosovu?',
+      answer:
+        'Potrošačke cijene na Kosovu (HIPC) porasle su 6,7 % u 12 mjeseci do ožujka 2026. U travnju 2025. godišnji je rast iznosio 3,0 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Potrošačke cijene (HIPC), promjena u 12 mjeseci, %'
+    }
+  },
+  md: {
+    name: 'Moldova',
+    office: 'Nacionalni zavod za statistiku Republike Moldove',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Koliko su brzo rasle cijene u Moldovi prošle godine?',
+      answer:
+        'Potrošačke cijene u Moldovi porasle su 2025. za 7,8 %. Najveći rast u posljednjih 12 godina zabilježen je 2022. i iznosio je 28,7 %.',
+      highlight: '7,8 %',
+      seriesLabel: 'Potrošačke cijene, godišnja promjena, %'
+    }
+  },
+  lu: {
+    name: 'Luksemburg',
+    office: 'Nacionalni institut za statistiku i ekonomske studije Luksemburga',
+    licence: 'CC0 1.0',
+    example: {
+      question: 'Kolika je stopa nezaposlenosti u Luksemburgu?',
+      answer:
+        'Desezonirana stopa nezaposlenosti u Luksemburgu iznosila je 6,4 % u listopadu 2026. U studenome 2025. iznosila je 6,2 %.',
+      highlight: '6,4 %',
+      seriesLabel: 'Stopa nezaposlenosti, desezonirano, %'
+    }
+  },
+  es: {
+    name: 'Španjolska',
+    office: 'Nacionalni statistički institut Španjolske',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kolika je stopa nezaposlenosti u Španjolskoj?',
+      answer:
+        'Stopa nezaposlenosti u Španjolskoj iznosila je 10,18 % u trećem tromjesečju 2026. U trećem tromjesečju 2025. iznosila je 10,45 %.',
+      highlight: '10,18 %',
+      seriesLabel: 'Stopa nezaposlenosti, %'
+    }
+  },
+  pt: {
+    name: 'Portugal',
+    office: 'Portugalski statistički ured',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kolika je stopa nezaposlenosti u Portugalu?',
+      answer:
+        'Stopa nezaposlenosti u Portugalu iznosila je 5,7 % u rujnu 2026. U listopadu 2025. iznosila je 5,9 %.',
+      highlight: '5,7 %',
+      seriesLabel: 'Stopa nezaposlenosti, %'
+    }
+  },
+  fr: {
+    name: 'Francuska',
+    office: 'Nacionalni institut za statistiku i ekonomske studije',
+    licence: 'Otvorena licencija 2.0 (Etalab)',
+    example: {
+      question: 'Kolika je stopa inflacije u Francuskoj?',
+      answer:
+        'Potrošačke cijene u Francuskoj porasle su 3,0 % u 12 mjeseci do rujna 2026. U listopadu 2025. godišnji je rast iznosio 0,9 %.',
+      highlight: '3,0 %',
+      seriesLabel: 'Potrošačke cijene, promjena u 12 mjeseci, %'
+    }
   }
 };

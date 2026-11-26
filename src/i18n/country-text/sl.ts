@@ -144,5 +144,103 @@ export const sl: CountryText = {
       highlight: '4,3 %',
       seriesLabel: 'Cene življenjskih potrebščin, 12-mesečna sprememba, %'
     }
+  },
+  ax: {
+    name: 'Ålandski otoki',
+    office: 'Statistični in raziskovalni urad Ålandskih otokov',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kolikšna je inflacija na Ålandskih otokih?',
+      answer:
+        'Cene življenjskih potrebščin na Ålandskih otokih so se v 12 mesecih do oktobra 2026 zvišale za 2,5 %. Novembra 2025 so bile za 0,8 % nižje kot leto prej.',
+      highlight: '2,5 %',
+      seriesLabel: 'Cene življenjskih potrebščin, 12-mesečna sprememba, %'
+    }
+  },
+  mk: {
+    name: 'Severna Makedonija',
+    office: 'Državni statistični urad Republike Severne Makedonije',
+    licence: 'Prosta uporaba z navedbo vira',
+    example: {
+      question: 'Kolikšna je inflacija v Severni Makedoniji?',
+      answer:
+        'Cene življenjskih potrebščin v Severni Makedoniji so se v 12 mesecih do oktobra 2026 zvišale za 3,3 %. Aprila 2026 je bila letna rast 5,7 %.',
+      highlight: '3,3 %',
+      seriesLabel: 'Cene življenjskih potrebščin, 12-mesečna sprememba, %'
+    }
+  },
+  xk: {
+    name: 'Kosovo',
+    office: 'Statistična agencija Kosova',
+    licence: 'Prosta uporaba z navedbo vira',
+    example: {
+      question: 'Kolikšna je inflacija na Kosovu?',
+      answer:
+        'Cene življenjskih potrebščin na Kosovu (HICP) so se v 12 mesecih do marca 2026 zvišale za 6,7 %. Aprila 2025 je bila letna rast 3,0 %.',
+      highlight: '6,7 %',
+      seriesLabel:
+        'Cene življenjskih potrebščin (HICP), 12-mesečna sprememba, %'
+    }
+  },
+  md: {
+    name: 'Moldavija',
+    office: 'Nacionalni statistični urad Republike Moldavije',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Koliko so se lani zvišale cene v Moldaviji?',
+      answer:
+        'Cene življenjskih potrebščin v Moldaviji so se leta 2025 zvišale za 7,8 %. Največja rast v zadnjih 12 letih je bila 28,7 %, in sicer leta 2022.',
+      highlight: '7,8 %',
+      seriesLabel: 'Cene življenjskih potrebščin, letna sprememba, %'
+    }
+  },
+  lu: {
+    name: 'Luksemburg',
+    office:
+      'Nacionalni inštitut za statistiko in ekonomske študije Luksemburga',
+    licence: 'CC0 1.0',
+    example: {
+      question: 'Kolikšna je stopnja brezposelnosti v Luksemburgu?',
+      answer:
+        'Oktobra 2026 je bila stopnja brezposelnosti v Luksemburgu 6,4 % (desezonirano). Novembra 2025 je bila 6,2 %.',
+      highlight: '6,4 %',
+      seriesLabel: 'Stopnja brezposelnosti, desezonirano, %'
+    }
+  },
+  es: {
+    name: 'Španija',
+    office: 'Nacionalni statistični inštitut Španije',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kolikšna je stopnja brezposelnosti v Španiji?',
+      answer:
+        'V 3. četrtletju 2026 je bila stopnja brezposelnosti v Španiji 10,18 %. V 3. četrtletju 2025 je bila 10,45 %.',
+      highlight: '10,18 %',
+      seriesLabel: 'Stopnja brezposelnosti, %'
+    }
+  },
+  pt: {
+    name: 'Portugalska',
+    office: 'Statistični urad Portugalske',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kolikšna je stopnja brezposelnosti na Portugalskem?',
+      answer:
+        'Septembra 2026 je bila stopnja brezposelnosti na Portugalskem 5,7 %. Oktobra 2025 je bila 5,9 %.',
+      highlight: '5,7 %',
+      seriesLabel: 'Stopnja brezposelnosti, %'
+    }
+  },
+  fr: {
+    name: 'Francija',
+    office: 'Nacionalni inštitut za statistiko in ekonomske študije Francije',
+    licence: 'Odprta licenca 2.0 (Etalab)',
+    example: {
+      question: 'Kolikšna je inflacija v Franciji?',
+      answer:
+        'Cene življenjskih potrebščin v Franciji so se v 12 mesecih do septembra 2026 zvišale za 3,0 %. Oktobra 2025 je bila letna rast 0,9 %.',
+      highlight: '3,0 %',
+      seriesLabel: 'Cene življenjskih potrebščin, 12-mesečna sprememba, %'
+    }
   }
 };

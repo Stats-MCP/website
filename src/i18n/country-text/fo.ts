@@ -168,5 +168,101 @@ export const fo: CountryText = {
       highlight: '4,3%',
       seriesLabel: 'Brúkaraprísir, 12 mánaða broyting, %'
     }
+  },
+  ax: {
+    name: 'Áland',
+    office: 'Hag- og granskingarstovan í Álandi',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvør er nýggjasti prísvøksturin í Álandi?',
+      answer:
+        'Brúkaraprísirnir í Álandi hækkaðu 2,5% í 12 mánaðirnar fram til oktober 2026. Í november 2025 vóru teir 0,8% lægri enn árið fyri.',
+      highlight: '2,5%',
+      seriesLabel: 'Brúkaraprísir, 12 mánaða broyting, %'
+    }
+  },
+  mk: {
+    name: 'Norðurmakedónia',
+    office: 'Hagstovan í Norðurmakedónia',
+    licence: 'Frí endurnýtsla við keldutilvísing',
+    example: {
+      question: 'Hvør er prísvøksturin í Norðurmakedónia?',
+      answer:
+        'Brúkaraprísirnir í Norðurmakedónia hækkaðu 3,3% í 12 mánaðirnar fram til oktober 2026. Í apríl 2026 var árliga hækkingin 5,7%.',
+      highlight: '3,3%',
+      seriesLabel: 'Brúkaraprísir, 12 mánaða broyting, %'
+    }
+  },
+  xk: {
+    name: 'Kosovo',
+    office: 'Hagstovan í Kosovo',
+    licence: 'Frí endurnýtsla við keldutilvísing',
+    example: {
+      question: 'Hvør er prísvøksturin í Kosovo?',
+      answer:
+        'Brúkaraprísirnir í Kosovo (HICP) hækkaðu 6,7% í 12 mánaðirnar fram til mars 2026. Í apríl 2025 var árliga hækkingin 3,0%.',
+      highlight: '6,7%',
+      seriesLabel: 'Brúkaraprísir (HICP), 12 mánaða broyting, %'
+    }
+  },
+  md: {
+    name: 'Moldova',
+    office: 'Hagstovan í Moldova',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvussu skjótt hækkaðu prísirnir í Moldova í fjør?',
+      answer:
+        'Brúkaraprísirnir í Moldova hækkaðu 7,8% í 2025. Størsta hækkingin seinastu 12 árini var 28,7%, í 2022.',
+      highlight: '7,8%',
+      seriesLabel: 'Brúkaraprísir, árlig broyting, %'
+    }
+  },
+  lu: {
+    name: 'Luksemborg',
+    office: 'Hag- og búskapargranskingarstovan í Luksemborg',
+    licence: 'CC0 1.0',
+    example: {
+      question: 'Hvussu stórt er arbeiðsloysið í Luksemborg?',
+      answer:
+        'Arbeiðsloysið í Luksemborg var 6,4% í oktober 2026, árstíðarjavnað. Í november 2025 var tað 6,2%.',
+      highlight: '6,4%',
+      seriesLabel: 'Arbeiðsloysi, árstíðarjavnað, %'
+    }
+  },
+  es: {
+    name: 'Spania',
+    office: 'Hagstovan í Spania',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvussu stórt er arbeiðsloysið í Spania?',
+      answer:
+        'Arbeiðsloysið í Spania var 10,18% í 3. ársfjórðingi 2026. Í 3. ársfjórðingi 2025 var tað 10,45%.',
+      highlight: '10,18%',
+      seriesLabel: 'Arbeiðsloysi, %'
+    }
+  },
+  pt: {
+    name: 'Portugal',
+    office: 'Hagstovan í Portugal',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvussu stórt er arbeiðsloysið í Portugal?',
+      answer:
+        'Arbeiðsloysið í Portugal var 5,7% í september 2026. Í oktober 2025 var tað 5,9%.',
+      highlight: '5,7%',
+      seriesLabel: 'Arbeiðsloysi, %'
+    }
+  },
+  fr: {
+    name: 'Frakland',
+    office: 'Hag- og búskapargranskingarstovan í Fraklandi',
+    licence: 'Opið loyvi 2.0 (Etalab)',
+    example: {
+      question: 'Hvør er prísvøksturin í Fraklandi?',
+      answer:
+        'Brúkaraprísirnir í Fraklandi hækkaðu 3,0% í 12 mánaðirnar fram til september 2026. Í oktober 2025 var árliga hækkingin 0,9%.',
+      highlight: '3,0%',
+      seriesLabel: 'Brúkaraprísir, 12 mánaða broyting, %'
+    }
   }
 };

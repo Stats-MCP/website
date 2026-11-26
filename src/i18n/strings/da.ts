@@ -27,7 +27,7 @@ export const da: UiStrings = {
       description: 'Denne side findes ikke på StatsMCP.'
     },
     countryLive: {
-      title: 'MCP-server med officiel statistik om {country} — StatsMCP',
+      title: 'MCP-server: officiel statistik om {country} — StatsMCP',
       description:
         'Spørg Claude, ChatGPT eller Cursor om officiel statistik for {country} fra {database} ({office}). Gratis MCP-endpoint med kilder.'
     },

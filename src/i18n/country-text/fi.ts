@@ -168,5 +168,101 @@ export const fi: CountryText = {
       highlight: '4,3 %',
       seriesLabel: 'Kuluttajahinnat, 12 kuukauden muutos, %'
     }
+  },
+  ax: {
+    name: 'Ahvenanmaa',
+    office: 'Ahvenanmaan tilasto- ja tutkimustoimisto',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Mikä on Ahvenanmaan viimeisin inflaatio?',
+      answer:
+        'Kuluttajahinnat nousivat Ahvenanmaalla 2,5 % lokakuuhun 2026 päättyneiden 12 kuukauden aikana. Marraskuussa 2025 ne olivat 0,8 % alemmat kuin vuotta aiemmin.',
+      highlight: '2,5 %',
+      seriesLabel: 'Kuluttajahinnat, 12 kuukauden muutos, %'
+    }
+  },
+  mk: {
+    name: 'Pohjois-Makedonia',
+    office: 'Pohjois-Makedonian tasavallan valtion tilastovirasto',
+    licence: 'Vapaa uudelleenkäyttö lähde mainiten',
+    example: {
+      question: 'Mikä on Pohjois-Makedonian inflaatio?',
+      answer:
+        'Kuluttajahinnat nousivat Pohjois-Makedoniassa 3,3 % lokakuuhun 2026 päättyneiden 12 kuukauden aikana. Huhtikuussa 2026 vuosinousu oli 5,7 %.',
+      highlight: '3,3 %',
+      seriesLabel: 'Kuluttajahinnat, 12 kuukauden muutos, %'
+    }
+  },
+  xk: {
+    name: 'Kosovo',
+    office: 'Kosovon tilastovirasto',
+    licence: 'Vapaa uudelleenkäyttö lähde mainiten',
+    example: {
+      question: 'Mikä on Kosovon inflaatio?',
+      answer:
+        'Kuluttajahinnat (YKHI) nousivat Kosovossa 6,7 % maaliskuuhun 2026 päättyneiden 12 kuukauden aikana. Huhtikuussa 2025 vuosinousu oli 3,0 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Kuluttajahinnat (YKHI), 12 kuukauden muutos, %'
+    }
+  },
+  md: {
+    name: 'Moldova',
+    office: 'Moldovan tasavallan kansallinen tilastotoimisto',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kuinka nopeasti hinnat nousivat Moldovassa viime vuonna?',
+      answer:
+        'Kuluttajahinnat nousivat Moldovassa 7,8 % vuonna 2025. Suurin nousu viimeisten 12 vuoden aikana oli 28,7 % vuonna 2022.',
+      highlight: '7,8 %',
+      seriesLabel: 'Kuluttajahinnat, vuosimuutos, %'
+    }
+  },
+  lu: {
+    name: 'Luxemburg',
+    office: 'Luxemburgin kansallinen tilasto- ja taloustutkimuslaitos',
+    licence: 'CC0 1.0',
+    example: {
+      question: 'Mikä on Luxemburgin työttömyysaste?',
+      answer:
+        'Luxemburgin kausitasoitettu työttömyysaste oli 6,4 % lokakuussa 2026. Marraskuussa 2025 se oli 6,2 %.',
+      highlight: '6,4 %',
+      seriesLabel: 'Työttömyysaste, kausitasoitettu, %'
+    }
+  },
+  es: {
+    name: 'Espanja',
+    office: 'Espanjan kansallinen tilastolaitos',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Mikä on Espanjan työttömyysaste?',
+      answer:
+        'Espanjan työttömyysaste oli 10,18 % vuoden 2026 kolmannella neljänneksellä. Vuoden 2025 kolmannella neljänneksellä se oli 10,45 %.',
+      highlight: '10,18 %',
+      seriesLabel: 'Työttömyysaste, %'
+    }
+  },
+  pt: {
+    name: 'Portugali',
+    office: 'Portugalin tilastovirasto',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Mikä on Portugalin työttömyysaste?',
+      answer:
+        'Portugalin työttömyysaste oli 5,7 % syyskuussa 2026. Lokakuussa 2025 se oli 5,9 %.',
+      highlight: '5,7 %',
+      seriesLabel: 'Työttömyysaste, %'
+    }
+  },
+  fr: {
+    name: 'Ranska',
+    office: 'Ranskan kansallinen tilasto- ja taloustutkimuslaitos',
+    licence: 'Avoin lisenssi 2.0 (Etalab)',
+    example: {
+      question: 'Mikä on Ranskan inflaatio?',
+      answer:
+        'Kuluttajahinnat nousivat Ranskassa 3,0 % syyskuuhun 2026 päättyneiden 12 kuukauden aikana. Lokakuussa 2025 vuosinousu oli 0,9 %.',
+      highlight: '3,0 %',
+      seriesLabel: 'Kuluttajahinnat, 12 kuukauden muutos, %'
+    }
   }
 };

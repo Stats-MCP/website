@@ -168,5 +168,101 @@ export const et: CountryText = {
       highlight: '4,3%',
       seriesLabel: 'Tarbijahinnad, 12 kuu muutus, %'
     }
+  },
+  ax: {
+    name: 'Ahvenamaa',
+    office: 'Ahvenamaa statistika- ja uuringuamet',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Milline on viimane inflatsioon Ahvenamaal?',
+      answer:
+        'Ahvenamaa tarbijahinnad tõusid 2026. aasta oktoobriga lõppenud 12 kuuga 2,5%. 2025. aasta novembris olid need 0,8% madalamad kui aasta varem.',
+      highlight: '2,5%',
+      seriesLabel: 'Tarbijahinnad, 12 kuu muutus, %'
+    }
+  },
+  mk: {
+    name: 'Põhja-Makedoonia',
+    office: 'Põhja-Makedoonia Vabariigi riiklik statistikaamet',
+    licence: 'Vaba taaskasutus viitega allikale',
+    example: {
+      question: 'Milline on inflatsioon Põhja-Makedoonias?',
+      answer:
+        'Põhja-Makedoonia tarbijahinnad tõusid 2026. aasta oktoobriga lõppenud 12 kuuga 3,3%. 2026. aasta aprillis oli aastane tõus 5,7%.',
+      highlight: '3,3%',
+      seriesLabel: 'Tarbijahinnad, 12 kuu muutus, %'
+    }
+  },
+  xk: {
+    name: 'Kosovo',
+    office: 'Kosovo statistikaamet',
+    licence: 'Vaba taaskasutus viitega allikale',
+    example: {
+      question: 'Milline on inflatsioon Kosovos?',
+      answer:
+        'Kosovo tarbijahinnad (THHI) tõusid 2026. aasta märtsiga lõppenud 12 kuuga 6,7%. 2025. aasta aprillis oli aastane tõus 3,0%.',
+      highlight: '6,7%',
+      seriesLabel: 'Tarbijahinnad (THHI), 12 kuu muutus, %'
+    }
+  },
+  md: {
+    name: 'Moldova',
+    office: 'Moldova Vabariigi riiklik statistikabüroo',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kui kiiresti tõusid hinnad Moldovas eelmisel aastal?',
+      answer:
+        'Moldova tarbijahinnad tõusid 2025. aastal 7,8%. Viimase 12 aasta suurim tõus oli 28,7%, 2022. aastal.',
+      highlight: '7,8%',
+      seriesLabel: 'Tarbijahinnad, aastane muutus, %'
+    }
+  },
+  lu: {
+    name: 'Luksemburg',
+    office: 'Luksemburgi riiklik statistika- ja majandusuuringute instituut',
+    licence: 'CC0 1.0',
+    example: {
+      question: 'Kui suur on töötuse määr Luksemburgis?',
+      answer:
+        'Luksemburgi töötuse määr oli 2026. aasta oktoobris 6,4%, sesoonselt korrigeeritud. 2025. aasta novembris oli see 6,2%.',
+      highlight: '6,4%',
+      seriesLabel: 'Töötuse määr, sesoonselt korrigeeritud, %'
+    }
+  },
+  es: {
+    name: 'Hispaania',
+    office: 'Hispaania riiklik statistikainstituut',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kui suur on töötuse määr Hispaanias?',
+      answer:
+        'Hispaania töötuse määr oli 2026. aasta III kvartalis 10,18%. 2025. aasta III kvartalis oli see 10,45%.',
+      highlight: '10,18%',
+      seriesLabel: 'Töötuse määr, %'
+    }
+  },
+  pt: {
+    name: 'Portugal',
+    office: 'Portugali statistikaamet',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kui suur on töötuse määr Portugalis?',
+      answer:
+        'Portugali töötuse määr oli 2026. aasta septembris 5,7%. 2025. aasta oktoobris oli see 5,9%.',
+      highlight: '5,7%',
+      seriesLabel: 'Töötuse määr, %'
+    }
+  },
+  fr: {
+    name: 'Prantsusmaa',
+    office: 'Prantsusmaa riiklik statistika- ja majandusuuringute instituut',
+    licence: 'Avatud litsents 2.0 (Etalab)',
+    example: {
+      question: 'Milline on inflatsioon Prantsusmaal?',
+      answer:
+        'Prantsusmaa tarbijahinnad tõusid 2026. aasta septembriga lõppenud 12 kuuga 3,0%. 2025. aasta oktoobris oli aastane tõus 0,9%.',
+      highlight: '3,0%',
+      seriesLabel: 'Tarbijahinnad, 12 kuu muutus, %'
+    }
   }
 };

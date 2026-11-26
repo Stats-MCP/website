@@ -171,5 +171,102 @@ export const nl: CountryText = {
       highlight: '4,3 %',
       seriesLabel: 'Consumentenprijzen, verandering over 12 maanden, %'
     }
+  },
+  ax: {
+    name: 'Åland',
+    office: 'Bureau voor Statistiek en Onderzoek van Åland',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Wat is de meest recente inflatie op Åland?',
+      answer:
+        'De consumentenprijzen op Åland stegen met 2,5 % in de 12 maanden tot oktober 2026. In november 2025 lagen ze 0,8 % lager dan een jaar eerder.',
+      highlight: '2,5 %',
+      seriesLabel: 'Consumentenprijzen, verandering over 12 maanden, %'
+    }
+  },
+  mk: {
+    name: 'Noord-Macedonië',
+    office: 'Staatsbureau voor de Statistiek van de Republiek Noord-Macedonië',
+    licence: 'Vrij hergebruik met bronvermelding',
+    example: {
+      question: 'Hoe hoog is de inflatie in Noord-Macedonië?',
+      answer:
+        'De consumentenprijzen in Noord-Macedonië stegen met 3,3 % in de 12 maanden tot oktober 2026. In april 2026 was de jaarlijkse stijging 5,7 %.',
+      highlight: '3,3 %',
+      seriesLabel: 'Consumentenprijzen, verandering over 12 maanden, %'
+    }
+  },
+  xk: {
+    name: 'Kosovo',
+    office: 'Statistiekagentschap van Kosovo',
+    licence: 'Vrij hergebruik met bronvermelding',
+    example: {
+      question: 'Hoe hoog is de inflatie in Kosovo?',
+      answer:
+        'De consumentenprijzen in Kosovo (HICP) stegen met 6,7 % in de 12 maanden tot maart 2026. In april 2025 was de jaarlijkse stijging 3,0 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Consumentenprijzen (HICP), verandering over 12 maanden, %'
+    }
+  },
+  md: {
+    name: 'Moldavië',
+    office: 'Nationaal Bureau voor de Statistiek van de Republiek Moldavië',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hoe snel stegen de prijzen in Moldavië vorig jaar?',
+      answer:
+        'De consumentenprijzen in Moldavië stegen met 7,8 % in 2025. De grootste stijging in de afgelopen 12 jaar was 28,7 %, in 2022.',
+      highlight: '7,8 %',
+      seriesLabel: 'Consumentenprijzen, jaarlijkse verandering, %'
+    }
+  },
+  lu: {
+    name: 'Luxemburg',
+    office:
+      'Nationaal Instituut voor de Statistiek en Economische Studies van Luxemburg',
+    licence: 'CC0 1.0',
+    example: {
+      question: 'Hoe hoog is de werkloosheid in Luxemburg?',
+      answer:
+        'De werkloosheid in Luxemburg was 6,4 % in oktober 2026, voor seizoensinvloeden gecorrigeerd. In november 2025 was die 6,2 %.',
+      highlight: '6,4 %',
+      seriesLabel: 'Werkloosheid, voor seizoensinvloeden gecorrigeerd, %'
+    }
+  },
+  es: {
+    name: 'Spanje',
+    office: 'Nationaal Instituut voor de Statistiek van Spanje',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hoe hoog is de werkloosheid in Spanje?',
+      answer:
+        'De werkloosheid in Spanje was 10,18 % in het derde kwartaal van 2026. In het derde kwartaal van 2025 was die 10,45 %.',
+      highlight: '10,18 %',
+      seriesLabel: 'Werkloosheid, %'
+    }
+  },
+  pt: {
+    name: 'Portugal',
+    office: 'Statistisch bureau van Portugal',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hoe hoog is de werkloosheid in Portugal?',
+      answer:
+        'De werkloosheid in Portugal was 5,7 % in september 2026. In oktober 2025 was die 5,9 %.',
+      highlight: '5,7 %',
+      seriesLabel: 'Werkloosheid, %'
+    }
+  },
+  fr: {
+    name: 'Frankrijk',
+    office: 'Nationaal Instituut voor de Statistiek en Economische Studies',
+    licence: 'Open licentie 2.0 (Etalab)',
+    example: {
+      question: 'Hoe hoog is de inflatie in Frankrijk?',
+      answer:
+        'De consumentenprijzen in Frankrijk stegen met 3,0 % in de 12 maanden tot september 2026. In oktober 2025 was de jaarlijkse stijging 0,9 %.',
+      highlight: '3,0 %',
+      seriesLabel: 'Consumentenprijzen, verandering over 12 maanden, %'
+    }
   }
 };

@@ -170,5 +170,103 @@ export const de: CountryText = {
       highlight: '4,3 %',
       seriesLabel: 'Verbraucherpreise, Veränderung über 12 Monate, %'
     }
+  },
+  ax: {
+    name: 'Åland',
+    office: 'Statistik- und Forschungsamt Ålands',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Wie hoch ist die aktuelle Inflationsrate auf Åland?',
+      answer:
+        'Die Verbraucherpreise auf Åland stiegen in den 12 Monaten bis Oktober 2026 um 2,5 %. Im November 2025 lagen sie um 0,8 % niedriger als ein Jahr zuvor.',
+      highlight: '2,5 %',
+      seriesLabel: 'Verbraucherpreise, Veränderung über 12 Monate, %'
+    }
+  },
+  mk: {
+    name: 'Nordmazedonien',
+    office: 'Staatliches Statistikamt der Republik Nordmazedonien',
+    licence: 'Freie Weiterverwendung mit Quellenangabe',
+    example: {
+      question: 'Wie hoch ist die Inflationsrate in Nordmazedonien?',
+      answer:
+        'Die Verbraucherpreise in Nordmazedonien stiegen in den 12 Monaten bis Oktober 2026 um 3,3 %. Im April 2026 betrug der Anstieg zum Vorjahr 5,7 %.',
+      highlight: '3,3 %',
+      seriesLabel: 'Verbraucherpreise, Veränderung über 12 Monate, %'
+    }
+  },
+  xk: {
+    name: 'Kosovo',
+    office: 'Statistikagentur des Kosovo',
+    licence: 'Freie Weiterverwendung mit Quellenangabe',
+    example: {
+      question: 'Wie hoch ist die Inflationsrate im Kosovo?',
+      answer:
+        'Die Verbraucherpreise im Kosovo (HVPI) stiegen in den 12 Monaten bis März 2026 um 6,7 %. Im April 2025 betrug der Anstieg zum Vorjahr 3,0 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Verbraucherpreise (HVPI), Veränderung über 12 Monate, %'
+    }
+  },
+  md: {
+    name: 'Moldau',
+    office: 'Nationales Statistikamt der Republik Moldau',
+    licence: 'CC BY 4.0',
+    example: {
+      question:
+        'Wie stark sind die Preise in Moldau im vergangenen Jahr gestiegen?',
+      answer:
+        'Die Verbraucherpreise in Moldau stiegen 2025 um 7,8 %. Der stärkste Anstieg der letzten 12 Jahre betrug 28,7 % im Jahr 2022.',
+      highlight: '7,8 %',
+      seriesLabel: 'Verbraucherpreise, Veränderung zum Vorjahr, %'
+    }
+  },
+  lu: {
+    name: 'Luxemburg',
+    office:
+      'Nationales Institut für Statistik und Wirtschaftsstudien des Großherzogtums Luxemburg',
+    licence: 'CC0 1.0',
+    example: {
+      question: 'Wie hoch ist die Arbeitslosenquote in Luxemburg?',
+      answer:
+        'Die Arbeitslosenquote in Luxemburg lag im Oktober 2026 saisonbereinigt bei 6,4 %. Im November 2025 lag sie bei 6,2 %.',
+      highlight: '6,4 %',
+      seriesLabel: 'Arbeitslosenquote, saisonbereinigt, %'
+    }
+  },
+  es: {
+    name: 'Spanien',
+    office: 'Nationales Statistikinstitut Spaniens',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Wie hoch ist die Arbeitslosenquote in Spanien?',
+      answer:
+        'Die Arbeitslosenquote in Spanien lag im 3. Quartal 2026 bei 10,18 %. Im 3. Quartal 2025 lag sie bei 10,45 %.',
+      highlight: '10,18 %',
+      seriesLabel: 'Arbeitslosenquote, %'
+    }
+  },
+  pt: {
+    name: 'Portugal',
+    office: 'Statistisches Amt Portugals',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Wie hoch ist die Arbeitslosenquote in Portugal?',
+      answer:
+        'Die Arbeitslosenquote in Portugal lag im September 2026 bei 5,7 %. Im Oktober 2025 lag sie bei 5,9 %.',
+      highlight: '5,7 %',
+      seriesLabel: 'Arbeitslosenquote, %'
+    }
+  },
+  fr: {
+    name: 'Frankreich',
+    office: 'Nationales Institut für Statistik und Wirtschaftsstudien',
+    licence: 'Offene Lizenz 2.0 (Etalab)',
+    example: {
+      question: 'Wie hoch ist die Inflationsrate in Frankreich?',
+      answer:
+        'Die Verbraucherpreise in Frankreich stiegen in den 12 Monaten bis September 2026 um 3,0 %. Im Oktober 2025 betrug der Anstieg zum Vorjahr 0,9 %.',
+      highlight: '3,0 %',
+      seriesLabel: 'Verbraucherpreise, Veränderung über 12 Monate, %'
+    }
   }
 };

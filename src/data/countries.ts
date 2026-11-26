@@ -898,6 +898,392 @@ const baseCountries: Country[] = [
         { period: '2026M09', value: 4.3 }
       ]
     }
+  },
+  {
+    id: 'ax',
+    slug: 'aland-islands',
+    code: 'AX',
+    name: { en: 'Åland Islands' },
+    database: {
+      name: 'PxWeb of ÅSUB',
+      url: 'https://pxweb.asub.ax/PXWeb/pxweb/en/Statistik/'
+    },
+    office: {
+      name: 'ÅSUB',
+      fullName: { en: 'Statistics and Research Åland' },
+      url: 'https://www.asub.ax/en'
+    },
+    licence: {
+      label: { en: 'CC BY 4.0' },
+      url: 'https://www.asub.ax/sv/om-asub/om-asubax/anvandarvillkor'
+    },
+    dataLanguages: ['sv', 'en'],
+    status: 'live',
+    localPackage: '@statsmcp/asub',
+    example: {
+      question: {
+        en: 'What is the latest inflation rate in the Åland Islands?'
+      },
+      answer: {
+        en: 'Consumer prices in the Åland Islands rose 2.5% in the 12 months to October 2026. In November 2025, they were 0.8% lower than a year earlier.'
+      },
+      highlight: { en: '2.5%' },
+      source: 'ÅSUB, table KO011',
+      sourceUrl:
+        'https://pxweb.asub.ax/PXWeb/pxweb/en/Statistik/Statistik__KO/KO011.px/',
+      seriesLabel: { en: 'Consumer prices, 12-month change, %' },
+      decimals: 1,
+      series: [
+        { period: '2025M11', value: -0.8 },
+        { period: '2025M12', value: -0.7 },
+        { period: '2026M01', value: -0.8 },
+        { period: '2026M02', value: -0.9 },
+        { period: '2026M03', value: 0 },
+        { period: '2026M04', value: 1.1 },
+        { period: '2026M05', value: 1.7 },
+        { period: '2026M06', value: 1.5 },
+        { period: '2026M07', value: 1.6 },
+        { period: '2026M08', value: 1.9 },
+        { period: '2026M09', value: 2.3 },
+        { period: '2026M10', value: 2.5 }
+      ]
+    }
+  },
+  {
+    id: 'mk',
+    slug: 'north-macedonia',
+    code: 'MK',
+    name: { en: 'North Macedonia' },
+    database: {
+      name: 'MakStat',
+      url: 'https://makstat.stat.gov.mk/PXWeb/pxweb/en/MakStat/'
+    },
+    office: {
+      name: 'SSO',
+      fullName: {
+        en: 'State Statistical Office of the Republic of North Macedonia'
+      },
+      url: 'https://www.stat.gov.mk/Default_en.aspx'
+    },
+    licence: {
+      label: { en: 'Free reuse with attribution' },
+      url: 'https://www.stat.mk/en/about-us/policies-and-strategies/open-data/'
+    },
+    dataLanguages: ['mk', 'en'],
+    status: 'live',
+    localPackage: '@statsmcp/makstat',
+    example: {
+      question: { en: 'What is the inflation rate in North Macedonia?' },
+      answer: {
+        en: 'Consumer prices in North Macedonia rose 3.3% in the 12 months to October 2026. In April 2026, the annual rise was 5.7%.'
+      },
+      highlight: { en: '3.3%' },
+      source: 'State Statistical Office, table 121',
+      sourceUrl:
+        'https://makstat.stat.gov.mk/PXWeb/pxweb/en/MakStat/MakStat__Ceni__IndeksTrosZivot__TrosociZivot/121_CeniTr_Mk_IndTroZi_ecoicop_ml.px/',
+      seriesLabel: { en: 'Consumer prices, 12-month change, %' },
+      decimals: 1,
+      series: [
+        { period: '2025M11', value: 4 },
+        { period: '2025M12', value: 4.1 },
+        { period: '2026M01', value: 3.2 },
+        { period: '2026M02', value: 2.9 },
+        { period: '2026M03', value: 4.9 },
+        { period: '2026M04', value: 5.7 },
+        { period: '2026M05', value: 4.8 },
+        { period: '2026M06', value: 3.4 },
+        { period: '2026M07', value: 2.3 },
+        { period: '2026M08', value: 2.6 },
+        { period: '2026M09', value: 2.7 },
+        { period: '2026M10', value: 3.3 }
+      ]
+    }
+  },
+  {
+    id: 'xk',
+    slug: 'kosovo',
+    code: 'XK',
+    name: { en: 'Kosovo' },
+    database: {
+      name: 'ASKdata',
+      url: 'https://askdata.rks-gov.net/pxweb/en/ASKdata/'
+    },
+    office: {
+      name: 'KAS',
+      fullName: { en: 'Kosovo Agency of Statistics' },
+      url: 'https://ask.rks-gov.net/'
+    },
+    licence: {
+      label: { en: 'Free reuse with attribution' }
+    },
+    dataLanguages: ['sq', 'en'],
+    status: 'live',
+    localPackage: '@statsmcp/kas',
+    example: {
+      question: { en: 'What is the inflation rate in Kosovo?' },
+      answer: {
+        en: 'Consumer prices in Kosovo (HICP) rose 6.7% in the 12 months to March 2026. In April 2025, the annual rise was 3.0%.'
+      },
+      highlight: { en: '6.7%' },
+      source: 'KAS, table cpinew2',
+      sourceUrl:
+        'https://askdata.rks-gov.net/pxweb/en/ASKdata/ASKdata__Prices__Consumer%20Price%20Index__Monthly%20indicators/cpinew2.px/',
+      seriesLabel: { en: 'Consumer prices (HICP), 12-month change, %' },
+      decimals: 1,
+      series: [
+        { period: '2025M04', value: 3 },
+        { period: '2025M05', value: 3.6 },
+        { period: '2025M06', value: 4.3 },
+        { period: '2025M07', value: 4.3 },
+        { period: '2025M08', value: 4.5 },
+        { period: '2025M09', value: 4.7 },
+        { period: '2025M10', value: 5.1 },
+        { period: '2025M11', value: 5.3 },
+        { period: '2025M12', value: 5.3 },
+        { period: '2026M01', value: 5.8 },
+        { period: '2026M02', value: 6 },
+        { period: '2026M03', value: 6.7 }
+      ]
+    }
+  },
+  {
+    id: 'md',
+    slug: 'moldova',
+    code: 'MD',
+    name: { en: 'Moldova' },
+    database: {
+      name: 'StatBank',
+      url: 'https://statbank.statistica.md/PxWeb/pxweb/en/'
+    },
+    office: {
+      name: 'NBS',
+      fullName: {
+        en: 'National Bureau of Statistics of the Republic of Moldova'
+      },
+      url: 'https://statistica.gov.md/en'
+    },
+    licence: {
+      label: { en: 'CC BY 4.0' },
+      url: 'https://statistica.gov.md/en/copyright-139.html'
+    },
+    dataLanguages: ['ro', 'en'],
+    tables: 1746,
+    status: 'live',
+    localPackage: '@statsmcp/bns',
+    example: {
+      question: { en: 'How fast did prices rise in Moldova last year?' },
+      answer: {
+        en: 'Consumer prices in Moldova rose 7.8% in 2025. The largest rise in the last 12 years was 28.7%, in 2022.'
+      },
+      highlight: { en: '7.8%' },
+      source: 'NBS, table PRE010100',
+      sourceUrl:
+        'https://statbank.statistica.md/PxWeb/pxweb/en/40%20Statistica%20economica/40%20Statistica%20economica__05%20PRE__PRE010__serii%20anuale/PRE010100.px/',
+      seriesLabel: { en: 'Consumer prices, annual change, %' },
+      decimals: 1,
+      series: [
+        { period: '2014', value: 5.1 },
+        { period: '2015', value: 9.7 },
+        { period: '2016', value: 6.4 },
+        { period: '2017', value: 6.6 },
+        { period: '2018', value: 3.1 },
+        { period: '2019', value: 4.8 },
+        { period: '2020', value: 3.8 },
+        { period: '2021', value: 5.1 },
+        { period: '2022', value: 28.7 },
+        { period: '2023', value: 13.4 },
+        { period: '2024', value: 4.7 },
+        { period: '2025', value: 7.8 }
+      ]
+    }
+  },
+  {
+    id: 'lu',
+    slug: 'luxembourg',
+    code: 'LU',
+    name: { en: 'Luxembourg' },
+    database: { name: 'LUSTAT', url: 'https://lustat.statec.lu/' },
+    office: {
+      name: 'STATEC',
+      fullName: {
+        en: 'National Institute of Statistics and Economic Studies of Luxembourg'
+      },
+      url: 'https://statistiques.public.lu/en.html'
+    },
+    licence: {
+      label: { en: 'CC0 1.0' },
+      url: 'https://statistiques.public.lu/en/support/notice.html'
+    },
+    dataLanguages: ['en', 'fr'],
+    tables: 907,
+    status: 'live',
+    localPackage: '@statsmcp/statec',
+    example: {
+      question: { en: 'What is the unemployment rate in Luxembourg?' },
+      answer: {
+        en: 'The seasonally adjusted unemployment rate in Luxembourg was 6.4% in October 2026. In November 2025, it was 6.2%.'
+      },
+      highlight: { en: '6.4%' },
+      source: 'STATEC, table B3019',
+      sourceUrl:
+        'https://lustat.statec.lu/vis?df[ds]=ds-release&df[id]=DF_B3019&df[ag]=LU1&lc=en',
+      seriesLabel: { en: 'Unemployment rate, seasonally adjusted, %' },
+      decimals: 1,
+      series: [
+        { period: '2025M11', value: 6.2 },
+        { period: '2025M12', value: 6.2 },
+        { period: '2026M01', value: 6.3 },
+        { period: '2026M02', value: 6.3 },
+        { period: '2026M03', value: 6.3 },
+        { period: '2026M04', value: 6.3 },
+        { period: '2026M05', value: 6.3 },
+        { period: '2026M06', value: 6.4 },
+        { period: '2026M07', value: 6.3 },
+        { period: '2026M08', value: 6.5 },
+        { period: '2026M09', value: 6.4 },
+        { period: '2026M10', value: 6.4 }
+      ]
+    }
+  },
+  {
+    id: 'es',
+    slug: 'spain',
+    code: 'ES',
+    name: { en: 'Spain' },
+    database: { name: 'INEbase', url: 'https://www.ine.es/en/' },
+    office: {
+      name: 'INE',
+      fullName: { en: 'National Statistics Institute of Spain' },
+      url: 'https://www.ine.es/en/'
+    },
+    licence: {
+      label: { en: 'CC BY 4.0' },
+      url: 'https://www.ine.es/dyngs/AYU/index.htm?cid=125'
+    },
+    dataLanguages: ['es', 'en'],
+    tables: 6968,
+    status: 'live',
+    localPackage: '@statsmcp/ine-es',
+    example: {
+      question: { en: 'What is the unemployment rate in Spain?' },
+      answer: {
+        en: 'The unemployment rate in Spain was 10.18% in the third quarter of 2026. In the third quarter of 2025, it was 10.45%.'
+      },
+      highlight: { en: '10.18%' },
+      source: 'INE, table 65219',
+      sourceUrl: 'https://www.ine.es/jaxiT3/Tabla.htm?t=65219&L=1',
+      seriesLabel: { en: 'Unemployment rate, %' },
+      decimals: 2,
+      series: [
+        { period: '2023Q4', value: 11.8 },
+        { period: '2024Q1', value: 12.29 },
+        { period: '2024Q2', value: 11.27 },
+        { period: '2024Q3', value: 11.21 },
+        { period: '2024Q4', value: 10.61 },
+        { period: '2025Q1', value: 11.36 },
+        { period: '2025Q2', value: 10.29 },
+        { period: '2025Q3', value: 10.45 },
+        { period: '2025Q4', value: 9.93 },
+        { period: '2026Q1', value: 10.83 },
+        { period: '2026Q2', value: 9.87 },
+        { period: '2026Q3', value: 10.18 }
+      ]
+    }
+  },
+  {
+    id: 'pt',
+    slug: 'portugal',
+    code: 'PT',
+    name: { en: 'Portugal' },
+    database: {
+      name: 'INE database',
+      url: 'https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_base_dados&xlang=en'
+    },
+    office: {
+      name: 'INE',
+      fullName: { en: 'Statistics Portugal' },
+      url: 'https://www.ine.pt/xportal/xmain?xpgid=ine_main&xpid=INE&xlang=en'
+    },
+    licence: {
+      label: { en: 'CC BY 4.0' },
+      url: 'https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_cont_inst&INST=3585857&xlang=en'
+    },
+    dataLanguages: ['pt', 'en'],
+    tables: 13287,
+    status: 'live',
+    localPackage: '@statsmcp/ine-pt',
+    example: {
+      question: { en: 'What is the unemployment rate in Portugal?' },
+      answer: {
+        en: 'The unemployment rate in Portugal was 5.7% in September 2026. In October 2025, it was 5.9%.'
+      },
+      highlight: { en: '5.7%' },
+      source: 'INE, indicator 0007975',
+      sourceUrl:
+        'https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0007975&contexto=bd&selTab=tab2&xlang=en',
+      seriesLabel: { en: 'Unemployment rate, %' },
+      decimals: 1,
+      series: [
+        { period: '2025M10', value: 5.9 },
+        { period: '2025M11', value: 5.8 },
+        { period: '2025M12', value: 5.8 },
+        { period: '2026M01', value: 6 },
+        { period: '2026M02', value: 6.2 },
+        { period: '2026M03', value: 6 },
+        { period: '2026M04', value: 5.6 },
+        { period: '2026M05', value: 5.3 },
+        { period: '2026M06', value: 5.4 },
+        { period: '2026M07', value: 5.4 },
+        { period: '2026M08', value: 5.6 },
+        { period: '2026M09', value: 5.7 }
+      ]
+    }
+  },
+  {
+    id: 'fr',
+    slug: 'france',
+    code: 'FR',
+    name: { en: 'France' },
+    database: { name: 'Melodi', url: 'https://catalogue-donnees.insee.fr/en/' },
+    office: {
+      name: 'INSEE',
+      fullName: { en: 'National Institute of Statistics and Economic Studies' },
+      url: 'https://www.insee.fr/en/accueil'
+    },
+    licence: {
+      label: { en: 'Open Licence 2.0 (Etalab)' },
+      url: 'https://www.etalab.gouv.fr/licence-ouverte-open-licence'
+    },
+    dataLanguages: ['fr', 'en'],
+    tables: 163,
+    status: 'live',
+    localPackage: '@statsmcp/insee',
+    example: {
+      question: { en: 'What is the inflation rate in France?' },
+      answer: {
+        en: 'Consumer prices in France rose 3.0% in the 12 months to September 2026. In October 2025, the annual rise was 0.9%.'
+      },
+      highlight: { en: '3.0%' },
+      source: 'INSEE, dataset DS_IPC_PRINC',
+      sourceUrl:
+        'https://catalogue-donnees.insee.fr/en/catalogue/recherche/DS_IPC_PRINC',
+      seriesLabel: { en: 'Consumer prices, 12-month change, %' },
+      decimals: 1,
+      series: [
+        { period: '2025M10', value: 0.9 },
+        { period: '2025M11', value: 0.9 },
+        { period: '2025M12', value: 0.8 },
+        { period: '2026M01', value: 0.3 },
+        { period: '2026M02', value: 0.9 },
+        { period: '2026M03', value: 1.7 },
+        { period: '2026M04', value: 2.2 },
+        { period: '2026M05', value: 2.4 },
+        { period: '2026M06', value: 1.8 },
+        { period: '2026M07', value: 2.1 },
+        { period: '2026M08', value: 2.4 },
+        { period: '2026M09', value: 3 }
+      ]
+    }
   }
 ];
 
