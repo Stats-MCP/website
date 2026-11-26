@@ -9,8 +9,9 @@ import { sparklinePoints } from '@/lib/sparkline';
 
 const require = createRequire(import.meta.url);
 
-const serifStack = 'Newsreader, Newsreader Ext';
-const monoStack = 'Plex Mono, Plex Mono Ext';
+// Newsreader has no Cyrillic, so Macedonian text falls back to IBM Plex Sans.
+const serifStack = 'Newsreader, Newsreader Ext, Plex Sans Cyrillic';
+const monoStack = 'Plex Mono, Plex Mono Ext, Plex Mono Cyrillic';
 
 const colors = { ...brandColors, subtle: '#555555' };
 
@@ -36,14 +37,46 @@ function loadFonts(): Promise<Parameters<typeof satori>[1]['fonts']> {
     font('newsreader/files/newsreader-latin-ext-400-normal.woff'),
     font('newsreader/files/newsreader-latin-600-normal.woff'),
     font('ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff'),
-    font('ibm-plex-mono/files/ibm-plex-mono-latin-ext-400-normal.woff')
-  ]).then(([serif, serifExt, serifBold, mono, monoExt]) => [
-    { name: 'Newsreader', data: serif, weight: 400, style: 'normal' },
-    { name: 'Newsreader Ext', data: serifExt, weight: 400, style: 'normal' },
-    { name: 'Newsreader', data: serifBold, weight: 600, style: 'normal' },
-    { name: 'Plex Mono', data: mono, weight: 400, style: 'normal' },
-    { name: 'Plex Mono Ext', data: monoExt, weight: 400, style: 'normal' }
-  ]);
+    font('ibm-plex-mono/files/ibm-plex-mono-latin-ext-400-normal.woff'),
+    font('ibm-plex-mono/files/ibm-plex-mono-cyrillic-400-normal.woff'),
+    font('ibm-plex-sans/files/ibm-plex-sans-cyrillic-400-normal.woff'),
+    font('ibm-plex-sans/files/ibm-plex-sans-cyrillic-600-normal.woff')
+  ]).then(
+    ([
+      serif,
+      serifExt,
+      serifBold,
+      mono,
+      monoExt,
+      monoCyr,
+      sansCyr,
+      sansCyrBold
+    ]) => [
+      { name: 'Newsreader', data: serif, weight: 400, style: 'normal' },
+      { name: 'Newsreader Ext', data: serifExt, weight: 400, style: 'normal' },
+      { name: 'Newsreader', data: serifBold, weight: 600, style: 'normal' },
+      { name: 'Plex Mono', data: mono, weight: 400, style: 'normal' },
+      { name: 'Plex Mono Ext', data: monoExt, weight: 400, style: 'normal' },
+      {
+        name: 'Plex Mono Cyrillic',
+        data: monoCyr,
+        weight: 400,
+        style: 'normal'
+      },
+      {
+        name: 'Plex Sans Cyrillic',
+        data: sansCyr,
+        weight: 400,
+        style: 'normal'
+      },
+      {
+        name: 'Plex Sans Cyrillic',
+        data: sansCyrBold,
+        weight: 600,
+        style: 'normal'
+      }
+    ]
+  );
   return fontsPromise;
 }
 

@@ -11,7 +11,12 @@ export const locales = [
   'hr',
   'nl',
   'de',
-  'fr'
+  'fr',
+  'mk',
+  'sq',
+  'ro',
+  'es',
+  'pt'
 ] as const;
 
 export type Locale = (typeof locales)[number];
@@ -41,7 +46,12 @@ export const localeTags: Record<Locale, string> = {
   hr: 'hr-HR',
   nl: 'nl-NL',
   de: 'de-DE',
-  fr: 'fr-FR'
+  fr: 'fr-FR',
+  mk: 'mk-MK',
+  sq: 'sq',
+  ro: 'ro',
+  es: 'es-ES',
+  pt: 'pt-PT'
 };
 
 /** Each language in its own name, for the language menu. */
@@ -58,7 +68,12 @@ export const localeNames: Record<Locale, string> = {
   hr: 'Hrvatski',
   nl: 'Nederlands',
   de: 'Deutsch',
-  fr: 'Français'
+  fr: 'Français',
+  mk: 'Македонски',
+  sq: 'Shqip',
+  ro: 'Română',
+  es: 'Español',
+  pt: 'Português'
 };
 
 /** Text per locale; English is required and is the fallback for a missing translation. */

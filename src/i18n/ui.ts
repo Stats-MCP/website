@@ -1,15 +1,20 @@
 import type { Locale } from '@/i18n/locales';
 import { da } from '@/i18n/strings/da';
 import { de } from '@/i18n/strings/de';
+import { es } from '@/i18n/strings/es';
 import { et } from '@/i18n/strings/et';
 import { fi } from '@/i18n/strings/fi';
 import { fo } from '@/i18n/strings/fo';
 import { fr } from '@/i18n/strings/fr';
 import { hr } from '@/i18n/strings/hr';
 import { isl } from '@/i18n/strings/is';
+import { mk } from '@/i18n/strings/mk';
 import { nb } from '@/i18n/strings/nb';
 import { nl } from '@/i18n/strings/nl';
+import { pt } from '@/i18n/strings/pt';
+import { ro } from '@/i18n/strings/ro';
 import { sl } from '@/i18n/strings/sl';
+import { sq } from '@/i18n/strings/sq';
 import { sv } from '@/i18n/strings/sv';
 
 export interface FaqItem {
@@ -437,7 +442,12 @@ export const ui: Record<Locale, UiStrings> = {
   hr,
   nl,
   de,
-  fr
+  fr,
+  mk,
+  sq,
+  ro,
+  es,
+  pt
 };
 
 export function fill(template: string, values: Record<string, string>): string {

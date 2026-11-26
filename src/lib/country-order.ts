@@ -14,7 +14,13 @@ const LOCALE_COUNTRY: Partial<Record<Locale, string>> = {
   fo: 'fo',
   et: 'ee',
   hr: 'hr',
-  nl: 'nl'
+  nl: 'nl',
+  fr: 'fr',
+  mk: 'mk',
+  sq: 'xk',
+  ro: 'md',
+  es: 'es',
+  pt: 'pt'
 };
 
 function firstThen(
