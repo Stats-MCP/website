@@ -1,0 +1,16 @@
+---
+import { clientGuides } from '@/data/client-guides';
+import ClientGuidePage from '@/views/ClientGuidePage.astro';
+
+import type { GetStaticPaths } from 'astro';
+
+export const getStaticPaths = (() =>
+  clientGuides.map((guide) => ({
+    params: { client: guide.clientId },
+    props: { guide }
+  }))) satisfies GetStaticPaths;
+
+const { guide } = Astro.props;
+---
+
+<ClientGuidePage guide={guide} />

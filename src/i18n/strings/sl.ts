@@ -146,7 +146,8 @@ export const sl: UiStrings = {
     otherClients: 'Drugi odjemalci',
     runLocally: 'Lokalni zagon',
     allCountries: 'katera koli država',
-    oneOfficeLink: 'Povežite se samo z enim uradom'
+    oneOfficeLink: 'Povežite se samo z enim uradom',
+    guideLink: 'Navodila po korakih'
   },
   countryPage: {
     title: '{country}: uradna statistika v vašem pomočniku UI.',
@@ -228,6 +229,8 @@ export const sl: UiStrings = {
     security: 'Varnost',
     builtBy: 'Izdelal',
     about: 'O projektu',
+    guides: 'Navodila za namestitev',
+    terms: 'Pogoji uporabe',
     contact: 'Kontakt'
   },
   privacy: {

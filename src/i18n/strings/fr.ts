@@ -157,7 +157,8 @@ export const fr: UiStrings = {
     otherClients: 'Autres clients',
     runLocally: 'Exécution locale',
     allCountries: 'n’importe quel pays',
-    oneOfficeLink: 'Se connecter à un seul office'
+    oneOfficeLink: 'Se connecter à un seul office',
+    guideLink: 'Guide étape par étape'
   },
   countryPage: {
     title: '{country} : les statistiques officielles dans votre assistant IA.',
@@ -239,6 +240,8 @@ export const fr: UiStrings = {
     security: 'Sécurité',
     builtBy: 'Conçu par',
     about: 'À propos',
+    guides: 'Guides d’installation',
+    terms: 'Conditions d’utilisation',
     contact: 'Contact'
   },
   privacy: {

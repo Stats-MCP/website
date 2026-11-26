@@ -152,7 +152,8 @@ export const isl: UiStrings = {
     otherClients: 'Önnur forrit',
     runLocally: 'Keyra staðbundið',
     allCountries: 'hvaða land sem er',
-    oneOfficeLink: 'Tengjast aðeins einni hagstofu'
+    oneOfficeLink: 'Tengjast aðeins einni hagstofu',
+    guideLink: 'Leiðbeiningar skref fyrir skref'
   },
   countryPage: {
     title: '{country}: opinberar hagtölur í aðstoðarmanninum þínum.',
@@ -233,6 +234,8 @@ export const isl: UiStrings = {
     security: 'Öryggi',
     builtBy: 'Smíðað af',
     about: 'Um',
+    guides: 'Uppsetningarleiðbeiningar',
+    terms: 'Notkunarskilmálar',
     contact: 'Hafa samband'
   },
   privacy: {

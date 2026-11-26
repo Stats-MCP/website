@@ -150,7 +150,8 @@ export const de: UiStrings = {
     otherClients: 'Andere Clients',
     runLocally: 'Lokal ausführen',
     allCountries: 'jedes Land',
-    oneOfficeLink: 'Nur mit einem Amt verbinden'
+    oneOfficeLink: 'Nur mit einem Amt verbinden',
+    guideLink: 'Schritt-für-Schritt-Anleitung'
   },
   countryPage: {
     title: '{country}: amtliche Statistik in Ihrem KI-Assistenten.',
@@ -232,6 +233,8 @@ export const de: UiStrings = {
     security: 'Sicherheit',
     builtBy: 'Entwickelt von',
     about: 'Über',
+    guides: 'Einrichtungsanleitungen',
+    terms: 'Nutzungsbedingungen',
     contact: 'Kontakt'
   },
   privacy: {

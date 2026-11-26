@@ -149,7 +149,8 @@ export const hr: UiStrings = {
     otherClients: 'Ostali klijenti',
     runLocally: 'Lokalno pokretanje',
     allCountries: 'bilo koja zemlja',
-    oneOfficeLink: 'Povežite se samo s jednim uredom'
+    oneOfficeLink: 'Povežite se samo s jednim uredom',
+    guideLink: 'Upute korak po korak'
   },
   countryPage: {
     title: '{country}: službena statistika u vašem AI asistentu.',
@@ -231,6 +232,8 @@ export const hr: UiStrings = {
     security: 'Sigurnost',
     builtBy: 'Izradio',
     about: 'O projektu',
+    guides: 'Upute za postavljanje',
+    terms: 'Uvjeti korištenja',
     contact: 'Kontakt'
   },
   privacy: {

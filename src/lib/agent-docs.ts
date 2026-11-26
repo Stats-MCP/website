@@ -1,3 +1,4 @@
+import { clientGuides, guidePath, guidesPath } from '@/data/client-guides';
 import { ALL_COUNTRIES_URL } from '@/data/connect-target';
 import {
   countries,
@@ -83,6 +84,10 @@ export function llmsText(): string {
     '',
     `- Full text for agents (every country, FAQ and policies): ${siteUrl}/llms-full.txt`,
     `- Countries and endpoints: ${siteUrl}/countries/`,
+    `- Setup guides: ${siteUrl}/${guidesPath}`,
+    ...clientGuides.map(
+      (guide) => `- ${guide.name} setup: ${siteUrl}/${guidePath(guide)}`
+    ),
     `- Countries as JSON: ${siteUrl}/countries.json`,
     `- MCP server card: ${siteUrl}${serverCardPath}`,
     `- About: ${siteUrl}/${aboutPage.path}`,

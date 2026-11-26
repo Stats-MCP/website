@@ -148,7 +148,8 @@ export const fo: UiStrings = {
     otherClients: 'Onnur forrit',
     runLocally: 'Koyr á egnu teldu',
     allCountries: 'hvørt land sum helst',
-    oneOfficeLink: 'Knýt teg bert at einari hagstovu'
+    oneOfficeLink: 'Knýt teg bert at einari hagstovu',
+    guideLink: 'Vegleiðing stig fyri stig'
   },
   countryPage: {
     title: '{country}: almenn hagtøl í vitlíkishjálpara tínum.',
@@ -229,6 +230,8 @@ export const fo: UiStrings = {
     security: 'Trygd',
     builtBy: 'Gjørt av',
     about: 'Um',
+    guides: 'Uppsetingarvegleiðingar',
+    terms: 'Nýtslutreytir',
     contact: 'Samband'
   },
   privacy: {

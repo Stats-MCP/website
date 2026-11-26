@@ -149,7 +149,8 @@ export const nl: UiStrings = {
     otherClients: 'Andere clients',
     runLocally: 'Lokaal draaien',
     allCountries: 'elk land',
-    oneOfficeLink: 'Maak verbinding met één bureau'
+    oneOfficeLink: 'Maak verbinding met één bureau',
+    guideLink: 'Stapsgewijze handleiding'
   },
   countryPage: {
     title: '{country}: officiële statistiek in uw AI-assistent.',
@@ -231,6 +232,8 @@ export const nl: UiStrings = {
     security: 'Beveiliging',
     builtBy: 'Gemaakt door',
     about: 'Over',
+    guides: 'Installatiehandleidingen',
+    terms: 'Gebruiksvoorwaarden',
     contact: 'Contact'
   },
   privacy: {

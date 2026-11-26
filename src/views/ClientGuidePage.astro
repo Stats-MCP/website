@@ -1,0 +1,230 @@
+---
+import Base from '@/layouts/Base.astro';
+import CodeBlock from '@/components/ui/CodeBlock.astro';
+import LinkButton from '@/components/ui/LinkButton.astro';
+import Section from '@/components/ui/Section.astro';
+import { clientGuides, guidePath, guidesHub, guidesPath, type ClientGuide } from '@/data/client-guides';
+import { clients, clientSteps } from '@/data/clients';
+import { allCountriesTarget } from '@/data/connect-target';
+import { endpoint, liveCountries } from '@/data/countries';
+import { localized } from '@/i18n/locales';
+import { ui } from '@/i18n/ui';
+import { breadcrumbData, faqData } from '@/lib/structured-data';
+
+interface Props {
+  guide: ClientGuide;
+}
+
+const { guide } = Astro.props;
+const t = ui.en;
+const client = clients.find((item) => item.id === guide.clientId);
+if (!client) throw new Error(`No client with id ${guide.clientId}`);
+const target = allCountriesTarget(t.connect.allCountries);
+const install = client.install?.(target);
+const prompts = liveCountries.flatMap((country) => (country.example ? [country.example.question.en] : [])).slice(0, 6);
+const others = clientGuides.filter((item) => item !== guide);
+const absolute = (path: string) => new URL(path, Astro.site).href;
+---
+
+<Base
+  locale="en"
+  languages={['en']}
+  title={guide.seoTitle}
+  description={guide.description}
+  path={guidePath(guide)}
+  ogSlug={`connect-${guide.clientId}`}
+  jsonLd={[
+    breadcrumbData([
+      { name: 'StatsMCP', url: absolute('/') },
+      { name: 'Setup guides', url: absolute(`/${guidesPath}`) },
+      { name: guide.name, url: absolute(`/${guidePath(guide)}`) }
+    ]),
+    faqData(guide.faq)
+  ]}>
+  <nav class="crumbs mono-label" aria-label="Breadcrumb">
+    <a href="/">StatsMCP</a> / <a href={`/${guidesPath}`}>Setup guides</a> / <span aria-current="page">{guide.name}</span>
+  </nav>
+  <Section level="h1" title={guide.title}>
+    <p class="intro">{guide.intro}</p>
+    <div class="grid">
+      <div>
+        <h2>Before you start</h2>
+        <ul>
+          {guide.requirements.map((item) => <li>{item}</li>)}
+          <li>No StatsMCP account, sign-up or API key.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Steps</h2>
+        <ol>
+          {clientSteps(client, target, 'en').map((step) => <li>{step}</li>)}
+        </ol>
+      </div>
+    </div>
+    <div class="code">
+      <CodeBlock code={client.code(target)} copyLabel={t.copy.copy} copiedLabel={t.copy.copied} />
+      {install && <LinkButton href={install.href} variant="primary">{localized(install.label, 'en')}</LinkButton>}
+    </div>
+  </Section>
+  <Section title={`Try asking ${guide.name}`}>
+    <ul class="prompts">
+      {prompts.map((prompt) => <li>{prompt}</li>)}
+    </ul>
+  </Section>
+  <Section title="Connect only one office" meta="Streamable HTTP · read-only · no sign-in">
+    <p class="lead">Each statistics office also has its own endpoint. Use it in place of the endpoint above.</p>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Office</th>
+          <th scope="col">Endpoint</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          liveCountries.map((country) => (
+            <tr>
+              <th scope="row">
+                <a href={`/${country.slug}/`}>{country.name.en}</a>
+              </th>
+              <td>
+                <code>{endpoint(country)}</code>
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </Section>
+  <Section title={`${guide.name} questions`}>
+    <div class="faq">
+      {
+        guide.faq.map((item) => (
+          <details>
+            <summary>{item.question}</summary>
+            <p>{item.answer}</p>
+          </details>
+        ))
+      }
+    </div>
+  </Section>
+  <Section title="Other assistants">
+    <ul class="others">
+      {
+        others.map((item) => (
+          <li>
+            <a href={`/${guidePath(item)}`}>
+              {item.title} <span aria-hidden="true">→</span>
+            </a>
+          </li>
+        ))
+      }
+      <li>
+        <a href={`/${guidesPath}`}>
+          {guidesHub.title} <span aria-hidden="true">→</span>
+        </a>
+      </li>
+    </ul>
+  </Section>
+</Base>
+
+<style>
+  .crumbs {
+    padding-top: 24px;
+  }
+  .crumbs a {
+    text-decoration: none;
+  }
+  .intro {
+    font-family: var(--font-display);
+    font-size: 24px;
+    margin: 0;
+    max-width: 760px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+    gap: 32px;
+  }
+  h2 {
+    font-size: 24px;
+    margin: 0 0 8px;
+  }
+  ul,
+  ol {
+    margin: 0;
+    padding-left: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 17px;
+  }
+  .code {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    max-width: 760px;
+  }
+  .prompts {
+    list-style: none;
+    padding: 0;
+    font-family: var(--font-display);
+    font-size: 22px;
+  }
+  .prompts li::before {
+    content: '“';
+  }
+  .prompts li::after {
+    content: '”';
+  }
+  .lead {
+    margin: 0;
+    max-width: 760px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th,
+  td {
+    padding: 10px 12px 10px 0;
+    border-bottom: 1px solid var(--rule);
+    text-align: left;
+    vertical-align: top;
+  }
+  thead th {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+  tbody th {
+    font-weight: 500;
+  }
+  code {
+    font-family: var(--font-mono);
+    font-size: 14px;
+    word-break: break-all;
+  }
+  .faq {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 760px;
+  }
+  summary {
+    font-weight: 600;
+    cursor: pointer;
+  }
+  details p {
+    margin: 8px 0 0;
+  }
+  .others {
+    list-style: none;
+    padding: 0;
+  }
+  .others a {
+    text-decoration: none;
+  }
+</style>

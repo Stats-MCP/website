@@ -104,6 +104,7 @@ export interface UiStrings {
     /** Fills `{country}` in client steps for the all-countries endpoint. */
     allCountries: string;
     oneOfficeLink: string;
+    guideLink: string;
   };
   countryPage: {
     /** `{country}` is the country name. */
@@ -150,6 +151,8 @@ export interface UiStrings {
     security: string;
     builtBy: string;
     about: string;
+    guides: string;
+    terms: string;
     contact: string;
   };
   privacy: {
@@ -306,7 +309,8 @@ const en: UiStrings = {
     otherClients: 'Other clients',
     runLocally: 'Run locally',
     allCountries: 'any country',
-    oneOfficeLink: 'Connect to only one office'
+    oneOfficeLink: 'Connect to only one office',
+    guideLink: 'Step-by-step guide'
   },
   countryPage: {
     title: '{country}: official statistics in your AI assistant.',
@@ -387,6 +391,8 @@ const en: UiStrings = {
     security: 'Security',
     builtBy: 'Built by',
     about: 'About',
+    guides: 'Setup guides',
+    terms: 'Terms of service',
     contact: 'Contact'
   },
   privacy: {

@@ -152,7 +152,8 @@ export const sv: UiStrings = {
     otherClients: 'Andra klienter',
     runLocally: 'Kör lokalt',
     allCountries: 'vilket land som helst',
-    oneOfficeLink: 'Anslut till bara en myndighet'
+    oneOfficeLink: 'Anslut till bara en myndighet',
+    guideLink: 'Steg-för-steg-guide'
   },
   countryPage: {
     title: '{country}: officiell statistik i din AI-assistent.',
@@ -233,6 +234,8 @@ export const sv: UiStrings = {
     security: 'Säkerhet',
     builtBy: 'Byggd av',
     about: 'Om',
+    guides: 'Installationsguider',
+    terms: 'Användarvillkor',
     contact: 'Kontakt'
   },
   privacy: {

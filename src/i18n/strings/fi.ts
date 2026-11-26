@@ -152,7 +152,8 @@ export const fi: UiStrings = {
     otherClients: 'Muut asiakasohjelmat',
     runLocally: 'Aja paikallisesti',
     allCountries: 'mikä tahansa maa',
-    oneOfficeLink: 'Yhdistä vain yhteen virastoon'
+    oneOfficeLink: 'Yhdistä vain yhteen virastoon',
+    guideLink: 'Vaiheittaiset ohjeet'
   },
   countryPage: {
     title: '{country}: viralliset tilastot tekoälyavustajassasi.',
@@ -233,6 +234,8 @@ export const fi: UiStrings = {
     security: 'Tietoturva',
     builtBy: 'Tekijä:',
     about: 'Tietoa',
+    guides: 'Asennusohjeet',
+    terms: 'Käyttöehdot',
     contact: 'Yhteystiedot'
   },
   privacy: {

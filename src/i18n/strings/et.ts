@@ -145,7 +145,8 @@ export const et: UiStrings = {
     otherClients: 'Muud kliendid',
     runLocally: 'Käivita kohapeal',
     allCountries: 'mis tahes riik',
-    oneOfficeLink: 'Ühenda ainult ühe ametiga'
+    oneOfficeLink: 'Ühenda ainult ühe ametiga',
+    guideLink: 'Samm-sammult juhend'
   },
   countryPage: {
     title: '{country}: ametlik statistika sinu tehisintellekti assistendis.',
@@ -227,6 +228,8 @@ export const et: UiStrings = {
     security: 'Turvalisus',
     builtBy: 'Loonud',
     about: 'Teave',
+    guides: 'Seadistusjuhendid',
+    terms: 'Kasutustingimused',
     contact: 'Kontakt'
   },
   privacy: {

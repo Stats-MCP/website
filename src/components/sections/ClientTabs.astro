@@ -3,6 +3,7 @@ import CodeBlock from '@/components/ui/CodeBlock.astro';
 import LinkButton from '@/components/ui/LinkButton.astro';
 import TabPanel from '@/components/ui/TabPanel.astro';
 import Tabs from '@/components/ui/Tabs.astro';
+import { clientGuides, guidePath } from '@/data/client-guides';
 import { clientSteps, clientsFor } from '@/data/clients';
 import type { ConnectTarget } from '@/data/connect-target';
 import { type Locale, localized } from '@/i18n/locales';
@@ -34,6 +35,7 @@ const idPrefix = `client-${target.id}`;
   {
     available.map((client) => {
       const install = client.install?.(target);
+      const guide = clientGuides.find((item) => item.clientId === client.id);
       return (
         <TabPanel group="client" idPrefix={idPrefix} value={client.id} selected={firstClient}>
           <div class="panel">
@@ -48,6 +50,11 @@ const idPrefix = `client-${target.id}`;
                 <LinkButton href={install.href} variant="primary">
                   {localized(install.label, locale)}
                 </LinkButton>
+              )}
+              {guide && (
+                <a class="guide" href={`/${guidePath(guide)}`}>
+                  {t.connect.guideLink} <span aria-hidden="true">→</span>
+                </a>
               )}
             </div>
           </div>
@@ -75,6 +82,9 @@ const idPrefix = `client-${target.id}`;
     flex-direction: column;
     gap: 10px;
     font-size: 17px;
+  }
+  .guide {
+    font-size: 15px;
   }
   .code {
     display: flex;

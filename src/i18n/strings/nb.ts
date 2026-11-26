@@ -148,7 +148,8 @@ export const nb: UiStrings = {
     otherClients: 'Andre klienter',
     runLocally: 'Kjør lokalt',
     allCountries: 'et hvilket som helst land',
-    oneOfficeLink: 'Koble til bare ett byrå'
+    oneOfficeLink: 'Koble til bare ett byrå',
+    guideLink: 'Steg-for-steg-veiledning'
   },
   countryPage: {
     title: '{country}: offisiell statistikk i KI-assistenten din.',
@@ -229,6 +230,8 @@ export const nb: UiStrings = {
     security: 'Sikkerhet',
     builtBy: 'Laget av',
     about: 'Om',
+    guides: 'Oppsettsveiledninger',
+    terms: 'Vilkår for bruk',
     contact: 'Kontakt'
   },
   privacy: {

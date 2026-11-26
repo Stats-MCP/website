@@ -1,3 +1,4 @@
+import { clientGuides, guidesHub } from '@/data/client-guides';
 import { countries, liveCountries, endpoint } from '@/data/countries';
 import { locales, localized } from '@/i18n/locales';
 import { fill, ui } from '@/i18n/ui';
@@ -52,6 +53,21 @@ export const getStaticPaths = (() =>
         }
       }))
     ];
+    if (locale === 'en') {
+      pages.push(
+        {
+          slug: 'connect',
+          card: {
+            title: guidesHub.title,
+            footer: 'Claude · ChatGPT · Claude Code · Cursor · VS Code'
+          }
+        },
+        ...clientGuides.map((guide) => ({
+          slug: `connect-${guide.clientId}`,
+          card: { title: guide.title, footer: guide.intro }
+        }))
+      );
+    }
     return pages.map((page) => ({
       params: { slug: `${page.slug}-${locale}` },
       props: { card: page.card }
