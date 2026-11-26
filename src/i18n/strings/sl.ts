@@ -3,36 +3,36 @@ import type { UiStrings } from '@/i18n/ui';
 export const sl: UiStrings = {
   seo: {
     home: {
-      title: 'StatsMCP — Uradna statistika za pomočnike UI',
+      title: 'Strežnik MCP za uradno statistiko in pomočnike UI — StatsMCP',
       description:
-        'Claude, ChatGPT, Cursor in druge pomočnike UI z eno končno točko MCP povežite z nacionalnimi statističnimi uradi in Eurostatom. Brezplačno, samo za branje in odprtokodno. Vsak odgovor navede vir.'
+        'Povežite Claude, ChatGPT in Cursor z nacionalnimi statističnimi uradi in Eurostatom prek brezplačnega strežnika MCP samo za branje. Vsak odgovor navaja vir.'
     },
     privacy: {
       title: 'Zasebnost — StatsMCP',
       description:
-        'StatsMCP ne beleži ničesar: ni dnevnikov zahtev, ni piškotkov, ni analitike. Preberite, kaj končna točka in to spletno mesto naredita z vašimi podatki.'
+        'StatsMCP ne beleži ničesar: brez dnevnikov zahtev, piškotkov in analitike. Preberite, kaj končna točka in to spletno mesto storita z vašimi podatki.'
     },
     countries: {
-      title: 'Povezava z enim statističnim uradom — StatsMCP',
+      title: 'Končne točke MCP za vse statistične urade — StatsMCP',
       description:
-        'Končna točka MCP, jeziki podatkov, število tabel in licenca vsakega statističnega urada v StatsMCP. Kopirajte eno končno točko ali hkrati povežite vse urade.'
+        'Končna točka MCP, jeziki podatkov, število tabel in licenca za vsak statistični urad v StatsMCP. Kopirajte eno končno točko ali povežite vse urade hkrati.'
     },
     licences: {
       title: 'Licence za podatke — StatsMCP',
       description:
-        'Licenca za podatke in pravila za navajanje vira za vsak statistični urad v StatsMCP, s povezavami na uradne pogoje ponovne uporabe za vsako državo.'
+        'Licence za podatke in pravila navajanja vira za vse statistične urade v StatsMCP, s povezavami do uradnih pogojev ponovne uporabe za vsako državo.'
     },
     notFound: {
       title: 'Strani ni mogoče najti — StatsMCP',
       description: 'Ta stran na StatsMCP ne obstaja.'
     },
     countryLive: {
-      title: '{country}: statistika za pomočnike UI — StatsMCP',
+      title: '{country}: strežnik MCP za uradno statistiko — StatsMCP',
       description:
-        '{country}: vprašajte Claude, ChatGPT ali Cursor o uradni statistiki iz baze {database} ({office}). Brezplačna končna točka MCP, vir v vsakem odgovoru.'
+        '{country}: vprašajte Claude, ChatGPT ali Cursor o uradni statistiki iz baze {database} ({office}). Brezplačno in z navedbo virov.'
     },
     countryPlanned: {
-      title: '{country}: statistika za pomočnike UI — StatsMCP',
+      title: '{country}: strežnik MCP za uradno statistiko — StatsMCP',
       description:
         '{country}: uradna statistika za Claude, ChatGPT in druge pomočnike UI bo kmalu na voljo v StatsMCP. Napredek spremljajte na GitHubu.'
     },
@@ -90,7 +90,7 @@ export const sl: UiStrings = {
     { value: '{live}', label: 'delujočih statističnih uradov' },
     { value: '{tables}', label: 'uradnih tabel v iskalnem indeksu' },
     { value: '0', label: 'dnevnikov, računov ali ključev API' },
-    { value: '100 %', label: 'rezultatov navede vir in povezavo na tabelo' }
+    { value: '100 %', label: 'rezultatov navaja vir in povezavo do tabele' }
   ],
   audiences: {
     title: 'Kdo uporablja StatsMCP',
@@ -102,19 +102,20 @@ export const sl: UiStrings = {
       },
       {
         who: 'Novinarji',
-        text: 'Preverite podatek in pridobite povezavo na tabelo za svoj članek.',
+        text: 'Preverite podatek in pridobite povezavo do tabele za svoj članek.',
         prompt: 'Ali je brezposelnost na Finskem višja kot pred enim letom?'
       },
       {
         who: 'Analitiki',
         text: 'Primerjajte države brez prenašanja preglednic.',
-        prompt: 'Primerjaj cene stanovanj na Norveškem in Irskem od leta 2020.'
+        prompt:
+          'Primerjaj cene stanovanj na Norveškem in na Irskem od leta 2020.'
       },
       {
         who: 'Raziskovalci',
         text: 'Poiščite pravo tabelo, njene šifre in licenco.',
         prompt:
-          'Katera tabela vsebuje živorojene po starosti matere na Islandiji?'
+          'Katera tabela vsebuje podatke o živorojenih po starosti matere na Islandiji?'
       }
     ]
   },
@@ -135,7 +136,7 @@ export const sl: UiStrings = {
       {
         tool: 'query_table',
         title: 'Pridobi podatke',
-        text: 'Pridobi podatke z berljivimi oznakami, virom in povezavo na tabelo.'
+        text: 'Pridobi podatke z berljivimi oznakami, virom in povezavo do tabele.'
       }
     ]
   },
@@ -152,7 +153,7 @@ export const sl: UiStrings = {
   countryPage: {
     title: '{country}: uradna statistika v vašem pomočniku UI.',
     leadIndexed:
-      'Iščite med {tables} tabelami. Vir: {office}. Licenca za podatke: {licence}. Brezplačno, brez registracije.',
+      'Iščite po uradnih tabelah (število tabel: {tables}). Vir: {office}. Licenca za podatke: {licence}. Brezplačno, brez registracije.',
     leadOffice:
       'Iščite po tabelah statističnega urada. Vir: {office}. Licenca za podatke: {licence}. Brezplačno, brez registracije.',
     seeAll: 'Vsi viri ({count})',
@@ -209,18 +210,18 @@ export const sl: UiStrings = {
       {
         question: 'Ali ga lahko zaženem na svojem računalniku?',
         answer:
-          'Da. Strežniki so na voljo v npm. V razdelku Povezava odprite zavihek „Lokalni zagon“. Tako gredo vaša vprašanja samo do statističnega urada.'
+          'Da. Strežniki so na voljo na npm. V razdelku Povezava odprite zavihek „Lokalni zagon“. Tako vaša vprašanja prejme samo statistični urad.'
       },
       {
         question: 'Kako lahko dodate mojo državo?',
         answer:
-          'Odprite issue na GitHubu. Dodamo lahko večino uradov, ki imajo javni API.'
+          'Na GitHubu odprite zahtevek (issue). Dodamo lahko večino uradov, ki imajo javni API.'
       }
     ]
   },
   footer: {
     disclaimer:
-      'Ni povezano z nobenim statističnim uradom in ga noben urad ne podpira.',
+      'Projekt ni povezan z nobenim statističnim uradom in ga noben urad ne podpira.',
     product: 'Izdelek',
     openSource: 'Odprta koda',
     legal: 'Pravno',
@@ -228,7 +229,7 @@ export const sl: UiStrings = {
     licences: 'Licence za podatke po državah',
     privacy: 'Zasebnost',
     security: 'Varnost',
-    builtBy: 'Izdelal',
+    builtBy: 'Izdelava:',
     about: 'O projektu',
     guides: 'Navodila za namestitev',
     terms: 'Pogoji uporabe',
@@ -239,13 +240,13 @@ export const sl: UiStrings = {
     intro: 'StatsMCP ne beleži vaših zahtev.',
     points: [
       'Gostovana končna točka ne piše dnevnikov. Ne shranjujemo vaših vprašanj, klicev orodij ali rezultatov.',
-      'Omejevalnik zahtev šteje zahteve za vsak naslov IP eno minuto. Po tem jih ne hrani.',
+      'Omejevalnik zahtev eno minuto šteje zahteve posameznega naslova IP. Nato jih ne hrani več.',
       'To spletno mesto ne uporablja piškotkov, analitike ali skript tretjih oseb. Pisave so na našem strežniku.',
-      'Končno točko in to spletno mesto poganja Cloudflare. Cloudflare kot naš ponudnik gostovanja obdeluje zahteve v skladu s pravilnikom o zasebnosti Cloudflare.',
+      'Končno točko in to spletno mesto poganja Cloudflare. Cloudflare kot naš ponudnik gostovanja obdeluje zahteve v skladu s politiko zasebnosti družbe Cloudflare.',
       'Statistični uradi prejmejo zahteve za podatke, ki jih strežnik pošlje njihovim API-jem. Te zahteve ne vsebujejo vašega naslova IP.',
       'Ponudnik vašega pomočnika UI, na primer Anthropic ali OpenAI, vidi vaš pogovor v skladu s svojimi pogoji.'
     ],
-    questions: 'Vprašanja: odprite issue na GitHubu.'
+    questions: 'Vprašanja: na GitHubu odprite zahtevek (issue).'
   },
   licences: {
     title: 'Licence za podatke',

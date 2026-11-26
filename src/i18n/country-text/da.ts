@@ -6,7 +6,7 @@ export const da: CountryText = {
     office: 'Republikken Sloveniens statistikkontor',
     licence: 'Fri genbrug med kildeangivelse',
     example: {
-      question: 'Hvad er den seneste inflation i Slovenien?',
+      question: 'Hvor høj er inflationen i Slovenien?',
       answer:
         'I oktober 2026 var priserne 3,3 % højere end i oktober 2025. Inflationen var højest i maj og juni (3,6 %).',
       highlight: '3,3 %',
@@ -42,7 +42,7 @@ export const da: CountryText = {
     office: 'Færøernes Statistik',
     licence: 'CC BY 4.0',
     example: {
-      question: 'Hvad er den seneste inflation på Færøerne?',
+      question: 'Hvor høj er inflationen på Færøerne?',
       answer:
         'I august 2026 var priserne 2,5 % højere end i august 2025. I februar 2026 var de 0,2 % lavere end året før.',
       highlight: '2,5 %',
@@ -102,7 +102,7 @@ export const da: CountryText = {
     office: 'Eurostat, Den Europæiske Unions statistiske kontor',
     licence: 'Fri genbrug med kildeangivelse',
     example: {
-      question: 'Hvad er arbejdsløsheden i EU?',
+      question: 'Hvor høj er arbejdsløsheden i EU?',
       answer:
         'Ledighedsprocenten i EU var 6,2 % i september 2026, sæsonkorrigeret. I september 2025 var den 6,0 %.',
       highlight: '6,2 %',
@@ -114,7 +114,7 @@ export const da: CountryText = {
     office: 'Canadas statistikkontor',
     licence: 'Åben licens',
     example: {
-      question: 'Hvad er arbejdsløsheden i Canada?',
+      question: 'Hvor høj er arbejdsløsheden i Canada?',
       answer:
         'Ledighedsprocenten i Canada var 6,5 % i september 2026, sæsonkorrigeret. I september 2025 var den 7,1 %.',
       highlight: '6,5 %',

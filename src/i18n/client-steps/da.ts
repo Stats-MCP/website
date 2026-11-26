@@ -10,7 +10,7 @@ export const da: ClientSteps = {
   chatgpt: [
     'Slå udviklertilstand (»Developer mode«) til under »Settings«.',
     'Åbn »Connectors« og derefter »Create«.',
-    'Indsæt endpointet. Vælg ingen godkendelse (»No authentication«).'
+    'Indsæt endpointet, og vælg »No authentication« (ingen godkendelse).'
   ],
   'claude-code': [
     'Kør kommandoen i din terminal.',
@@ -23,7 +23,7 @@ export const da: ClientSteps = {
   ],
   other: [
     'Tilføj en fjernserver af typen http eller streamable-http.',
-    'Brug endpointet. Ingen godkendelse.'
+    'Brug endpointet uden godkendelse.'
   ],
   local: [
     'Du skal bruge Node.js 20 eller nyere.',

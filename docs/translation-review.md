@@ -4,6 +4,17 @@ The UI was translated into 12 languages on 2026-11-01 by model translators and c
 
 To accept a locale after a native review, add its code to `reviewedLocales`.
 
+## Indexed without a native review (2026-11-26)
+
+sl, nb, da and sv are in `reviewedLocales`. A model copy editor reviewed each of them (27–31 strings changed per locale) and resolved their open questions below. No native speaker has checked them yet. `src/i18n/seo-lengths.test.ts` checks the length of their SEO titles and descriptions.
+
+Points for a native speaker:
+
+- **sl:** "UI" vs "AI" in SEO text (many people search for "AI"); informal button labels "Kopiraj", "Dodaj v Claude"; the inline Slovenia and Faroe Islands texts in `src/data/countries.ts`.
+- **nb:** "Gratis MCP-endepunkt med kilder" in the country description is terse; footer "Om" vs "Om oss".
+- **da:** "Forbind" vs "Tilslut" for "Connect".
+- **sv:** "statistikmyndighet" vs "statistikbyrå" for offices; the Claude and ChatGPT steps quote English menu names; "Nettoarbetslösa" in the Denmark example.
+
 ## Model review scores (1–5)
 
 Round 1 (all strings): sv 5 · de 4.5 · fr 4.5 · da 4.5 · fi 4.5 · is 4.5 · sl 4 · nb 4 · nl 4 · hr 4 · et 4 · fo 3

@@ -3,9 +3,9 @@ import type { UiStrings } from '@/i18n/ui';
 export const sv: UiStrings = {
   seo: {
     home: {
-      title: 'StatsMCP — Officiell statistik för AI-assistenter',
+      title: 'Officiell statistik i din AI-assistent via MCP — StatsMCP',
       description:
-        'Anslut Claude, ChatGPT, Cursor och andra AI-assistenter till nationella statistikmyndigheter och Eurostat med en enda MCP-slutpunkt. Gratis, endast läsåtkomst och öppen källkod. Varje svar anger källan.'
+        'Anslut Claude, ChatGPT och Cursor till nationella statistikmyndigheter och Eurostat med en gratis, skrivskyddad MCP-server. Varje svar anger källan.'
     },
     privacy: {
       title: 'Integritet — StatsMCP',
@@ -13,12 +13,12 @@ export const sv: UiStrings = {
         'StatsMCP loggar ingenting: inga förfrågningsloggar, inga kakor, ingen analys. Läs vad slutpunkten och den här webbplatsen gör med dina data.'
     },
     countries: {
-      title: 'Anslut till en enskild statistikmyndighet — StatsMCP',
+      title: 'MCP-slutpunkter för varje statistikmyndighet — StatsMCP',
       description:
-        'MCP-slutpunkten, dataspråken, antalet tabeller och licensen för varje statistikmyndighet i StatsMCP. Kopiera en slutpunkt eller anslut alla myndigheter på en gång.'
+        'MCP-slutpunkten, dataspråken, antalet tabeller och licensen för varje statistikmyndighet i StatsMCP. Kopiera en slutpunkt eller anslut alla på en gång.'
     },
     licences: {
-      title: 'Datalicenser — StatsMCP',
+      title: 'Datalicenser för officiell statistik — StatsMCP',
       description:
         'Datalicens och regler för källhänvisning för varje statistikmyndighet i StatsMCP, med länkar till de officiella villkoren för vidareutnyttjande i varje land.'
     },
@@ -27,12 +27,12 @@ export const sv: UiStrings = {
       description: 'Den här sidan finns inte på StatsMCP.'
     },
     countryLive: {
-      title: 'Statistik om {country} för AI-assistenter — StatsMCP',
+      title: 'Officiell statistik om {country} via MCP — StatsMCP',
       description:
-        'Fråga Claude, ChatGPT eller Cursor om officiell statistik om {country} från {database} ({office}). Gratis MCP-slutpunkt, källa i varje svar.'
+        'Låt Claude, ChatGPT eller Cursor hämta officiell statistik om {country} från {database} ({office}). Gratis MCP-slutpunkt med källor.'
     },
     countryPlanned: {
-      title: 'Statistik om {country} för AI-assistenter — StatsMCP',
+      title: 'Officiell statistik om {country} via MCP — StatsMCP',
       description:
         'Officiell statistik om {country} för Claude, ChatGPT och andra AI-assistenter kommer till StatsMCP. Följ färdplanen på GitHub.'
     },
@@ -65,13 +65,13 @@ export const sv: UiStrings = {
       limited: 'Endast sökning'
     },
     limitedNote:
-      'Tabellsökningen fungerar. Myndigheten blockerar just nu dataförfrågningar från vår värd. npm-paketet fungerar fullt ut.',
+      'Tabellsökningen fungerar. Myndigheten blockerar just nu dataförfrågningar från vår driftleverantör. npm-paketet fungerar fullt ut.',
     privacy: 'Inga loggar · Ingen registrering · Inga kakor'
   },
   copy: { copy: 'Kopiera', copied: 'Kopierat' },
   home: {
     title: '{offices} statistikmyndigheter, en enda anslutning.',
-    lead: 'Lägg till en MCP-server i din AI-assistent. Fråga om vilken som helst av {offices} myndigheter, från Slovenien till Australien. Assistenten söker i {tables} officiella tabeller och anger källan.',
+    lead: 'Lägg till en MCP-server i din AI-assistent. Fråga om statistik från vilken som helst av {offices} myndigheter, från Slovenien till Australien. Assistenten söker i {tables} officiella tabeller och anger källan.',
     compareQuestion: 'Jämför arbetslösheten i Kanada och EU.',
     compareAnswer:
       'I {period} var arbetslösheten {canada} i Kanada och {eu} i EU. Båda talen är säsongsjusterade.',
@@ -100,7 +100,7 @@ export const sv: UiStrings = {
     }
   ],
   audiences: {
-    title: 'Vem använder StatsMCP',
+    title: 'Vilka använder StatsMCP?',
     items: [
       {
         who: 'Utvecklare',
@@ -147,7 +147,7 @@ export const sv: UiStrings = {
   },
   connect: {
     title: 'Anslut på under en minut',
-    meta: 'Streamable HTTP · endast läsning · ingen inloggning · 60 förfrågningar/min',
+    meta: 'Streamable HTTP · skrivskyddad · ingen inloggning · 60 förfrågningar/min',
     clientTabs: 'Klient',
     otherClients: 'Andra klienter',
     runLocally: 'Kör lokalt',
@@ -182,14 +182,14 @@ export const sv: UiStrings = {
     tableCount: '{count} tabeller',
     officeSearch: 'Myndighetens sökning',
     compareAll: 'Alla slutpunkter och täckning',
-    pageTitle: '{offices} myndigheter. Anslut alla, eller bara en.',
+    pageTitle: '{offices} myndigheter. Anslut till alla eller bara till en.',
     pageIntro:
       'Med en slutpunkt ansluter du till alla myndigheter. Vill du bara använda en myndighet kopierar du dess slutpunkt nedan.',
     tablesNote:
       'Tabeller: tabeller i vårt sökindex. Myndighetens sökning: servern använder myndighetens egen sökning.'
   },
   faq: {
-    title: 'Frågor',
+    title: 'Vanliga frågor',
     items: [
       {
         question: 'Är det gratis?',
@@ -199,7 +199,7 @@ export const sv: UiStrings = {
       {
         question: 'Är StatsMCP officiellt?',
         answer:
-          'Nej. StatsMCP är oberoende. Ingen statistikmyndighet står bakom eller stöder projektet. Data hämtas direkt från varje myndighets öppna API.'
+          'Nej. StatsMCP är ett oberoende projekt utan koppling till någon statistikmyndighet. Data hämtas direkt från varje myndighets öppna API.'
       },
       {
         question: 'Sparar ni mina frågor?',
@@ -213,12 +213,12 @@ export const sv: UiStrings = {
         link: 'countries/'
       },
       {
-        question: 'Kan jag köra den på min egen dator?',
+        question: 'Kan jag köra StatsMCP på min egen dator?',
         answer:
           'Ja. Servrarna finns på npm. Öppna fliken ”Kör lokalt” under Anslut. Då går dina frågor bara till statistikmyndigheten.'
       },
       {
-        question: 'Hur kan mitt land läggas till?',
+        question: 'Hur får jag mitt land tillagt?',
         answer:
           'Öppna ett ärende på GitHub. Vi kan lägga till de flesta myndigheter som har ett öppet API.'
       }
@@ -244,9 +244,9 @@ export const sv: UiStrings = {
     intro: 'StatsMCP loggar inte dina förfrågningar.',
     points: [
       'Den hostade slutpunkten skriver inga loggar. Vi sparar inte dina frågor, verktygsanropen eller resultaten.',
-      'Hastighetsbegränsningen räknar förfrågningar per IP-adress under en minut. Den sparar dem inte efter det.',
+      'Hastighetsbegränsningen räknar förfrågningar per IP-adress under en minut. Uppgifterna sparas inte längre än så.',
       'Den här webbplatsen använder inga kakor, ingen analys och inga skript från tredje part. Typsnitten ligger på vår egen server.',
-      'Cloudflare driver slutpunkten och den här webbplatsen. Cloudflare behandlar förfrågningar som vår värd enligt Cloudflares integritetspolicy.',
+      'Cloudflare driver slutpunkten och den här webbplatsen. Som vår driftleverantör behandlar Cloudflare förfrågningarna enligt Cloudflares integritetspolicy.',
       'Statistikmyndigheterna tar emot de dataförfrågningar som servern skickar till deras API:er. Förfrågningarna innehåller inte din IP-adress.',
       'Leverantören av din AI-assistent, till exempel Anthropic eller OpenAI, ser ditt samtal enligt sina egna villkor.'
     ],
@@ -257,7 +257,7 @@ export const sv: UiStrings = {
     intro:
       'Koden i StatsMCP omfattas av MIT-licensen. Data tillhör respektive statistikmyndighet, och dess villkor gäller.',
     attribution:
-      'Om du räknar fram nya siffror ur data ska du ange det, till exempel: ”Källa: SURS / Bearbetning: <ditt namn>”.'
+      'Om du beräknar nya siffror utifrån uppgifterna ska du ange det, till exempel: ”Källa: SURS / Bearbetning: <ditt namn>”.'
   },
   notFound: {
     title: 'Sidan hittades inte',

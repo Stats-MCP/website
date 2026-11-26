@@ -19,7 +19,13 @@ export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = 'en';
 
 /** Locales whose copy a native speaker reviewed. Pages in other locales are not indexed. */
-export const reviewedLocales: readonly Locale[] = ['en'];
+export const reviewedLocales: readonly Locale[] = [
+  'en',
+  'sl',
+  'nb',
+  'da',
+  'sv'
+];
 
 /** BCP 47 tags for hreflang and og:locale. */
 export const localeTags: Record<Locale, string> = {

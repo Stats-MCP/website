@@ -4,7 +4,7 @@ export const nb: ClientSteps = {
   claude: [
     'Åpne «Settings» og deretter «Connectors».',
     'Velg «Add custom connector».',
-    'Gi den navnet StatsMCP {code}, og lim inn endepunktet.',
+    'Gi den navnet StatsMCP {code} og lim inn endepunktet.',
     'Still et spørsmål om {country}.'
   ],
   chatgpt: [

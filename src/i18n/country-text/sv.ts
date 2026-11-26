@@ -6,9 +6,9 @@ export const sv: CountryText = {
     office: 'Republiken Sloveniens statistikmyndighet',
     licence: 'Fri vidareanvändning med källhänvisning',
     example: {
-      question: 'Vilken är den senaste inflationstakten i Slovenien?',
+      question: 'Hur hög är inflationen i Slovenien just nu?',
       answer:
-        'I oktober 2026 var priserna 3,3 % högre än i oktober 2025. Inflationen var som högst i maj och juni (3,6 %).',
+        'I oktober 2026 var priserna 3,3 % högre än i oktober 2025. Inflationen var som högst i maj och juni, 3,6 %.',
       highlight: '3,3 %',
       seriesLabel: 'Årlig inflation, %'
     }
@@ -20,7 +20,7 @@ export const sv: CountryText = {
     example: {
       question: 'Hur har bostadspriserna utvecklats i Norge?',
       answer:
-        'Prisindex för begagnade bostäder i Norge var 158,3 tredje kvartalet 2026 (2015 = 100). Tredje kvartalet 2025 var det 153,2.',
+        'Prisindexet för begagnade bostäder i Norge låg på 158,3 under tredje kvartalet 2026 (2015 = 100). Under tredje kvartalet 2025 låg det på 153,2.',
       highlight: '158,3',
       seriesLabel: 'Prisindex för begagnade bostäder (2015 = 100)'
     }
@@ -32,7 +32,7 @@ export const sv: CountryText = {
     example: {
       question: 'Vad är den genomsnittliga månadslönen i Estland?',
       answer:
-        'Den genomsnittliga månadslönen före skatt i Estland var 2 243 euro andra kvartalet 2026. Andra kvartalet 2025 var den 2 126 euro.',
+        'Den genomsnittliga månadslönen före skatt i Estland var 2 243 euro under andra kvartalet 2026. Under andra kvartalet 2025 var den 2 126 euro.',
       highlight: '2 243 euro',
       seriesLabel: 'Genomsnittlig månadslön före skatt, euro'
     }
@@ -42,7 +42,7 @@ export const sv: CountryText = {
     office: 'Färöarnas statistikmyndighet',
     licence: 'CC BY 4.0',
     example: {
-      question: 'Vilken är den senaste inflationstakten på Färöarna?',
+      question: 'Hur hög är inflationen på Färöarna just nu?',
       answer:
         'I augusti 2026 var priserna 2,5 % högre än i augusti 2025. I februari 2026 var de 0,2 % lägre än ett år tidigare.',
       highlight: '2,5 %',
@@ -56,7 +56,7 @@ export const sv: CountryText = {
     example: {
       question: 'Hur hög är arbetslösheten i Finland?',
       answer:
-        'Trenden för arbetslöshetsgraden i Finland var 10,5 % i september 2026. I september 2025 var den 10,0 %.',
+        'Arbetslösheten i Finland var 10,5 % i september 2026 (trendvärde). I september 2025 var den 10,0 %.',
       highlight: '10,5 %',
       seriesLabel: 'Arbetslöshetsgrad, trend, %'
     }
@@ -140,14 +140,14 @@ export const sv: CountryText = {
     example: {
       question: 'Hur många turistankomster hade Kroatien i augusti?',
       answer:
-        'I augusti 2026 var antalet turistankomster till kommersiella logianläggningar i Kroatien 4 823 649. I augusti 2025 var antalet 4 714 658.',
+        'Kroatien hade 4 823 649 turistankomster till kommersiella logianläggningar i augusti 2026. I augusti 2025 var antalet 4 714 658.',
       highlight: '4 823 649',
-      seriesLabel: 'Ankomna turister, antal personer'
+      seriesLabel: 'Turistankomster, antal personer'
     }
   },
   ie: {
     name: 'Irland',
-    office: 'Irlands centrala statistikmyndighet',
+    office: 'Irlands centrala statistikbyrå',
     licence: 'CC BY 4.0',
     example: {
       question: 'Hur snabbt stiger bostadspriserna i Irland?',

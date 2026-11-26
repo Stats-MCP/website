@@ -10,7 +10,7 @@ export const sl: ClientSteps = {
   chatgpt: [
     'V „Settings“ vklopite način za razvijalce („Developer mode“).',
     'Odprite „Connectors“ in nato „Create“.',
-    'Prilepite končno točko. Izberite, da preverjanje pristnosti ni potrebno („No authentication“).'
+    'Prilepite končno točko. Pri preverjanju pristnosti izberite „No authentication“.'
   ],
   'claude-code': [
     'Zaženite ukaz v terminalu.',

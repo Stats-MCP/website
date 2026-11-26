@@ -63,7 +63,7 @@ export const nb: CountryText = {
   },
   nl: {
     name: 'Nederland',
-    office: 'Nederlands statistikkbyrå',
+    office: 'Statistikkbyrået i Nederland',
     licence: 'CC BY 4.0',
     example: {
       question: 'Hvor mange bor i Nederland?',
@@ -102,9 +102,9 @@ export const nb: CountryText = {
     office: 'Islands statistikkbyrå',
     licence: 'CC BY 4.0',
     example: {
-      question: 'Hvor raskt stiger lønningene på Island?',
+      question: 'Hvor høy er lønnsveksten på Island?',
       answer:
-        'Lønningene på Island var 5,6 % høyere i september 2026 enn ett år tidligere. I september 2025 var den årlige økningen 7,8 %.',
+        'Lønnsnivået på Island var 5,6 % høyere i september 2026 enn ett år tidligere. I september 2025 var den årlige lønnsveksten 7,8 %.',
       highlight: '5,6 %',
       seriesLabel: 'Lønnsindeks, årlig endring, %'
     }

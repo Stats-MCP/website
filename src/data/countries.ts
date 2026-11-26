@@ -140,7 +140,7 @@ const baseCountries: Country[] = [
       question: {
         en: 'What is the latest inflation rate in Slovenia?',
         sl: 'Kakšna je zadnja stopnja inflacije v Sloveniji?',
-        nb: 'Hva er den siste inflasjonen i Slovenia?'
+        nb: 'Hvor høy er inflasjonen i Slovenia nå?'
       },
       answer: {
         en: 'In October 2026, prices were 3.3% higher than in October 2025. Inflation peaked at 3.6% in May and June.',
@@ -299,7 +299,7 @@ const baseCountries: Country[] = [
       question: {
         en: 'What is the latest inflation rate in the Faroe Islands?',
         sl: 'Kakšna je zadnja stopnja inflacije na Ferskih otokih?',
-        nb: 'Hva er den siste inflasjonen på Færøyene?'
+        nb: 'Hvor høy er inflasjonen på Færøyene nå?'
       },
       answer: {
         en: 'In August 2026, prices were 2.5% higher than in August 2025. In February 2026, they were 0.2% lower than a year earlier.',

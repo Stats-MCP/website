@@ -32,7 +32,7 @@ export const sl: CountryText = {
     example: {
       question: 'Kolikšna je brezposelnost na Finskem?',
       answer:
-        'Septembra 2026 je bila stopnja brezposelnosti (trend) na Finskem 10,5 %. Septembra 2025 je bila 10,0 %.',
+        'Septembra 2026 je bila trendna stopnja brezposelnosti na Finskem 10,5 %. Septembra 2025 je bila 10,0 %.',
       highlight: '10,5 %',
       seriesLabel: 'Stopnja brezposelnosti, trend, %'
     }
@@ -56,9 +56,9 @@ export const sl: CountryText = {
     example: {
       question: 'Koliko ljudi je brezposelnih na Danskem?',
       answer:
-        'Septembra 2026 je bilo neto število brezposelnih na Danskem 83.055 (desezonirano). Septembra 2025 je bilo 77.523.',
+        'Septembra 2026 je bilo na Danskem 83.055 neto brezposelnih oseb (desezonirano). Septembra 2025 jih je bilo 77.523.',
       highlight: '83.055',
-      seriesLabel: 'Neto število brezposelnih, desezonirano'
+      seriesLabel: 'Neto brezposelne osebe, desezonirano'
     }
   },
   nl: {
@@ -111,7 +111,7 @@ export const sl: CountryText = {
   },
   hr: {
     name: 'Hrvaška',
-    office: 'Hrvaški statistični urad',
+    office: 'Državni zavod za statistiko Republike Hrvaške',
     licence: 'Odprta licenca (Hrvaška)',
     example: {
       question: 'Koliko prihodov turistov je imela Hrvaška avgusta?',

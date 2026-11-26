@@ -10,7 +10,7 @@ export const sv: ClientSteps = {
   chatgpt: [
     'Slå på utvecklarläget (”Developer mode”) i ”Settings”.',
     'Öppna ”Connectors” och sedan ”Create”.',
-    'Klistra in slutpunkten. Välj ingen autentisering (”No authentication”).'
+    'Klistra in slutpunkten och välj ”No authentication”.'
   ],
   'claude-code': [
     'Kör kommandot i terminalen.',
@@ -23,7 +23,7 @@ export const sv: ClientSteps = {
   ],
   other: [
     'Lägg till en fjärrserver av typen http eller streamable-http.',
-    'Använd slutpunkten. Ingen autentisering.'
+    'Använd slutpunkten. Ingen autentisering behövs.'
   ],
   local: [
     'Du behöver Node.js 20 eller senare.',

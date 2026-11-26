@@ -3,19 +3,19 @@ import type { UiStrings } from '@/i18n/ui';
 export const nb: UiStrings = {
   seo: {
     home: {
-      title: 'StatsMCP — Offisiell statistikk for KI-assistenter',
+      title: 'Offisiell statistikk i KI-assistenten din — StatsMCP',
       description:
-        'Koble Claude, ChatGPT, Cursor og andre KI-assistenter til nasjonale statistikkbyråer og Eurostat med ett MCP-endepunkt. Gratis, bare lesetilgang og åpen kildekode. Hvert svar oppgir kilden.'
+        'Koble Claude, ChatGPT og Cursor til nasjonale statistikkbyråer og Eurostat med én gratis MCP-server med kun lesetilgang. Hvert svar oppgir kilden.'
     },
     privacy: {
       title: 'Personvern — StatsMCP',
       description:
-        'StatsMCP logger ingenting: ingen forespørselslogger, ingen informasjonskapsler, ingen analyseverktøy. Les hva endepunktet og dette nettstedet gjør med dataene dine.'
+        'StatsMCP logger ingenting: ingen logger, ingen informasjonskapsler, ingen analyseverktøy. Les hva endepunktet og nettstedet gjør med dataene dine.'
     },
     countries: {
-      title: 'Koble til ett statistikkbyrå — StatsMCP',
+      title: 'MCP-endepunkter for hvert statistikkbyrå — StatsMCP',
       description:
-        'MCP-endepunktet, dataspråkene, antall tabeller og lisensen til hvert statistikkbyrå i StatsMCP. Kopier ett endepunkt, eller koble til alle byråene på én gang.'
+        'MCP-endepunkt, dataspråk, antall tabeller og lisens for hvert statistikkbyrå i StatsMCP. Kopier ett endepunkt, eller koble til alle byråene på én gang.'
     },
     licences: {
       title: 'Datalisenser — StatsMCP',
@@ -27,14 +27,14 @@ export const nb: UiStrings = {
       description: 'Denne siden finnes ikke på StatsMCP.'
     },
     countryLive: {
-      title: 'Statistikk om {country} for KI-assistenter — StatsMCP',
+      title: 'Offisiell statistikk om {country} via MCP — StatsMCP',
       description:
-        'Spør Claude, ChatGPT eller Cursor om den offisielle statistikken for {country} i {database} ({office}). Gratis MCP-endepunkt, kilder i hvert svar.'
+        'Spør Claude, ChatGPT eller Cursor om offisiell statistikk om {country} fra {database} ({office}). Gratis MCP-endepunkt med kilder.'
     },
     countryPlanned: {
-      title: 'Statistikk om {country} for KI-assistenter — StatsMCP',
+      title: 'Offisiell statistikk om {country} via MCP — StatsMCP',
       description:
-        'Offisiell statistikk for {country} kommer snart til StatsMCP for Claude, ChatGPT og andre KI-assistenter. Følg veikartet på GitHub.'
+        'Offisiell statistikk om {country} kommer snart til StatsMCP for Claude, ChatGPT og andre KI-assistenter. Følg veikartet på GitHub.'
     },
     countryCard: 'Statistikk om {country} for KI-assistenter',
     figureNumber: 'Figur 1'
@@ -105,7 +105,7 @@ export const nb: UiStrings = {
       },
       {
         who: 'Journalister',
-        text: 'Kontroller et tall og få lenken til tabellen for artikkelen din.',
+        text: 'Sjekk et tall og få lenken til tabellen til artikkelen din.',
         prompt: 'Er arbeidsledigheten i Finland høyere enn for et år siden?'
       },
       {
@@ -116,7 +116,7 @@ export const nb: UiStrings = {
       {
         who: 'Forskere',
         text: 'Finn riktig tabell, kodene og lisensen.',
-        prompt: 'Hvilken tabell har fødte etter morens alder på Island?'
+        prompt: 'Hvilken tabell viser fødte etter mors alder på Island?'
       }
     ]
   },
@@ -127,7 +127,7 @@ export const nb: UiStrings = {
       {
         tool: 'search_tables',
         title: 'Finn tabellen',
-        text: 'Assistenten søker etter nøkkelord i tusenvis av offisielle tabeller.'
+        text: 'Assistenten søker med nøkkelord i tusenvis av offisielle tabeller.'
       },
       {
         tool: 'get_table_metadata',
@@ -190,7 +190,7 @@ export const nb: UiStrings = {
       {
         question: 'Er det gratis?',
         answer:
-          'Ja. De driftede endepunktene er gratis, med en grense på 60 forespørsler per minutt. Koden er lisensiert under MIT-lisensen.'
+          'Ja. Endepunktene vi drifter, er gratis, med en grense på 60 forespørsler per minutt. Koden har MIT-lisens.'
       },
       {
         question: 'Er StatsMCP offisielt?',
@@ -211,12 +211,12 @@ export const nb: UiStrings = {
       {
         question: 'Kan jeg kjøre det på min egen datamaskin?',
         answer:
-          'Ja. Serverne ligger på npm. Åpne fanen «Kjør lokalt» under Koble til. Da går spørsmålene dine bare til statistikkbyrået.'
+          'Ja. Serverne finnes på npm. Åpne fanen «Kjør lokalt» under Koble til. Da går spørsmålene dine bare til statistikkbyrået.'
       },
       {
-        question: 'Hvordan kan landet mitt bli lagt til?',
+        question: 'Hvordan får jeg landet mitt lagt til?',
         answer:
-          'Opprett en issue på GitHub. Vi kan legge til de fleste byråer som har et offentlig API.'
+          'Opprett en sak (issue) på GitHub. Vi kan legge til de fleste byråer som har et offentlig API.'
       }
     ]
   },
@@ -239,19 +239,19 @@ export const nb: UiStrings = {
     title: 'Personvern',
     intro: 'StatsMCP logger ikke forespørslene dine.',
     points: [
-      'Det driftede endepunktet skriver ingen logger. Vi lagrer ikke spørsmålene dine, verktøykallene eller resultatene.',
-      'Hastighetsbegrensningen teller forespørsler per IP-adresse i ett minutt. Den beholder dem ikke etter det.',
+      'Endepunktet vi drifter, skriver ingen logger. Vi lagrer ikke spørsmålene dine, verktøykallene eller resultatene.',
+      'Hastighetsbegrensningen teller forespørsler per IP-adresse i ett minutt. Deretter slettes tellingen.',
       'Dette nettstedet bruker ingen informasjonskapsler, ingen analyseverktøy og ingen skript fra tredjeparter. Skriftene ligger på vår egen server.',
       'Cloudflare drifter endepunktet og dette nettstedet. Cloudflare behandler forespørsler som vår vertsleverandør i henhold til Cloudflares personvernerklæring.',
       'Statistikkbyråene mottar dataforespørslene som serveren sender til API-ene deres. Disse forespørslene inneholder ikke IP-adressen din.',
       'Leverandøren av KI-assistenten din, for eksempel Anthropic eller OpenAI, ser samtalen din i henhold til sine egne vilkår.'
     ],
-    questions: 'Spørsmål: opprett en issue på GitHub.'
+    questions: 'Spørsmål? Opprett en sak (issue) på GitHub.'
   },
   licences: {
     title: 'Datalisenser',
     intro:
-      'Koden til StatsMCP er lisensiert under MIT-lisensen. Dataene tilhører hvert statistikkbyrå, og byråets vilkår gjelder.',
+      'Koden til StatsMCP har MIT-lisens. Dataene tilhører hvert statistikkbyrå, og byråets vilkår gjelder.',
     attribution:
       'Hvis du beregner nye tall fra dataene, må du opplyse om det, for eksempel: «Kilde: SURS / Beregnet av <navnet ditt>».'
   },

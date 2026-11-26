@@ -3,22 +3,22 @@ import type { UiStrings } from '@/i18n/ui';
 export const da: UiStrings = {
   seo: {
     home: {
-      title: 'StatsMCP — Officiel statistik til AI-assistenter',
+      title: 'Officiel statistik til AI-assistenter via MCP — StatsMCP',
       description:
-        'Forbind Claude, ChatGPT, Cursor og andre AI-assistenter til nationale statistikkontorer og Eurostat med ét MCP-endpoint. Gratis, kun læseadgang og open source. Hvert svar angiver kilden.'
+        'Forbind Claude, ChatGPT og Cursor til nationale statistikkontorer og Eurostat med én gratis MCP-server med kun læseadgang. Hvert svar angiver kilden.'
     },
     privacy: {
       title: 'Privatliv — StatsMCP',
       description:
-        'StatsMCP logger intet: ingen forespørgselslogge, ingen cookies, ingen analyseværktøjer. Læs, hvad endpointet og dette websted gør med dine data.'
+        'StatsMCP logger intet: ingen logfiler, ingen cookies, ingen analyseværktøjer. Læs, hvad endpointet og dette websted gør med dine data.'
     },
     countries: {
-      title: 'Forbind til ét statistikkontor — StatsMCP',
+      title: 'MCP-endpoints for hvert statistikkontor — StatsMCP',
       description:
         'MCP-endpointet, datasprogene, antallet af tabeller og licensen for hvert statistikkontor i StatsMCP. Kopiér ét endpoint, eller forbind alle kontorer på én gang.'
     },
     licences: {
-      title: 'Datalicenser — StatsMCP',
+      title: 'Datalicenser for officiel statistik — StatsMCP',
       description:
         'Datalicensen og reglerne for kildeangivelse for hvert statistikkontor i StatsMCP med links til de officielle vilkår for genbrug i hvert land.'
     },
@@ -27,14 +27,14 @@ export const da: UiStrings = {
       description: 'Denne side findes ikke på StatsMCP.'
     },
     countryLive: {
-      title: 'Statistik om {country} til AI-assistenter — StatsMCP',
+      title: 'MCP-server med officiel statistik om {country} — StatsMCP',
       description:
-        'Spørg Claude, ChatGPT eller Cursor om den officielle statistik for {country} i {database} ({office}). Gratis MCP-endpoint, kilder i hvert svar.'
+        'Spørg Claude, ChatGPT eller Cursor om officiel statistik for {country} fra {database} ({office}). Gratis MCP-endpoint med kilder.'
     },
     countryPlanned: {
-      title: 'Statistik om {country} til AI-assistenter — StatsMCP',
+      title: 'MCP-server med officiel statistik om {country} — StatsMCP',
       description:
-        'Officiel statistik for {country} kommer snart på StatsMCP til Claude, ChatGPT og andre AI-assistenter. Følg køreplanen på GitHub.'
+        'Officiel statistik for {country} kommer snart til StatsMCP, klar til Claude, ChatGPT og andre AI-assistenter. Følg køreplanen på GitHub.'
     },
     countryCard: 'Statistik om {country} til AI-assistenter',
     figureNumber: 'Figur 1'
@@ -62,12 +62,12 @@ export const da: UiStrings = {
     status: { live: 'I drift', planned: 'Planlagt', limited: 'Kun søgning' },
     limitedNote:
       'Tabelsøgningen virker. Kontoret blokerer i øjeblikket dataforespørgsler fra vores hostingudbyder. npm-pakken virker fuldt ud.',
-    privacy: 'Ingen logge · Ingen tilmelding · Ingen cookies'
+    privacy: 'Ingen logfiler · Ingen tilmelding · Ingen cookies'
   },
   copy: { copy: 'Kopiér', copied: 'Kopieret' },
   home: {
     title: '{offices} statistikkontorer, én forbindelse.',
-    lead: 'Tilføj én MCP-server til din AI-assistent. Spørg om et hvilket som helst af {offices} kontorer, fra Slovenien til Australien. Assistenten søger i {tables} officielle tabeller og angiver kilden.',
+    lead: 'Tilføj én MCP-server til din AI-assistent. Spørg om data fra alle {offices} kontorer, fra Slovenien til Australien. Assistenten søger i {tables} officielle tabeller og angiver kilden.',
     compareQuestion: 'Sammenlign ledigheden i Canada og EU.',
     compareAnswer:
       'I {period} var ledigheden {canada} i Canada og {eu} i EU. Begge tal er sæsonkorrigerede.',
@@ -89,7 +89,7 @@ export const da: UiStrings = {
   keyFigures: [
     { value: '{live}', label: 'statistikkontorer i drift' },
     { value: '{tables}', label: 'officielle tabeller i søgeindekset' },
-    { value: '0', label: 'logge, konti eller API-nøgler' },
+    { value: '0', label: 'logfiler, konti eller API-nøgler' },
     {
       value: '100 %',
       label: 'af resultaterne angiver kilden og linker til tabellen'
@@ -116,7 +116,7 @@ export const da: UiStrings = {
       {
         who: 'Forskere',
         text: 'Find den rigtige tabel, dens koder og dens licens.',
-        prompt: 'Hvilken tabel har fødte efter moderens alder på Island?'
+        prompt: 'Hvilken tabel viser fødsler efter moderens alder på Island?'
       }
     ]
   },
@@ -132,7 +132,7 @@ export const da: UiStrings = {
       {
         tool: 'get_table_metadata',
         title: 'Læs variablerne',
-        text: 'Den læser perioder, områder og enheder og finder koderne.'
+        text: 'Den læser perioder, områder og indholdsvariabler og finder koderne.'
       },
       {
         tool: 'query_table',
@@ -195,12 +195,12 @@ export const da: UiStrings = {
       {
         question: 'Er StatsMCP officiel?',
         answer:
-          'Nej. StatsMCP er uafhængig og er hverken tilknyttet eller godkendt af et statistikkontor. Data kommer direkte fra hvert kontors offentlige API.'
+          'Nej. StatsMCP er uafhængig og er hverken tilknyttet eller godkendt af noget statistikkontor. Data kommer direkte fra hvert kontors offentlige API.'
       },
       {
         question: 'Gemmer I mine spørgsmål?',
         answer:
-          'Nej. Vi gemmer ingen logge, og dette websted bruger ingen cookies eller analyseværktøjer. Din assistent sender kun søgeord og tabelkoder til vores server. Din AI-udbyder ser stadig din samtale. Læs siden om privatliv.'
+          'Nej. Vi gemmer ingen logfiler, og dette websted bruger ingen cookies eller analyseværktøjer. Din assistent sender kun søgeord og tabelkoder til vores server. Din AI-udbyder ser stadig din samtale. Læs siden om privatliv.'
       },
       {
         question: 'Kan jeg forbinde flere lande?',
@@ -214,14 +214,14 @@ export const da: UiStrings = {
           'Ja. Serverne ligger på npm. Åbn fanen »Kør lokalt« under Forbind. Så går dine spørgsmål kun til statistikkontoret.'
       },
       {
-        question: 'Hvordan kan mit land blive tilføjet?',
+        question: 'Hvordan får jeg mit land tilføjet?',
         answer:
           'Opret et issue på GitHub. Vi kan tilføje de fleste kontorer, der har et offentligt API.'
       }
     ]
   },
   footer: {
-    disclaimer: 'Hverken tilknyttet eller godkendt af et statistikkontor.',
+    disclaimer: 'Hverken tilknyttet eller godkendt af noget statistikkontor.',
     product: 'Produkt',
     openSource: 'Open source',
     legal: 'Juridisk',
@@ -239,8 +239,8 @@ export const da: UiStrings = {
     title: 'Privatliv',
     intro: 'StatsMCP logger ikke dine forespørgsler.',
     points: [
-      'Det hostede endpoint skriver ingen logge. Vi gemmer ikke dine spørgsmål, værktøjskaldene eller resultaterne.',
-      'Hastighedsbegrænsningen tæller forespørgsler for hver IP-adresse i ét minut. Den gemmer dem ikke derefter.',
+      'Det hostede endpoint skriver ingen logfiler. Vi gemmer ikke dine spørgsmål, værktøjskaldene eller resultaterne.',
+      'Hastighedsbegrænsningen tæller forespørgsler pr. IP-adresse i ét minut. Derefter gemmes de ikke.',
       'Dette websted bruger ingen cookies, ingen analyseværktøjer og ingen scripts fra tredjeparter. Skrifttyperne ligger på vores egen server.',
       'Cloudflare driver endpointet og dette websted. Cloudflare behandler forespørgsler som vores hostingudbyder i henhold til Cloudflares privatlivspolitik.',
       "Statistikkontorerne modtager de dataforespørgsler, som serveren sender til deres API'er. Disse forespørgsler indeholder ikke din IP-adresse.",
