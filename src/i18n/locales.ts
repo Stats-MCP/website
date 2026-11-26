@@ -29,7 +29,12 @@ export const reviewedLocales: readonly Locale[] = [
   'sl',
   'nb',
   'da',
-  'sv'
+  'sv',
+  'mk',
+  'sq',
+  'ro',
+  'es',
+  'pt'
 ];
 
 /** BCP 47 tags for hreflang and og:locale. */
