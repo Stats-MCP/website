@@ -1,4 +1,5 @@
 import type { ClientSteps } from '@/data/client-text';
+import { cs } from '@/i18n/client-steps/cs';
 import { da } from '@/i18n/client-steps/da';
 import { de } from '@/i18n/client-steps/de';
 import { es } from '@/i18n/client-steps/es';
@@ -35,5 +36,6 @@ export const translatedSteps: Partial<Record<Locale, ClientSteps>> = {
   sq: sq,
   ro: ro,
   es: es,
-  pt: pt
+  pt: pt,
+  cs: cs
 };

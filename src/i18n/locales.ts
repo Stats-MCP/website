@@ -16,7 +16,8 @@ export const locales = [
   'sq',
   'ro',
   'es',
-  'pt'
+  'pt',
+  'cs'
 ] as const;
 
 export type Locale = (typeof locales)[number];
@@ -56,7 +57,8 @@ export const localeTags: Record<Locale, string> = {
   sq: 'sq',
   ro: 'ro',
   es: 'es-ES',
-  pt: 'pt-PT'
+  pt: 'pt-PT',
+  cs: 'cs-CZ'
 };
 
 /** Each language in its own name, for the language menu. */
@@ -78,7 +80,8 @@ export const localeNames: Record<Locale, string> = {
   sq: 'Shqip',
   ro: 'Română',
   es: 'Español',
-  pt: 'Português'
+  pt: 'Português',
+  cs: 'Čeština'
 };
 
 /** Text per locale; English is required and is the fallback for a missing translation. */

@@ -1,4 +1,5 @@
 import type { CountryText } from '@/data/country-text';
+import { cs } from '@/i18n/country-text/cs';
 import { da } from '@/i18n/country-text/da';
 import { de } from '@/i18n/country-text/de';
 import { es } from '@/i18n/country-text/es';
@@ -35,5 +36,6 @@ export const countryTexts: Partial<Record<Locale, CountryText>> = {
   sq: sq,
   ro: ro,
   es: es,
-  pt: pt
+  pt: pt,
+  cs: cs
 };

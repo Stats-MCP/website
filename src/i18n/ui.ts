@@ -1,4 +1,5 @@
 import type { Locale } from '@/i18n/locales';
+import { cs } from '@/i18n/strings/cs';
 import { da } from '@/i18n/strings/da';
 import { de } from '@/i18n/strings/de';
 import { es } from '@/i18n/strings/es';
@@ -447,7 +448,8 @@ export const ui: Record<Locale, UiStrings> = {
   sq,
   ro,
   es,
-  pt
+  pt,
+  cs
 };
 
 export function fill(template: string, values: Record<string, string>): string {
