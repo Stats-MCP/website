@@ -223,6 +223,13 @@ export const topics: Topic[] = [
         code: '1737',
         label: 'IPCA consumer price index, monthly',
         url: 'https://sidra.ibge.gov.br/tabela/1737'
+      },
+      {
+        country: 'pl',
+        code: 'P4635',
+        label:
+          'Price indices of consumer goods and services (COICOP 2018), quarterly',
+        url: 'https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/0/0/4635'
       }
     ]
   },
@@ -413,6 +420,13 @@ export const topics: Topic[] = [
         label:
           'Unemployment and underutilisation rates (PNAD Contínua), quarterly',
         url: 'https://sidra.ibge.gov.br/tabela/4099'
+      },
+      {
+        country: 'pl',
+        code: 'P3559',
+        label:
+          'Registered unemployment rate and inflow into unemployment rate, monthly',
+        url: 'https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/0/0/3559'
       }
     ]
   },
@@ -608,6 +622,12 @@ export const topics: Topic[] = [
         code: '6579',
         label: 'Estimated resident population, annual',
         url: 'https://sidra.ibge.gov.br/tabela/6579'
+      },
+      {
+        country: 'pl',
+        code: 'P1341',
+        label: 'Population by singular age and sex, annual',
+        url: 'https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/0/0/1341'
       }
     ]
   },
@@ -761,6 +781,13 @@ export const topics: Topic[] = [
         code: 'S7R334_M2021001_3',
         label: 'House price indices (2025 = 100), quarterly',
         url: 'https://osp.stat.gov.lt/en/statistiniu-rodikliu-analize?indicator=S7R334'
+      },
+      {
+        country: 'pl',
+        code: 'P3793',
+        label:
+          'Median price per 1 m2 of residential premises sold in market transactions, quarterly',
+        url: 'https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/0/0/3793'
       }
     ]
   }
