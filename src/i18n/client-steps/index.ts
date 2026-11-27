@@ -9,6 +9,7 @@ import { fo } from '@/i18n/client-steps/fo';
 import { fr } from '@/i18n/client-steps/fr';
 import { hr } from '@/i18n/client-steps/hr';
 import { isl } from '@/i18n/client-steps/is';
+import { lt } from '@/i18n/client-steps/lt';
 import { mk } from '@/i18n/client-steps/mk';
 import { nb } from '@/i18n/client-steps/nb';
 import { nl } from '@/i18n/client-steps/nl';
@@ -37,5 +38,6 @@ export const translatedSteps: Partial<Record<Locale, ClientSteps>> = {
   ro: ro,
   es: es,
   pt: pt,
-  cs: cs
+  cs: cs,
+  lt: lt
 };

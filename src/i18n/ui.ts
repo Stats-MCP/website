@@ -9,6 +9,7 @@ import { fo } from '@/i18n/strings/fo';
 import { fr } from '@/i18n/strings/fr';
 import { hr } from '@/i18n/strings/hr';
 import { isl } from '@/i18n/strings/is';
+import { lt } from '@/i18n/strings/lt';
 import { mk } from '@/i18n/strings/mk';
 import { nb } from '@/i18n/strings/nb';
 import { nl } from '@/i18n/strings/nl';
@@ -449,7 +450,8 @@ export const ui: Record<Locale, UiStrings> = {
   ro,
   es,
   pt,
-  cs
+  cs,
+  lt
 };
 
 export function fill(template: string, values: Record<string, string>): string {
