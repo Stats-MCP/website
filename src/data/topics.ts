@@ -40,7 +40,9 @@ export const topics: Topic[] = [
       'What is the latest inflation rate in Sweden?',
       'Compare inflation in Denmark, Norway and Finland in 2026.',
       'How much have food prices increased in Slovenia in the last 12 months?',
-      'Which EU country has the highest HICP inflation?'
+      'Which EU country has the highest HICP inflation?',
+      'What is the inflation rate in the United Kingdom?',
+      'Compare inflation in Spain, Portugal and France.'
     ],
     faq: [
       {
@@ -227,7 +229,9 @@ export const topics: Topic[] = [
       'How high is unemployment in Finland?',
       'Is youth unemployment in Sweden higher than a year ago?',
       'Compare the unemployment rate in Ireland and the EU.',
-      'How has unemployment in Canada changed this year?'
+      'How has unemployment in Canada changed this year?',
+      'What is the unemployment rate in Spain?',
+      'How has unemployment in Belgium changed since 2025?'
     ],
     faq: [
       {
@@ -402,7 +406,9 @@ export const topics: Topic[] = [
       'How many people live in Sweden?',
       'Which Danish municipalities grew fastest in 2025?',
       'How many people aged 65 or more live in Estonia?',
-      'Compare the population of the Nordic countries.'
+      'Compare the population of the Nordic countries.',
+      'How many people live in Czechia?',
+      'What is the population of Luxembourg by nationality?'
     ],
     faq: [
       {
@@ -583,7 +589,9 @@ export const topics: Topic[] = [
       'How have house prices changed in Norway?',
       'Compare house price growth in Ireland and the Netherlands.',
       'Did apartment prices in Tallinn fall last year?',
-      'Which EU country had the biggest house price increase?'
+      'Which EU country had the biggest house price increase?',
+      'How have house prices changed in Portugal?',
+      'How fast are house prices rising in Spain?'
     ],
     faq: [
       {
