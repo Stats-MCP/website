@@ -35,7 +35,8 @@ export const reviewedLocales: readonly Locale[] = [
   'sq',
   'ro',
   'es',
-  'pt'
+  'pt',
+  'cs'
 ];
 
 /** BCP 47 tags for hreflang and og:locale. */
