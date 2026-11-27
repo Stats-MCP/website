@@ -306,5 +306,29 @@ export const ro: CountryText = {
       highlight: '2,4 %',
       seriesLabel: consumerPrices
     }
+  },
+  lt: {
+    name: 'Lituania',
+    office: 'Agenția de Stat pentru Date (Statistica Lituaniei)',
+    licence: 'Reutilizare liberă cu menționarea sursei și a datei accesării',
+    example: {
+      question: 'Care este rata inflației în Lituania?',
+      answer:
+        'Prețurile de consum din Lituania au crescut cu 6,7 % în cele 12 luni până în octombrie 2026. În noiembrie 2025, creșterea anuală era de 3,8 %.',
+      highlight: '6,7 %',
+      seriesLabel: consumerPrices
+    }
+  },
+  br: {
+    name: 'Brazilia',
+    office: 'Institutul Brazilian de Geografie și Statistică',
+    licence: 'Date deschise, utilizare liberă cu menționarea sursei',
+    example: {
+      question: 'Care este rata inflației în Brazilia?',
+      answer:
+        'Prețurile de consum din Brazilia (IPCA) au crescut cu 4,63 % în cele 12 luni până în octombrie 2026. În noiembrie 2025, creșterea anuală era de 4,46 %.',
+      highlight: '4,63 %',
+      seriesLabel: 'Prețurile de consum (IPCA), variație pe 12 luni, %'
+    }
   }
 };

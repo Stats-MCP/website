@@ -306,5 +306,30 @@ export const sq: CountryText = {
       highlight: '2,4%',
       seriesLabel: consumerPrices12
     }
+  },
+  lt: {
+    name: 'Lituania',
+    office:
+      'Agjencia Shtetërore e të Dhënave (Zyra e Statistikave e Lituanisë)',
+    licence: 'Ripërdorim i lirë me përmendjen e burimit dhe datës së marrjes',
+    example: {
+      question: 'Sa është norma e inflacionit në Lituani?',
+      answer:
+        'Çmimet e konsumit në Lituani u rritën me 6,7% në 12 muajt deri në tetor 2026. Në nëntor 2025, rritja vjetore ishte 3,8%.',
+      highlight: '6,7%',
+      seriesLabel: consumerPrices12
+    }
+  },
+  br: {
+    name: 'Brazili',
+    office: 'Instituti Brazilian i Gjeografisë dhe Statistikave',
+    licence: 'Të dhëna të hapura, përdorim i lirë me përmendjen e burimit',
+    example: {
+      question: 'Sa është norma e inflacionit në Brazil?',
+      answer:
+        'Çmimet e konsumit në Brazil (IPCA) u rritën me 4,63% në 12 muajt deri në tetor 2026. Në nëntor 2025, rritja vjetore ishte 4,46%.',
+      highlight: '4,63%',
+      seriesLabel: 'Çmimet e konsumit (IPCA), ndryshimi 12-mujor, %'
+    }
   }
 };

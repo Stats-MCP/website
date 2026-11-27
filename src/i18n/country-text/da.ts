@@ -301,5 +301,29 @@ export const da: CountryText = {
       highlight: '2,4 %',
       seriesLabel: 'Forbrugerpriser, 12-måneders ændring, %'
     }
+  },
+  lt: {
+    name: 'Litauen',
+    office: 'Statens dataagentur (Litauens statistikkontor)',
+    licence: 'Fri genbrug med kildeangivelse og hentningsdato',
+    example: {
+      question: 'Hvor høj er inflationen i Litauen?',
+      answer:
+        'Forbrugerpriserne i Litauen steg 6,7 % i 12-månedersperioden frem til oktober 2026. I november 2025 var den årlige stigning 3,8 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Forbrugerpriser, 12-måneders ændring, %'
+    }
+  },
+  br: {
+    name: 'Brasilien',
+    office: 'Brasiliens institut for geografi og statistik',
+    licence: 'Åbne data, fri brug med kildeangivelse',
+    example: {
+      question: 'Hvor høj er inflationen i Brasilien?',
+      answer:
+        'Forbrugerpriserne i Brasilien (IPCA) steg 4,63 % i 12-månedersperioden frem til oktober 2026. I november 2025 var den årlige stigning 4,46 %.',
+      highlight: '4,63 %',
+      seriesLabel: 'Forbrugerpriser (IPCA), 12-måneders ændring, %'
+    }
   }
 };

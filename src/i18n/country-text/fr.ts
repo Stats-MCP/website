@@ -307,5 +307,30 @@ export const fr: CountryText = {
       highlight: '2,4 %',
       seriesLabel: 'Prix à la consommation, variation sur 12 mois, %'
     }
+  },
+  lt: {
+    name: 'Lituanie',
+    office: 'Agence nationale des données (Statistique Lituanie)',
+    licence:
+      'Réutilisation libre avec mention de la source et de la date de consultation',
+    example: {
+      question: 'Quel est le taux d’inflation en Lituanie ?',
+      answer:
+        'Les prix à la consommation en Lituanie ont augmenté de 6,7 % sur les 12 mois jusqu’en octobre 2026. En novembre 2025, la hausse annuelle était de 3,8 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Prix à la consommation, variation sur 12 mois, %'
+    }
+  },
+  br: {
+    name: 'Brésil',
+    office: 'Institut brésilien de géographie et de statistique',
+    licence: 'Données ouvertes, utilisation libre avec mention de la source',
+    example: {
+      question: 'Quel est le taux d’inflation au Brésil ?',
+      answer:
+        'Les prix à la consommation au Brésil (IPCA) ont augmenté de 4,63 % sur les 12 mois jusqu’en octobre 2026. En novembre 2025, la hausse annuelle était de 4,46 %.',
+      highlight: '4,63 %',
+      seriesLabel: 'Prix à la consommation (IPCA), variation sur 12 mois, %'
+    }
   }
 };

@@ -279,5 +279,30 @@ export const sl: CountryText = {
       highlight: '2,4 %',
       seriesLabel: 'Cene življenjskih potrebščin, 12-mesečna sprememba, %'
     }
+  },
+  lt: {
+    name: 'Litva',
+    office: 'Državna agencija za podatke (Statistični urad Litve)',
+    licence: 'Prosta uporaba z navedbo vira in datuma pridobitve',
+    example: {
+      question: 'Kolikšna je inflacija v Litvi?',
+      answer:
+        'Cene življenjskih potrebščin v Litvi so se v 12 mesecih do oktobra 2026 zvišale za 6,7 %. Novembra 2025 je bila letna rast 3,8 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Cene življenjskih potrebščin, 12-mesečna sprememba, %'
+    }
+  },
+  br: {
+    name: 'Brazilija',
+    office: 'Brazilski inštitut za geografijo in statistiko',
+    licence: 'Odprti podatki, prosta uporaba z navedbo vira',
+    example: {
+      question: 'Kolikšna je inflacija v Braziliji?',
+      answer:
+        'Cene življenjskih potrebščin v Braziliji (IPCA) so se v 12 mesecih do oktobra 2026 zvišale za 4,63 %. Novembra 2025 je bila letna rast 4,46 %.',
+      highlight: '4,63 %',
+      seriesLabel:
+        'Cene življenjskih potrebščin (IPCA), 12-mesečna sprememba, %'
+    }
   }
 };

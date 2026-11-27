@@ -1426,6 +1426,98 @@ const baseCountries: Country[] = [
         { period: '2026M10', value: 2.4 }
       ]
     }
+  },
+  {
+    id: 'lt',
+    slug: 'lithuania',
+    code: 'LT',
+    name: { en: 'Lithuania' },
+    database: {
+      name: 'Official Statistics Portal',
+      url: 'https://osp.stat.gov.lt/'
+    },
+    office: {
+      name: 'VDA',
+      fullName: { en: 'State Data Agency (Statistics Lithuania)' },
+      url: 'https://vda.lrv.lt/en/'
+    },
+    licence: {
+      label: { en: 'Free re-use with source and retrieval date' }
+    },
+    dataLanguages: ['lt', 'en'],
+    tables: 9503,
+    status: 'live',
+    localPackage: '@statsmcp/osp',
+    example: {
+      question: { en: 'What is the inflation rate in Lithuania?' },
+      answer: {
+        en: 'Consumer prices in Lithuania rose 6.7% in the 12 months to October 2026. In November 2025, the annual rise was 3.8%.'
+      },
+      highlight: { en: '6.7%' },
+      source: 'State Data Agency, table S7R121',
+      sourceUrl:
+        'https://osp.stat.gov.lt/en/statistiniu-rodikliu-analize?indicator=S7R121',
+      seriesLabel: { en: 'Consumer prices, 12-month change, %' },
+      decimals: 1,
+      series: [
+        { period: '2025M11', value: 3.8 },
+        { period: '2025M12', value: 3.4 },
+        { period: '2026M01', value: 3.1 },
+        { period: '2026M02', value: 3.6 },
+        { period: '2026M03', value: 4.8 },
+        { period: '2026M04', value: 5.3 },
+        { period: '2026M05', value: 5.5 },
+        { period: '2026M06', value: 5.7 },
+        { period: '2026M07', value: 5.9 },
+        { period: '2026M08', value: 6.1 },
+        { period: '2026M09', value: 6.7 },
+        { period: '2026M10', value: 6.7 }
+      ]
+    }
+  },
+  {
+    id: 'br',
+    slug: 'brazil',
+    code: 'BR',
+    name: { en: 'Brazil' },
+    database: { name: 'SIDRA', url: 'https://sidra.ibge.gov.br/' },
+    office: {
+      name: 'IBGE',
+      fullName: { en: 'Brazilian Institute of Geography and Statistics' },
+      url: 'https://www.ibge.gov.br/en/'
+    },
+    licence: {
+      label: { en: 'Open data, free use with the source named' }
+    },
+    dataLanguages: ['pt'],
+    tables: 9351,
+    status: 'live',
+    localPackage: '@statsmcp/ibge',
+    example: {
+      question: { en: 'What is the inflation rate in Brazil?' },
+      answer: {
+        en: 'Consumer prices in Brazil (IPCA) rose 4.63% in the 12 months to October 2026. In November 2025, the annual rise was 4.46%.'
+      },
+      highlight: { en: '4.63%' },
+      source: 'IBGE, SIDRA table 1737',
+      sourceUrl: 'https://sidra.ibge.gov.br/tabela/1737',
+      seriesLabel: { en: 'Consumer prices (IPCA), 12-month change, %' },
+      decimals: 2,
+      series: [
+        { period: '2025M11', value: 4.46 },
+        { period: '2025M12', value: 4.26 },
+        { period: '2026M01', value: 4.44 },
+        { period: '2026M02', value: 3.81 },
+        { period: '2026M03', value: 4.14 },
+        { period: '2026M04', value: 4.39 },
+        { period: '2026M05', value: 4.72 },
+        { period: '2026M06', value: 4.64 },
+        { period: '2026M07', value: 4.44 },
+        { period: '2026M08', value: 4.22 },
+        { period: '2026M09', value: 4.58 },
+        { period: '2026M10', value: 4.63 }
+      ]
+    }
   }
 ];
 

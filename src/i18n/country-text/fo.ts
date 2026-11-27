@@ -300,5 +300,29 @@ export const fo: CountryText = {
       highlight: '2,4%',
       seriesLabel: 'Brúkaraprísir, 12 mánaða broyting, %'
     }
+  },
+  lt: {
+    name: 'Litava',
+    office: 'Dátustovnur ríkisins (Hagstovan í Litava)',
+    licence: 'Frí endurnýtsla við keldutilvísing og heintingardegi',
+    example: {
+      question: 'Hvør er prísvøksturin í Litava?',
+      answer:
+        'Brúkaraprísirnir í Litava hækkaðu 6,7% í 12 mánaðirnar fram til oktober 2026. Í november 2025 var árliga hækkingin 3,8%.',
+      highlight: '6,7%',
+      seriesLabel: 'Brúkaraprísir, 12 mánaða broyting, %'
+    }
+  },
+  br: {
+    name: 'Brasil',
+    office: 'Landafrøði- og hagstovan í Brasil',
+    licence: 'Opnar dátur, frí nýtsla við keldutilvísing',
+    example: {
+      question: 'Hvør er prísvøksturin í Brasil?',
+      answer:
+        'Brúkaraprísirnir í Brasil (IPCA) hækkaðu 4,63% í 12 mánaðirnar fram til oktober 2026. Í november 2025 var árliga hækkingin 4,46%.',
+      highlight: '4,63%',
+      seriesLabel: 'Brúkaraprísir (IPCA), 12 mánaða broyting, %'
+    }
   }
 };

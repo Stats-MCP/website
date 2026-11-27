@@ -300,5 +300,30 @@ export const et: CountryText = {
       highlight: '2,4%',
       seriesLabel: 'Tarbijahinnad, 12 kuu muutus, %'
     }
+  },
+  lt: {
+    name: 'Leedu',
+    office: 'Riigi andmeagentuur (Leedu statistikaamet)',
+    licence:
+      'Vaba taaskasutus viitega allikale ja andmete hankimise kuupäevale',
+    example: {
+      question: 'Milline on inflatsioon Leedus?',
+      answer:
+        'Leedu tarbijahinnad tõusid 2026. aasta oktoobriga lõppenud 12 kuuga 6,7%. 2025. aasta novembris oli aastane tõus 3,8%.',
+      highlight: '6,7%',
+      seriesLabel: 'Tarbijahinnad, 12 kuu muutus, %'
+    }
+  },
+  br: {
+    name: 'Brasiilia',
+    office: 'Brasiilia geograafia- ja statistikainstituut',
+    licence: 'Avaandmed, vaba kasutus viitega allikale',
+    example: {
+      question: 'Milline on inflatsioon Brasiilias?',
+      answer:
+        'Brasiilia tarbijahinnad (IPCA) tõusid 2026. aasta oktoobriga lõppenud 12 kuuga 4,63%. 2025. aasta novembris oli aastane tõus 4,46%.',
+      highlight: '4,63%',
+      seriesLabel: 'Tarbijahinnad (IPCA), 12 kuu muutus, %'
+    }
   }
 };

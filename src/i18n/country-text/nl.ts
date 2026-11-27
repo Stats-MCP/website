@@ -304,5 +304,29 @@ export const nl: CountryText = {
       highlight: '2,4 %',
       seriesLabel: 'Consumentenprijzen, verandering over 12 maanden, %'
     }
+  },
+  lt: {
+    name: 'Litouwen',
+    office: 'Staatsagentschap voor Gegevens (Statistisch bureau van Litouwen)',
+    licence: 'Vrij hergebruik met vermelding van bron en raadpleegdatum',
+    example: {
+      question: 'Hoe hoog is de inflatie in Litouwen?',
+      answer:
+        'De consumentenprijzen in Litouwen stegen met 6,7 % in de 12 maanden tot oktober 2026. In november 2025 was de jaarlijkse stijging 3,8 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Consumentenprijzen, verandering over 12 maanden, %'
+    }
+  },
+  br: {
+    name: 'Brazilië',
+    office: 'Braziliaans Instituut voor Geografie en Statistiek',
+    licence: 'Open data, vrij gebruik met bronvermelding',
+    example: {
+      question: 'Hoe hoog is de inflatie in Brazilië?',
+      answer:
+        'De consumentenprijzen in Brazilië (IPCA) stegen met 4,63 % in de 12 maanden tot oktober 2026. In november 2025 was de jaarlijkse stijging 4,46 %.',
+      highlight: '4,63 %',
+      seriesLabel: 'Consumentenprijzen (IPCA), verandering over 12 maanden, %'
+    }
   }
 };

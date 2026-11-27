@@ -302,5 +302,29 @@ export const sv: CountryText = {
       highlight: '2,4 %',
       seriesLabel: 'Konsumentpriser, förändring på tolv månader, %'
     }
+  },
+  lt: {
+    name: 'Litauen',
+    office: 'Statliga datamyndigheten (Litauens statistikmyndighet)',
+    licence: 'Fri vidareanvändning med källhänvisning och hämtningsdatum',
+    example: {
+      question: 'Hur hög är inflationen i Litauen?',
+      answer:
+        'Konsumentpriserna i Litauen steg med 6,7 % under de tolv månaderna fram till oktober 2026. I november 2025 var den årliga ökningen 3,8 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Konsumentpriser, förändring på tolv månader, %'
+    }
+  },
+  br: {
+    name: 'Brasilien',
+    office: 'Brasiliens institut för geografi och statistik',
+    licence: 'Öppna data, fri användning med källhänvisning',
+    example: {
+      question: 'Hur hög är inflationen i Brasilien?',
+      answer:
+        'Konsumentpriserna i Brasilien (IPCA) steg med 4,63 % under de tolv månaderna fram till oktober 2026. I november 2025 var den årliga ökningen 4,46 %.',
+      highlight: '4,63 %',
+      seriesLabel: 'Konsumentpriser (IPCA), förändring på tolv månader, %'
+    }
   }
 };

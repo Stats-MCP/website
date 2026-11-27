@@ -304,5 +304,29 @@ export const de: CountryText = {
       highlight: '2,4 %',
       seriesLabel: 'Verbraucherpreise, Veränderung über 12 Monate, %'
     }
+  },
+  lt: {
+    name: 'Litauen',
+    office: 'Staatliche Datenagentur (Statistik Litauen)',
+    licence: 'Freie Weiterverwendung mit Quelle und Abrufdatum',
+    example: {
+      question: 'Wie hoch ist die Inflationsrate in Litauen?',
+      answer:
+        'Die Verbraucherpreise in Litauen stiegen in den 12 Monaten bis Oktober 2026 um 6,7 %. Im November 2025 betrug der Anstieg zum Vorjahr 3,8 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Verbraucherpreise, Veränderung über 12 Monate, %'
+    }
+  },
+  br: {
+    name: 'Brasilien',
+    office: 'Brasilianisches Institut für Geographie und Statistik',
+    licence: 'Offene Daten, freie Nutzung mit Quellenangabe',
+    example: {
+      question: 'Wie hoch ist die Inflationsrate in Brasilien?',
+      answer:
+        'Die Verbraucherpreise in Brasilien (IPCA) stiegen in den 12 Monaten bis Oktober 2026 um 4,63 %. Im November 2025 betrug der Anstieg zum Vorjahr 4,46 %.',
+      highlight: '4,63 %',
+      seriesLabel: 'Verbraucherpreise (IPCA), Veränderung über 12 Monate, %'
+    }
   }
 };

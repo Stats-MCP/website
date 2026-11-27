@@ -300,5 +300,30 @@ export const isl: CountryText = {
       highlight: '2,4%',
       seriesLabel: 'Neysluverð, 12 mánaða breyting, %'
     }
+  },
+  lt: {
+    name: 'Litháen',
+    office: 'Gagnastofnun ríkisins (Hagstofa Litháens)',
+    licence:
+      'Frjáls endurnot með tilvísun í heimild og dagsetningu gagnaöflunar',
+    example: {
+      question: 'Hver er verðbólgan í Litháen?',
+      answer:
+        'Neysluverð í Litháen hækkaði um 6,7% á 12 mánuðum fram að október 2026. Í nóvember 2025 var árshækkunin 3,8%.',
+      highlight: '6,7%',
+      seriesLabel: 'Neysluverð, 12 mánaða breyting, %'
+    }
+  },
+  br: {
+    name: 'Brasilía',
+    office: 'Landfræði- og hagstofnun Brasilíu',
+    licence: 'Opin gögn, frjáls notkun með tilvísun í heimild',
+    example: {
+      question: 'Hver er verðbólgan í Brasilíu?',
+      answer:
+        'Neysluverð í Brasilíu (IPCA) hækkaði um 4,63% á 12 mánuðum fram að október 2026. Í nóvember 2025 var árshækkunin 4,46%.',
+      highlight: '4,63%',
+      seriesLabel: 'Neysluverð (IPCA), 12 mánaða breyting, %'
+    }
   }
 };

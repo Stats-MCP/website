@@ -309,5 +309,29 @@ export const pt: CountryText = {
       highlight: '2,4%',
       seriesLabel: consumerPrices
     }
+  },
+  lt: {
+    name: 'Lituânia',
+    office: 'Agência Estatal de Dados (Estatísticas da Lituânia)',
+    licence: 'Reutilização livre com indicação da fonte e da data de consulta',
+    example: {
+      question: 'Qual é a taxa de inflação na Lituânia?',
+      answer:
+        'Os preços no consumidor na Lituânia subiram 6,7% nos 12 meses até outubro de 2026. Em novembro de 2025, a subida anual foi de 3,8%.',
+      highlight: '6,7%',
+      seriesLabel: consumerPrices
+    }
+  },
+  br: {
+    name: 'Brasil',
+    office: 'Instituto Brasileiro de Geografia e Estatística',
+    licence: 'Dados abertos, utilização livre com indicação da fonte',
+    example: {
+      question: 'Qual é a taxa de inflação no Brasil?',
+      answer:
+        'Os preços no consumidor no Brasil (IPCA) subiram 4,63% nos 12 meses até outubro de 2026. Em novembro de 2025, a subida anual foi de 4,46%.',
+      highlight: '4,63%',
+      seriesLabel: 'Preços no consumidor (IPCA), variação em 12 meses, %'
+    }
   }
 };

@@ -304,5 +304,29 @@ export const cs: CountryText = {
       highlight: '2,4 %',
       seriesLabel: consumerPrices
     }
+  },
+  lt: {
+    name: 'Litva',
+    office: 'Státní datová agentura (Litevský statistický úřad)',
+    licence: 'Volné užití s uvedením zdroje a data stažení',
+    example: {
+      question: 'Jaká je míra inflace v Litvě?',
+      answer:
+        'Spotřebitelské ceny v Litvě vzrostly za 12 měsíců do října 2026 o 6,7 %. V listopadu 2025 činil meziroční růst 3,8 %.',
+      highlight: '6,7 %',
+      seriesLabel: consumerPrices
+    }
+  },
+  br: {
+    name: 'Brazílie',
+    office: 'Brazilský institut geografie a statistiky',
+    licence: 'Otevřená data, volné užití s uvedením zdroje',
+    example: {
+      question: 'Jaká je míra inflace v Brazílii?',
+      answer:
+        'Spotřebitelské ceny v Brazílii (IPCA) vzrostly za 12 měsíců do října 2026 o 4,63 %. V listopadu 2025 činil meziroční růst 4,46 %.',
+      highlight: '4,63 %',
+      seriesLabel: 'Spotřebitelské ceny (IPCA), změna za 12 měsíců, %'
+    }
   }
 };

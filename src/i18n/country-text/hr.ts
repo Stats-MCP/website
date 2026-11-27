@@ -300,5 +300,30 @@ export const hr: CountryText = {
       highlight: '2,4 %',
       seriesLabel: 'Potrošačke cijene, promjena u 12 mjeseci, %'
     }
+  },
+  lt: {
+    name: 'Litva',
+    office: 'Državna agencija za podatke (Litavski statistički ured)',
+    licence:
+      'Slobodna ponovna uporaba uz navođenje izvora i datuma preuzimanja',
+    example: {
+      question: 'Kolika je stopa inflacije u Litvi?',
+      answer:
+        'Potrošačke cijene u Litvi porasle su 6,7 % u 12 mjeseci do listopada 2026. U studenome 2025. godišnji je rast iznosio 3,8 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Potrošačke cijene, promjena u 12 mjeseci, %'
+    }
+  },
+  br: {
+    name: 'Brazil',
+    office: 'Brazilski institut za geografiju i statistiku',
+    licence: 'Otvoreni podaci, slobodna uporaba uz navođenje izvora',
+    example: {
+      question: 'Kolika je stopa inflacije u Brazilu?',
+      answer:
+        'Potrošačke cijene u Brazilu (IPCA) porasle su 4,63 % u 12 mjeseci do listopada 2026. U studenome 2025. godišnji je rast iznosio 4,46 %.',
+      highlight: '4,63 %',
+      seriesLabel: 'Potrošačke cijene (IPCA), promjena u 12 mjeseci, %'
+    }
   }
 };

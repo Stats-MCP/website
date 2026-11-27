@@ -300,5 +300,29 @@ export const fi: CountryText = {
       highlight: '2,4 %',
       seriesLabel: 'Kuluttajahinnat, 12 kuukauden muutos, %'
     }
+  },
+  lt: {
+    name: 'Liettua',
+    office: 'Valtion tietovirasto (Liettuan tilastovirasto)',
+    licence: 'Vapaa uudelleenkäyttö lähde ja hakupäivä mainiten',
+    example: {
+      question: 'Mikä on Liettuan inflaatio?',
+      answer:
+        'Kuluttajahinnat nousivat Liettuassa 6,7 % lokakuuhun 2026 päättyneiden 12 kuukauden aikana. Marraskuussa 2025 vuosinousu oli 3,8 %.',
+      highlight: '6,7 %',
+      seriesLabel: 'Kuluttajahinnat, 12 kuukauden muutos, %'
+    }
+  },
+  br: {
+    name: 'Brasilia',
+    office: 'Brasilian maantieteen ja tilastotieteen instituutti',
+    licence: 'Avoin data, vapaa käyttö lähde mainiten',
+    example: {
+      question: 'Mikä on Brasilian inflaatio?',
+      answer:
+        'Kuluttajahinnat (IPCA) nousivat Brasiliassa 4,63 % lokakuuhun 2026 päättyneiden 12 kuukauden aikana. Marraskuussa 2025 vuosinousu oli 4,46 %.',
+      highlight: '4,63 %',
+      seriesLabel: 'Kuluttajahinnat (IPCA), 12 kuukauden muutos, %'
+    }
   }
 };
