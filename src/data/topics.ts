@@ -191,6 +191,24 @@ export const topics: Topic[] = [
         code: 'DS_IPC_PRINC',
         label: 'Consumer price index (CPI), main dataset',
         url: 'https://catalogue-donnees.insee.fr/en/catalogue/recherche/DS_IPC_PRINC'
+      },
+      {
+        country: 'gb',
+        code: 'MM23/D7G7',
+        label: 'CPI annual rate, all items, monthly',
+        url: 'https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23'
+      },
+      {
+        country: 'be',
+        code: '86586e27',
+        label: 'Consumer price index and inflation, last 13 months',
+        url: 'https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=86586e27-90ac-47c6-87ce-64b63194e605'
+      },
+      {
+        country: 'cz',
+        code: 'CEN0101H',
+        label: 'Inflation rate, monthly and annual',
+        url: 'https://data.csu.gov.cz/datastat/info/SADA/CEN0101H'
       }
     ]
   },
@@ -348,6 +366,24 @@ export const topics: Topic[] = [
         code: 'DD_EEC_SERIES',
         label: 'Activity, employment and unemployment, time series',
         url: 'https://catalogue-donnees.insee.fr/en/catalogue/recherche/DD_EEC_SERIES'
+      },
+      {
+        country: 'gb',
+        code: 'LMS/MGSX',
+        label: 'Unemployment rate, aged 16 and over, seasonally adjusted',
+        url: 'https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms'
+      },
+      {
+        country: 'be',
+        code: '7d30d7ff',
+        label: 'Employment, unemployment and activity rate, quarterly',
+        url: 'https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=7d30d7ff-ab74-4047-b2af-2a0bff250647'
+      },
+      {
+        country: 'cz',
+        code: 'ZAM01',
+        label: 'Employment and unemployment, quarterly',
+        url: 'https://data.csu.gov.cz/datastat/info/SADA/ZAM01'
       }
     ]
   },
@@ -511,6 +547,24 @@ export const topics: Topic[] = [
         code: 'DS_POP_STRUCT_SERIES',
         label: 'Population and population structure, long-term series',
         url: 'https://catalogue-donnees.insee.fr/en/catalogue/recherche/DS_POP_STRUCT_SERIES'
+      },
+      {
+        country: 'gb',
+        code: 'POP/UKPOP',
+        label: 'United Kingdom population, mid-year estimate',
+        url: 'https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/timeseries/ukpop/pop'
+      },
+      {
+        country: 'be',
+        code: '3ebe4ddc',
+        label: 'Population by gender and age group, 2026',
+        url: 'https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=3ebe4ddc-27e6-4d3d-a6c0-3121df828953'
+      },
+      {
+        country: 'cz',
+        code: 'WOBY02A',
+        label: 'Population as at 31 December',
+        url: 'https://data.csu.gov.cz/datastat/info/SADA/WOBY02A'
       }
     ]
   },
@@ -650,6 +704,12 @@ export const topics: Topic[] = [
         code: '0014765',
         label: 'Housing price index, quarterly',
         url: 'https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0014765&contexto=bd&selTab=tab2&xlang=en'
+      },
+      {
+        country: 'be',
+        code: 'dea82023',
+        label: 'House price indexes, last 2 years',
+        url: 'https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=dea82023-a94a-48d2-8a19-fa8621b42d8f'
       }
     ]
   }
