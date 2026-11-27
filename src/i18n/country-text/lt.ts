@@ -334,5 +334,17 @@ export const lt: CountryText = {
       highlight: '4,63 %',
       seriesLabel: 'Vartojimo kainos (IPCA), 12 mėnesių pokytis, %'
     }
+  },
+  pl: {
+    name: 'Lenkija',
+    office: 'Lenkijos statistikos tarnyba',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Koks nedarbo lygis Lenkijoje?',
+      answer:
+        '2026 m. spalį registruotasis nedarbo lygis Lenkijoje buvo 5,8 %. 2025 m. spalį jis siekė 5,6 %.',
+      highlight: '5,8 %',
+      seriesLabel: 'Registruotasis nedarbo lygis, %'
+    }
   }
 };

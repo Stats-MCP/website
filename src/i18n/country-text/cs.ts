@@ -328,5 +328,17 @@ export const cs: CountryText = {
       highlight: '4,63 %',
       seriesLabel: 'Spotřebitelské ceny (IPCA), změna za 12 měsíců, %'
     }
+  },
+  pl: {
+    name: 'Polsko',
+    office: 'Hlavní statistický úřad Polska',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Jaká je míra nezaměstnanosti v Polsku?',
+      answer:
+        'V říjnu 2026 činila míra registrované nezaměstnanosti v Polsku 5,8 %. V říjnu 2025 to bylo 5,6 %.',
+      highlight: '5,8 %',
+      seriesLabel: 'Míra registrované nezaměstnanosti, %'
+    }
   }
 };

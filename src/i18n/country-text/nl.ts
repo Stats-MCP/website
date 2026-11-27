@@ -328,5 +328,17 @@ export const nl: CountryText = {
       highlight: '4,63 %',
       seriesLabel: 'Consumentenprijzen (IPCA), verandering over 12 maanden, %'
     }
+  },
+  pl: {
+    name: 'Polen',
+    office: 'Statistisch bureau van Polen',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hoe hoog is de werkloosheid in Polen?',
+      answer:
+        'De geregistreerde werkloosheid in Polen was 5,8 % in oktober 2026. In oktober 2025 was die 5,6 %.',
+      highlight: '5,8 %',
+      seriesLabel: 'Geregistreerde werkloosheid, %'
+    }
   }
 };

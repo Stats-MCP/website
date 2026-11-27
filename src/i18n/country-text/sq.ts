@@ -331,5 +331,17 @@ export const sq: CountryText = {
       highlight: '4,63%',
       seriesLabel: 'Çmimet e konsumit (IPCA), ndryshimi 12-mujor, %'
     }
+  },
+  pl: {
+    name: 'Polonia',
+    office: 'Zyra e Statistikave e Polonisë',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Sa është shkalla e papunësisë në Poloni?',
+      answer:
+        'Shkalla e papunësisë së regjistruar në Poloni ishte 5,8% në tetor 2026. Në tetor 2025, ishte 5,6%.',
+      highlight: '5,8%',
+      seriesLabel: 'Shkalla e papunësisë së regjistruar, %'
+    }
   }
 };

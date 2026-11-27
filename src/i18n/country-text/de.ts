@@ -328,5 +328,17 @@ export const de: CountryText = {
       highlight: '4,63 %',
       seriesLabel: 'Verbraucherpreise (IPCA), Veränderung über 12 Monate, %'
     }
+  },
+  pl: {
+    name: 'Polen',
+    office: 'Statistisches Hauptamt Polens',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Wie hoch ist die Arbeitslosenquote in Polen?',
+      answer:
+        'Die registrierte Arbeitslosenquote in Polen lag im Oktober 2026 bei 5,8 %. Im Oktober 2025 lag sie bei 5,6 %.',
+      highlight: '5,8 %',
+      seriesLabel: 'Registrierte Arbeitslosenquote, %'
+    }
   }
 };

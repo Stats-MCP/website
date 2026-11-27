@@ -324,5 +324,17 @@ export const fo: CountryText = {
       highlight: '4,63%',
       seriesLabel: 'Brúkaraprísir (IPCA), 12 mánaða broyting, %'
     }
+  },
+  pl: {
+    name: 'Pólland',
+    office: 'Hagstovan í Póllandi',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvussu stórt er arbeiðsloysið í Póllandi?',
+      answer:
+        'Skrásetta arbeiðsloysið í Póllandi var 5,8% í oktober 2026. Í oktober 2025 var tað 5,6%.',
+      highlight: '5,8%',
+      seriesLabel: 'Skrásett arbeiðsloysi, %'
+    }
   }
 };

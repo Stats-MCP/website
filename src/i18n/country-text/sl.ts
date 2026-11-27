@@ -304,5 +304,17 @@ export const sl: CountryText = {
       seriesLabel:
         'Cene življenjskih potrebščin (IPCA), 12-mesečna sprememba, %'
     }
+  },
+  pl: {
+    name: 'Poljska',
+    office: 'Statistični urad Poljske',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kolikšna je stopnja brezposelnosti na Poljskem?',
+      answer:
+        'Oktobra 2026 je bila stopnja registrirane brezposelnosti na Poljskem 5,8 %. Oktobra 2025 je bila 5,6 %.',
+      highlight: '5,8 %',
+      seriesLabel: 'Stopnja registrirane brezposelnosti, %'
+    }
   }
 };

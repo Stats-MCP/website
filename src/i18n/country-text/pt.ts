@@ -333,5 +333,17 @@ export const pt: CountryText = {
       highlight: '4,63%',
       seriesLabel: 'Preços no consumidor (IPCA), variação em 12 meses, %'
     }
+  },
+  pl: {
+    name: 'Polónia',
+    office: 'Instituto Central de Estatística da Polónia',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Qual é a taxa de desemprego na Polónia?',
+      answer:
+        'A taxa de desemprego registado na Polónia foi de 5,8% em outubro de 2026. Em outubro de 2025, foi de 5,6%.',
+      highlight: '5,8%',
+      seriesLabel: 'Taxa de desemprego registado, %'
+    }
   }
 };

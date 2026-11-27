@@ -325,5 +325,17 @@ export const isl: CountryText = {
       highlight: '4,63%',
       seriesLabel: 'Neysluverð (IPCA), 12 mánaða breyting, %'
     }
+  },
+  pl: {
+    name: 'Pólland',
+    office: 'Hagstofa Póllands',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvert er atvinnuleysið í Póllandi?',
+      answer:
+        'Skráð atvinnuleysi í Póllandi var 5,8% í október 2026. Í október 2025 var það 5,6%.',
+      highlight: '5,8%',
+      seriesLabel: 'Skráð atvinnuleysi, %'
+    }
   }
 };

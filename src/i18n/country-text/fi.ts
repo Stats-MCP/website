@@ -324,5 +324,17 @@ export const fi: CountryText = {
       highlight: '4,63 %',
       seriesLabel: 'Kuluttajahinnat (IPCA), 12 kuukauden muutos, %'
     }
+  },
+  pl: {
+    name: 'Puola',
+    office: 'Puolan tilastovirasto',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Mikä on Puolan työttömyysaste?',
+      answer:
+        'Puolan rekisteröity työttömyysaste oli 5,8 % lokakuussa 2026. Lokakuussa 2025 se oli 5,6 %.',
+      highlight: '5,8 %',
+      seriesLabel: 'Rekisteröity työttömyysaste, %'
+    }
   }
 };

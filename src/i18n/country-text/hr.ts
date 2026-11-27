@@ -325,5 +325,17 @@ export const hr: CountryText = {
       highlight: '4,63 %',
       seriesLabel: 'Potrošačke cijene (IPCA), promjena u 12 mjeseci, %'
     }
+  },
+  pl: {
+    name: 'Poljska',
+    office: 'Poljski statistički ured',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kolika je stopa nezaposlenosti u Poljskoj?',
+      answer:
+        'Stopa registrirane nezaposlenosti u Poljskoj iznosila je 5,8 % u listopadu 2026. U listopadu 2025. iznosila je 5,6 %.',
+      highlight: '5,8 %',
+      seriesLabel: 'Stopa registrirane nezaposlenosti, %'
+    }
   }
 };

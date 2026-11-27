@@ -325,5 +325,17 @@ export const da: CountryText = {
       highlight: '4,63 %',
       seriesLabel: 'Forbrugerpriser (IPCA), 12-måneders ændring, %'
     }
+  },
+  pl: {
+    name: 'Polen',
+    office: 'Polens statistikkontor',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvor høj er arbejdsløsheden i Polen?',
+      answer:
+        'Den registrerede ledighedsprocent i Polen var 5,8 % i oktober 2026. I oktober 2025 var den 5,6 %.',
+      highlight: '5,8 %',
+      seriesLabel: 'Registreret ledighedsprocent, %'
+    }
   }
 };

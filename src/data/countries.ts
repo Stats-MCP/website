@@ -1518,6 +1518,54 @@ const baseCountries: Country[] = [
         { period: '2026M10', value: 4.63 }
       ]
     }
+  },
+  {
+    id: 'pl',
+    slug: 'poland',
+    code: 'PL',
+    name: { en: 'Poland' },
+    database: {
+      name: 'Local Data Bank (BDL)',
+      url: 'https://bdl.stat.gov.pl/'
+    },
+    office: {
+      name: 'GUS',
+      fullName: { en: 'Statistics Poland' },
+      url: 'https://stat.gov.pl/en/'
+    },
+    licence: {
+      label: { en: 'CC BY 4.0' },
+      url: 'https://api.stat.gov.pl/Home/BdlApi?lang=en'
+    },
+    dataLanguages: ['pl', 'en'],
+    tables: 2421,
+    status: 'live',
+    localPackage: '@statsmcp/bdl',
+    example: {
+      question: { en: 'What is the unemployment rate in Poland?' },
+      answer: {
+        en: 'The registered unemployment rate in Poland was 5.8% in October 2026. In October 2025, it was 5.6%.'
+      },
+      highlight: { en: '5.8%' },
+      source: 'Statistics Poland, Local Data Bank, subject P3559',
+      sourceUrl: 'https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/0/0/3559',
+      seriesLabel: { en: 'Registered unemployment rate, %' },
+      decimals: 1,
+      series: [
+        { period: '2025M11', value: 5.6 },
+        { period: '2025M12', value: 5.7 },
+        { period: '2026M01', value: 6 },
+        { period: '2026M02', value: 6.1 },
+        { period: '2026M03', value: 6.1 },
+        { period: '2026M04', value: 6 },
+        { period: '2026M05', value: 5.9 },
+        { period: '2026M06', value: 5.8 },
+        { period: '2026M07', value: 5.8 },
+        { period: '2026M08', value: 5.8 },
+        { period: '2026M09', value: 5.8 },
+        { period: '2026M10', value: 5.8 }
+      ]
+    }
   }
 ];
 

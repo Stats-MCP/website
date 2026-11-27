@@ -332,5 +332,17 @@ export const es: CountryText = {
       highlight: '4,63 %',
       seriesLabel: 'Precios de consumo (IPCA), variación en 12 meses, %'
     }
+  },
+  pl: {
+    name: 'Polonia',
+    office: 'Oficina Central de Estadística de Polonia',
+    licence: 'CC BY 4.0',
+    example: {
+      question: '¿Cuál es la tasa de paro en Polonia?',
+      answer:
+        'La tasa de paro registrado en Polonia fue del 5,8 % en octubre de 2026. En octubre de 2025, fue del 5,6 %.',
+      highlight: '5,8 %',
+      seriesLabel: 'Tasa de paro registrado, %'
+    }
   }
 };

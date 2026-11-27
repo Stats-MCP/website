@@ -330,5 +330,17 @@ export const ro: CountryText = {
       highlight: '4,63 %',
       seriesLabel: 'Prețurile de consum (IPCA), variație pe 12 luni, %'
     }
+  },
+  pl: {
+    name: 'Polonia',
+    office: 'Oficiul Central de Statistică al Poloniei',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Care este rata șomajului în Polonia?',
+      answer:
+        'Rata șomajului înregistrat în Polonia a fost de 5,8 % în octombrie 2026. În octombrie 2025, era de 5,6 %.',
+      highlight: '5,8 %',
+      seriesLabel: 'Rata șomajului înregistrat, %'
+    }
   }
 };

@@ -325,5 +325,17 @@ export const et: CountryText = {
       highlight: '4,63%',
       seriesLabel: 'Tarbijahinnad (IPCA), 12 kuu muutus, %'
     }
+  },
+  pl: {
+    name: 'Poola',
+    office: 'Poola statistikaamet',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kui suur on töötuse määr Poolas?',
+      answer:
+        'Poola registreeritud töötuse määr oli 2026. aasta oktoobris 5,8%. 2025. aasta oktoobris oli see 5,6%.',
+      highlight: '5,8%',
+      seriesLabel: 'Registreeritud töötuse määr, %'
+    }
   }
 };

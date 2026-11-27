@@ -332,5 +332,17 @@ export const fr: CountryText = {
       highlight: '4,63 %',
       seriesLabel: 'Prix à la consommation (IPCA), variation sur 12 mois, %'
     }
+  },
+  pl: {
+    name: 'Pologne',
+    office: 'Office central de statistique de Pologne',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Quel est le taux de chômage en Pologne ?',
+      answer:
+        'Le taux de chômage enregistré en Pologne était de 5,8 % en octobre 2026. En octobre 2025, il était de 5,6 %.',
+      highlight: '5,8 %',
+      seriesLabel: 'Taux de chômage enregistré, %'
+    }
   }
 };

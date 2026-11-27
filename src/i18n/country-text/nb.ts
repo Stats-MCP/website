@@ -302,5 +302,17 @@ export const nb: CountryText = {
       highlight: '4,63 %',
       seriesLabel: 'Konsumpriser (IPCA), endring siste 12 måneder, %'
     }
+  },
+  pl: {
+    name: 'Polen',
+    office: 'Polens statistikkbyrå',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hva er arbeidsledigheten i Polen?',
+      answer:
+        'Den registrerte arbeidsledigheten i Polen var 5,8 % i oktober 2026. I oktober 2025 var den 5,6 %.',
+      highlight: '5,8 %',
+      seriesLabel: 'Registrert arbeidsledighet, %'
+    }
   }
 };
