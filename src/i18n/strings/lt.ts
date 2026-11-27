@@ -87,7 +87,7 @@ export const lt: UiStrings = {
   },
   keyFiguresLabel: 'Pagrindiniai skaičiai',
   keyFigures: [
-    { value: '{live}', label: 'veikiančios statistikos tarnybos' },
+    { value: '{live}', label: 'veikiančių statistikos tarnybų skaičius' },
     { value: '{tables}', label: 'oficialių lentelių paieškos indekse' },
     { value: '0', label: 'žurnalų, paskyrų ar API raktų' },
     {
