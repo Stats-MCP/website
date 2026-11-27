@@ -211,6 +211,18 @@ export const topics: Topic[] = [
         code: 'CEN0101H',
         label: 'Inflation rate, monthly and annual',
         url: 'https://data.csu.gov.cz/datastat/info/SADA/CEN0101H'
+      },
+      {
+        country: 'lt',
+        code: 'S7R121_M2020103_1',
+        label: 'CPI-based consumer price changes, monthly',
+        url: 'https://osp.stat.gov.lt/en/statistiniu-rodikliu-analize?indicator=S7R121'
+      },
+      {
+        country: 'br',
+        code: '1737',
+        label: 'IPCA consumer price index, monthly',
+        url: 'https://sidra.ibge.gov.br/tabela/1737'
       }
     ]
   },
@@ -388,6 +400,19 @@ export const topics: Topic[] = [
         code: 'ZAM01',
         label: 'Employment and unemployment, quarterly',
         url: 'https://data.csu.gov.cz/datastat/info/SADA/ZAM01'
+      },
+      {
+        country: 'lt',
+        code: 'S3R347_M3030101_6',
+        label: 'Unemployment rate by age and sex, quarterly',
+        url: 'https://osp.stat.gov.lt/en/statistiniu-rodikliu-analize?indicator=S3R347'
+      },
+      {
+        country: 'br',
+        code: '4099',
+        label:
+          'Unemployment and underutilisation rates (PNAD Contínua), quarterly',
+        url: 'https://sidra.ibge.gov.br/tabela/4099'
       }
     ]
   },
@@ -571,6 +596,18 @@ export const topics: Topic[] = [
         code: 'WOBY02A',
         label: 'Population as at 31 December',
         url: 'https://data.csu.gov.cz/datastat/info/SADA/WOBY02A'
+      },
+      {
+        country: 'lt',
+        code: 'S3R167_M3010206',
+        label: 'Resident population at the beginning of the year',
+        url: 'https://osp.stat.gov.lt/en/statistiniu-rodikliu-analize?indicator=S3R167'
+      },
+      {
+        country: 'br',
+        code: '6579',
+        label: 'Estimated resident population, annual',
+        url: 'https://sidra.ibge.gov.br/tabela/6579'
       }
     ]
   },
@@ -718,6 +755,12 @@ export const topics: Topic[] = [
         code: 'dea82023',
         label: 'House price indexes, last 2 years',
         url: 'https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=dea82023-a94a-48d2-8a19-fa8621b42d8f'
+      },
+      {
+        country: 'lt',
+        code: 'S7R334_M2021001_3',
+        label: 'House price indices (2025 = 100), quarterly',
+        url: 'https://osp.stat.gov.lt/en/statistiniu-rodikliu-analize?indicator=S7R334'
       }
     ]
   }
