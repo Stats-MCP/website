@@ -13,6 +13,7 @@ import { lt } from '@/i18n/strings/lt';
 import { mk } from '@/i18n/strings/mk';
 import { nb } from '@/i18n/strings/nb';
 import { nl } from '@/i18n/strings/nl';
+import { pl } from '@/i18n/strings/pl';
 import { pt } from '@/i18n/strings/pt';
 import { ro } from '@/i18n/strings/ro';
 import { sl } from '@/i18n/strings/sl';
@@ -451,7 +452,8 @@ export const ui: Record<Locale, UiStrings> = {
   es,
   pt,
   cs,
-  lt
+  lt,
+  pl
 };
 
 export function fill(template: string, values: Record<string, string>): string {

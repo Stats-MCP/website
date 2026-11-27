@@ -13,6 +13,7 @@ import { lt } from '@/i18n/country-text/lt';
 import { mk } from '@/i18n/country-text/mk';
 import { nb } from '@/i18n/country-text/nb';
 import { nl } from '@/i18n/country-text/nl';
+import { pl } from '@/i18n/country-text/pl';
 import { pt } from '@/i18n/country-text/pt';
 import { ro } from '@/i18n/country-text/ro';
 import { sl } from '@/i18n/country-text/sl';
@@ -39,5 +40,6 @@ export const countryTexts: Partial<Record<Locale, CountryText>> = {
   es: es,
   pt: pt,
   cs: cs,
-  lt: lt
+  lt: lt,
+  pl: pl
 };
