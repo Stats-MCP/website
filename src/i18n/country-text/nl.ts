@@ -268,5 +268,41 @@ export const nl: CountryText = {
       highlight: '3,0 %',
       seriesLabel: 'Consumentenprijzen, verandering over 12 maanden, %'
     }
+  },
+  gb: {
+    name: 'Verenigd Koninkrijk',
+    office: 'Nationaal Bureau voor de Statistiek van het Verenigd Koninkrijk',
+    licence: 'Open overheidslicentie v3.0',
+    example: {
+      question: 'Hoe hoog is de inflatie in het Verenigd Koninkrijk?',
+      answer:
+        'De consumentenprijzen in het Verenigd Koninkrijk stegen met 3,6 % in de 12 maanden tot oktober 2026. In november 2025 was de jaarlijkse stijging 3,2 %.',
+      highlight: '3,6 %',
+      seriesLabel: 'Consumentenprijzen, verandering over 12 maanden, %'
+    }
+  },
+  be: {
+    name: 'België',
+    office: 'Statbel, het Belgische statistiekbureau',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hoe hoog is de inflatie in België?',
+      answer:
+        'De consumentenprijzen in België (HICP) stegen met 5,2 % in de 12 maanden tot oktober 2026. In november 2025 was de jaarlijkse stijging 2,6 %.',
+      highlight: '5,2 %',
+      seriesLabel: 'Consumentenprijzen (HICP), verandering over 12 maanden, %'
+    }
+  },
+  cz: {
+    name: 'Tsjechië',
+    office: 'Tsjechisch Bureau voor de Statistiek',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hoe hoog is de inflatie in Tsjechië?',
+      answer:
+        'De consumentenprijzen in Tsjechië stegen met 2,4 % in de 12 maanden tot oktober 2026. In november 2025 was de jaarlijkse stijging 2,1 %.',
+      highlight: '2,4 %',
+      seriesLabel: 'Consumentenprijzen, verandering over 12 maanden, %'
+    }
   }
 };

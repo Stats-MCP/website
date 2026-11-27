@@ -264,5 +264,41 @@ export const et: CountryText = {
       highlight: '3,0%',
       seriesLabel: 'Tarbijahinnad, 12 kuu muutus, %'
     }
+  },
+  gb: {
+    name: 'Ühendkuningriik',
+    office: 'Ühendkuningriigi riiklik statistikaamet',
+    licence: 'Avaliku sektori avatud litsents v3.0',
+    example: {
+      question: 'Milline on inflatsioon Ühendkuningriigis?',
+      answer:
+        'Ühendkuningriigi tarbijahinnad tõusid 2026. aasta oktoobriga lõppenud 12 kuuga 3,6%. 2025. aasta novembris oli aastane tõus 3,2%.',
+      highlight: '3,6%',
+      seriesLabel: 'Tarbijahinnad, 12 kuu muutus, %'
+    }
+  },
+  be: {
+    name: 'Belgia',
+    office: 'Statbel, Belgia statistikaamet',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Milline on inflatsioon Belgias?',
+      answer:
+        'Belgia tarbijahinnad (THHI) tõusid 2026. aasta oktoobriga lõppenud 12 kuuga 5,2%. 2025. aasta novembris oli aastane tõus 2,6%.',
+      highlight: '5,2%',
+      seriesLabel: 'Tarbijahinnad (THHI), 12 kuu muutus, %'
+    }
+  },
+  cz: {
+    name: 'Tšehhi',
+    office: 'Tšehhi statistikaamet',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Milline on inflatsioon Tšehhis?',
+      answer:
+        'Tšehhi tarbijahinnad tõusid 2026. aasta oktoobriga lõppenud 12 kuuga 2,4%. 2025. aasta novembris oli aastane tõus 2,1%.',
+      highlight: '2,4%',
+      seriesLabel: 'Tarbijahinnad, 12 kuu muutus, %'
+    }
   }
 };

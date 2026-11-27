@@ -265,5 +265,41 @@ export const da: CountryText = {
       highlight: '3,0 %',
       seriesLabel: 'Forbrugerpriser, 12-måneders ændring, %'
     }
+  },
+  gb: {
+    name: 'Storbritannien',
+    office: 'Storbritanniens nationale statistikkontor',
+    licence: 'Open Government Licence v3.0',
+    example: {
+      question: 'Hvor høj er inflationen i Storbritannien?',
+      answer:
+        'Forbrugerpriserne i Storbritannien steg 3,6 % i 12-månedersperioden frem til oktober 2026. I november 2025 var den årlige stigning 3,2 %.',
+      highlight: '3,6 %',
+      seriesLabel: 'Forbrugerpriser, 12-måneders ændring, %'
+    }
+  },
+  be: {
+    name: 'Belgien',
+    office: 'Statbel, Belgiens statistikkontor',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvor høj er inflationen i Belgien?',
+      answer:
+        'Forbrugerpriserne i Belgien (HICP) steg 5,2 % i 12-månedersperioden frem til oktober 2026. I november 2025 var den årlige stigning 2,6 %.',
+      highlight: '5,2 %',
+      seriesLabel: 'Forbrugerpriser (HICP), 12-måneders ændring, %'
+    }
+  },
+  cz: {
+    name: 'Tjekkiet',
+    office: 'Tjekkiets statistikkontor',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvor høj er inflationen i Tjekkiet?',
+      answer:
+        'Forbrugerpriserne i Tjekkiet steg 2,4 % i 12-månedersperioden frem til oktober 2026. I november 2025 var den årlige stigning 2,1 %.',
+      highlight: '2,4 %',
+      seriesLabel: 'Forbrugerpriser, 12-måneders ændring, %'
+    }
   }
 };

@@ -264,5 +264,41 @@ export const fi: CountryText = {
       highlight: '3,0 %',
       seriesLabel: 'Kuluttajahinnat, 12 kuukauden muutos, %'
     }
+  },
+  gb: {
+    name: 'Yhdistynyt kuningaskunta',
+    office: 'Yhdistyneen kuningaskunnan kansallinen tilastovirasto',
+    licence: 'Avoin julkishallinnon lisenssi v3.0',
+    example: {
+      question: 'Mikä on Yhdistyneen kuningaskunnan inflaatio?',
+      answer:
+        'Kuluttajahinnat nousivat Yhdistyneessä kuningaskunnassa 3,6 % lokakuuhun 2026 päättyneiden 12 kuukauden aikana. Marraskuussa 2025 vuosinousu oli 3,2 %.',
+      highlight: '3,6 %',
+      seriesLabel: 'Kuluttajahinnat, 12 kuukauden muutos, %'
+    }
+  },
+  be: {
+    name: 'Belgia',
+    office: 'Statbel, Belgian tilastovirasto',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Mikä on Belgian inflaatio?',
+      answer:
+        'Kuluttajahinnat (YKHI) nousivat Belgiassa 5,2 % lokakuuhun 2026 päättyneiden 12 kuukauden aikana. Marraskuussa 2025 vuosinousu oli 2,6 %.',
+      highlight: '5,2 %',
+      seriesLabel: 'Kuluttajahinnat (YKHI), 12 kuukauden muutos, %'
+    }
+  },
+  cz: {
+    name: 'Tšekki',
+    office: 'Tšekin tilastovirasto',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Mikä on Tšekin inflaatio?',
+      answer:
+        'Kuluttajahinnat nousivat Tšekissä 2,4 % lokakuuhun 2026 päättyneiden 12 kuukauden aikana. Marraskuussa 2025 vuosinousu oli 2,1 %.',
+      highlight: '2,4 %',
+      seriesLabel: 'Kuluttajahinnat, 12 kuukauden muutos, %'
+    }
   }
 };

@@ -270,5 +270,41 @@ export const ro: CountryText = {
       highlight: '3,0 %',
       seriesLabel: consumerPrices
     }
+  },
+  gb: {
+    name: 'Regatul Unit',
+    office: 'Oficiul pentru Statistici Naționale',
+    licence: 'Open Government Licence v3.0',
+    example: {
+      question: 'Care este rata inflației în Regatul Unit?',
+      answer:
+        'Prețurile de consum din Regatul Unit au crescut cu 3,6 % în cele 12 luni până în octombrie 2026. În noiembrie 2025, creșterea anuală era de 3,2 %.',
+      highlight: '3,6 %',
+      seriesLabel: consumerPrices
+    }
+  },
+  be: {
+    name: 'Belgia',
+    office: 'Statbel, oficiul belgian de statistică',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Care este rata inflației în Belgia?',
+      answer:
+        'Prețurile de consum din Belgia (IAPC) au crescut cu 5,2 % în cele 12 luni până în octombrie 2026. În noiembrie 2025, creșterea anuală era de 2,6 %.',
+      highlight: '5,2 %',
+      seriesLabel: 'Prețurile de consum (IAPC), variație pe 12 luni, %'
+    }
+  },
+  cz: {
+    name: 'Cehia',
+    office: 'Oficiul Ceh de Statistică',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Care este rata inflației în Cehia?',
+      answer:
+        'Prețurile de consum din Cehia au crescut cu 2,4 % în cele 12 luni până în octombrie 2026. În noiembrie 2025, creșterea anuală era de 2,1 %.',
+      highlight: '2,4 %',
+      seriesLabel: consumerPrices
+    }
   }
 };

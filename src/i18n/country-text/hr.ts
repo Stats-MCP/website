@@ -264,5 +264,41 @@ export const hr: CountryText = {
       highlight: '3,0 %',
       seriesLabel: 'Potrošačke cijene, promjena u 12 mjeseci, %'
     }
+  },
+  gb: {
+    name: 'Ujedinjeno Kraljevstvo',
+    office: 'Ured za nacionalnu statistiku Ujedinjenog Kraljevstva',
+    licence: 'Otvorena vladina licencija v3.0',
+    example: {
+      question: 'Kolika je stopa inflacije u Ujedinjenom Kraljevstvu?',
+      answer:
+        'Potrošačke cijene u Ujedinjenom Kraljevstvu porasle su 3,6 % u 12 mjeseci do listopada 2026. U studenome 2025. godišnji je rast iznosio 3,2 %.',
+      highlight: '3,6 %',
+      seriesLabel: 'Potrošačke cijene, promjena u 12 mjeseci, %'
+    }
+  },
+  be: {
+    name: 'Belgija',
+    office: 'Statbel, belgijski statistički ured',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kolika je stopa inflacije u Belgiji?',
+      answer:
+        'Potrošačke cijene u Belgiji (HIPC) porasle su 5,2 % u 12 mjeseci do listopada 2026. U studenome 2025. godišnji je rast iznosio 2,6 %.',
+      highlight: '5,2 %',
+      seriesLabel: 'Potrošačke cijene (HIPC), promjena u 12 mjeseci, %'
+    }
+  },
+  cz: {
+    name: 'Češka',
+    office: 'Češki statistički ured',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kolika je stopa inflacije u Češkoj?',
+      answer:
+        'Potrošačke cijene u Češkoj porasle su 2,4 % u 12 mjeseci do listopada 2026. U studenome 2025. godišnji je rast iznosio 2,1 %.',
+      highlight: '2,4 %',
+      seriesLabel: 'Potrošačke cijene, promjena u 12 mjeseci, %'
+    }
   }
 };

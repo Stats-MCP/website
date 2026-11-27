@@ -242,5 +242,42 @@ export const sl: CountryText = {
       highlight: '3,0 %',
       seriesLabel: 'Cene življenjskih potrebščin, 12-mesečna sprememba, %'
     }
+  },
+  gb: {
+    name: 'Združeno kraljestvo',
+    office: 'Nacionalni statistični urad Združenega kraljestva',
+    licence: 'Open Government Licence v3.0',
+    example: {
+      question: 'Kolikšna je inflacija v Združenem kraljestvu?',
+      answer:
+        'Cene življenjskih potrebščin v Združenem kraljestvu so se v 12 mesecih do oktobra 2026 zvišale za 3,6 %. Novembra 2025 je bila letna rast 3,2 %.',
+      highlight: '3,6 %',
+      seriesLabel: 'Cene življenjskih potrebščin, 12-mesečna sprememba, %'
+    }
+  },
+  be: {
+    name: 'Belgija',
+    office: 'Statbel, belgijski statistični urad',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kolikšna je inflacija v Belgiji?',
+      answer:
+        'Cene življenjskih potrebščin v Belgiji (HICP) so se v 12 mesecih do oktobra 2026 zvišale za 5,2 %. Novembra 2025 je bila letna rast 2,6 %.',
+      highlight: '5,2 %',
+      seriesLabel:
+        'Cene življenjskih potrebščin (HICP), 12-mesečna sprememba, %'
+    }
+  },
+  cz: {
+    name: 'Češka',
+    office: 'Češki statistični urad',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Kolikšna je inflacija na Češkem?',
+      answer:
+        'Cene življenjskih potrebščin na Češkem so se v 12 mesecih do oktobra 2026 zvišale za 2,4 %. Novembra 2025 je bila letna rast 2,1 %.',
+      highlight: '2,4 %',
+      seriesLabel: 'Cene življenjskih potrebščin, 12-mesečna sprememba, %'
+    }
   }
 };

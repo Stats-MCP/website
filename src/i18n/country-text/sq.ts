@@ -270,5 +270,41 @@ export const sq: CountryText = {
       highlight: '3,0%',
       seriesLabel: consumerPrices12
     }
+  },
+  gb: {
+    name: 'Britania e Madhe',
+    office: 'Zyra Kombëtare e Statistikave e Britanisë së Madhe',
+    licence: 'Open Government Licence v3.0',
+    example: {
+      question: 'Sa është norma e inflacionit në Britaninë e Madhe?',
+      answer:
+        'Çmimet e konsumit në Britaninë e Madhe u rritën me 3,6% në 12 muajt deri në tetor 2026. Në nëntor 2025, rritja vjetore ishte 3,2%.',
+      highlight: '3,6%',
+      seriesLabel: consumerPrices12
+    }
+  },
+  be: {
+    name: 'Belgjika',
+    office: 'Statbel, zyra statistikore e Belgjikës',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Sa është norma e inflacionit në Belgjikë?',
+      answer:
+        'Çmimet e konsumit në Belgjikë (IHÇK) u rritën me 5,2% në 12 muajt deri në tetor 2026. Në nëntor 2025, rritja vjetore ishte 2,6%.',
+      highlight: '5,2%',
+      seriesLabel: 'Çmimet e konsumit (IHÇK), ndryshimi 12-mujor, %'
+    }
+  },
+  cz: {
+    name: 'Çekia',
+    office: 'Zyra e Statistikave e Çekisë',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Sa është norma e inflacionit në Çeki?',
+      answer:
+        'Çmimet e konsumit në Çeki u rritën me 2,4% në 12 muajt deri në tetor 2026. Në nëntor 2025, rritja vjetore ishte 2,1%.',
+      highlight: '2,4%',
+      seriesLabel: consumerPrices12
+    }
   }
 };

@@ -242,5 +242,41 @@ export const nb: CountryText = {
       highlight: '3,0 %',
       seriesLabel: 'Konsumpriser, endring siste 12 måneder, %'
     }
+  },
+  gb: {
+    name: 'Storbritannia',
+    office: 'Storbritannias nasjonale statistikkbyrå',
+    licence: 'Open Government Licence v3.0',
+    example: {
+      question: 'Hvor høy er inflasjonen i Storbritannia?',
+      answer:
+        'Konsumprisene i Storbritannia steg med 3,6 % i 12-månedersperioden fram til oktober 2026. I november 2025 var den årlige økningen 3,2 %.',
+      highlight: '3,6 %',
+      seriesLabel: 'Konsumpriser, endring siste 12 måneder, %'
+    }
+  },
+  be: {
+    name: 'Belgia',
+    office: 'Statbel, Belgias statistikkbyrå',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvor høy er inflasjonen i Belgia?',
+      answer:
+        'Konsumprisene i Belgia (HKPI) steg med 5,2 % i 12-månedersperioden fram til oktober 2026. I november 2025 var den årlige økningen 2,6 %.',
+      highlight: '5,2 %',
+      seriesLabel: 'Konsumpriser (HKPI), endring siste 12 måneder, %'
+    }
+  },
+  cz: {
+    name: 'Tsjekkia',
+    office: 'Tsjekkias statistikkbyrå',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvor høy er inflasjonen i Tsjekkia?',
+      answer:
+        'Konsumprisene i Tsjekkia steg med 2,4 % i 12-månedersperioden fram til oktober 2026. I november 2025 var den årlige økningen 2,1 %.',
+      highlight: '2,4 %',
+      seriesLabel: 'Konsumpriser, endring siste 12 måneder, %'
+    }
   }
 };

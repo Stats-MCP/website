@@ -264,5 +264,41 @@ export const fo: CountryText = {
       highlight: '3,0%',
       seriesLabel: 'Brúkaraprísir, 12 mánaða broyting, %'
     }
+  },
+  gb: {
+    name: 'Stóra Bretland',
+    office: 'Hagstovan í Stóra Bretlandi',
+    licence: 'Opið loyvi hjá tí almenna v3.0',
+    example: {
+      question: 'Hvør er prísvøksturin í Stóra Bretlandi?',
+      answer:
+        'Brúkaraprísirnir í Stóra Bretlandi hækkaðu 3,6% í 12 mánaðirnar fram til oktober 2026. Í november 2025 var árliga hækkingin 3,2%.',
+      highlight: '3,6%',
+      seriesLabel: 'Brúkaraprísir, 12 mánaða broyting, %'
+    }
+  },
+  be: {
+    name: 'Belgia',
+    office: 'Statbel, hagstovan í Belgia',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvør er prísvøksturin í Belgia?',
+      answer:
+        'Brúkaraprísirnir í Belgia (HICP) hækkaðu 5,2% í 12 mánaðirnar fram til oktober 2026. Í november 2025 var árliga hækkingin 2,6%.',
+      highlight: '5,2%',
+      seriesLabel: 'Brúkaraprísir (HICP), 12 mánaða broyting, %'
+    }
+  },
+  cz: {
+    name: 'Kekkia',
+    office: 'Hagstovan í Kekkia',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hvør er prísvøksturin í Kekkia?',
+      answer:
+        'Brúkaraprísirnir í Kekkia hækkaðu 2,4% í 12 mánaðirnar fram til oktober 2026. Í november 2025 var árliga hækkingin 2,1%.',
+      highlight: '2,4%',
+      seriesLabel: 'Brúkaraprísir, 12 mánaða broyting, %'
+    }
   }
 };

@@ -1284,6 +1284,148 @@ const baseCountries: Country[] = [
         { period: '2026M09', value: 3 }
       ]
     }
+  },
+  {
+    id: 'gb',
+    slug: 'united-kingdom',
+    code: 'GB',
+    name: { en: 'United Kingdom' },
+    database: {
+      name: 'ONS time series',
+      url: 'https://www.ons.gov.uk/timeseriestool'
+    },
+    office: {
+      name: 'ONS',
+      fullName: { en: 'Office for National Statistics' },
+      url: 'https://www.ons.gov.uk/'
+    },
+    licence: {
+      label: { en: 'Open Government Licence v3.0' },
+      url: 'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/'
+    },
+    dataLanguages: ['en'],
+    status: 'live',
+    localPackage: '@statsmcp/ons',
+    example: {
+      question: { en: 'What is the inflation rate in the United Kingdom?' },
+      answer: {
+        en: 'Consumer prices in the United Kingdom rose 3.6% in the 12 months to October 2026. In November 2025, the annual rise was 3.2%.'
+      },
+      highlight: { en: '3.6%' },
+      source: 'ONS, series MM23/D7G7',
+      sourceUrl:
+        'https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23',
+      seriesLabel: { en: 'Consumer prices, 12-month change, %' },
+      decimals: 1,
+      series: [
+        { period: '2025M11', value: 3.2 },
+        { period: '2025M12', value: 3.4 },
+        { period: '2026M01', value: 3 },
+        { period: '2026M02', value: 3 },
+        { period: '2026M03', value: 3.3 },
+        { period: '2026M04', value: 2.8 },
+        { period: '2026M05', value: 2.8 },
+        { period: '2026M06', value: 2.6 },
+        { period: '2026M07', value: 2.9 },
+        { period: '2026M08', value: 3.1 },
+        { period: '2026M09', value: 3.5 },
+        { period: '2026M10', value: 3.6 }
+      ]
+    }
+  },
+  {
+    id: 'be',
+    slug: 'belgium',
+    code: 'BE',
+    name: { en: 'Belgium' },
+    database: {
+      name: 'Be.STAT',
+      url: 'https://bestat.statbel.fgov.be/bestat/'
+    },
+    office: {
+      name: 'Statbel',
+      fullName: { en: 'Statbel, the Belgian statistical office' },
+      url: 'https://statbel.fgov.be/en'
+    },
+    licence: {
+      label: { en: 'CC BY 4.0' },
+      url: 'https://statbel.fgov.be/en/cc-40'
+    },
+    dataLanguages: ['nl', 'fr', 'en'],
+    tables: 504,
+    status: 'live',
+    localPackage: '@statsmcp/statbel',
+    example: {
+      question: { en: 'What is the inflation rate in Belgium?' },
+      answer: {
+        en: 'Consumer prices in Belgium (HICP) rose 5.2% in the 12 months to October 2026. In November 2025, the annual rise was 2.6%.'
+      },
+      highlight: { en: '5.2%' },
+      source: 'Statbel, HICP and inflation',
+      sourceUrl:
+        'https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=0e0ca8f9-dafe-4947-ac97-e4bae6105a4f',
+      seriesLabel: { en: 'Consumer prices (HICP), 12-month change, %' },
+      decimals: 1,
+      series: [
+        { period: '2025M11', value: 2.6 },
+        { period: '2025M12', value: 2.2 },
+        { period: '2026M01', value: 1.4 },
+        { period: '2026M02', value: 1.4 },
+        { period: '2026M03', value: 2.2 },
+        { period: '2026M04', value: 4.2 },
+        { period: '2026M05', value: 4 },
+        { period: '2026M06', value: 3.3 },
+        { period: '2026M07', value: 3.6 },
+        { period: '2026M08', value: 4.2 },
+        { period: '2026M09', value: 4.5 },
+        { period: '2026M10', value: 5.2 }
+      ]
+    }
+  },
+  {
+    id: 'cz',
+    slug: 'czechia',
+    code: 'CZ',
+    name: { en: 'Czechia' },
+    database: { name: 'DataStat', url: 'https://data.csu.gov.cz/' },
+    office: {
+      name: 'CZSO',
+      fullName: { en: 'Czech Statistical Office' },
+      url: 'https://csu.gov.cz/home'
+    },
+    licence: {
+      label: { en: 'CC BY 4.0' },
+      url: 'https://csu.gov.cz/conditions_for_use_and_further_dissemination'
+    },
+    dataLanguages: ['cs', 'en'],
+    tables: 1059,
+    status: 'live',
+    localPackage: '@statsmcp/czso',
+    example: {
+      question: { en: 'What is the inflation rate in Czechia?' },
+      answer: {
+        en: 'Consumer prices in Czechia rose 2.4% in the 12 months to October 2026. In November 2025, the annual rise was 2.1%.'
+      },
+      highlight: { en: '2.4%' },
+      source: 'CZSO, dataset CEN0101H',
+      sourceUrl: 'https://data.csu.gov.cz/datastat/info/SADA/CEN0101H',
+      seriesLabel: { en: 'Consumer prices, 12-month change, %' },
+      decimals: 1,
+      series: [
+        { period: '2025M11', value: 2.1 },
+        { period: '2025M12', value: 2.1 },
+        { period: '2026M01', value: 1.6 },
+        { period: '2026M02', value: 1.4 },
+        { period: '2026M03', value: 1.9 },
+        { period: '2026M04', value: 2.5 },
+        { period: '2026M05', value: 2.1 },
+        { period: '2026M06', value: 1.5 },
+        { period: '2026M07', value: 1.7 },
+        { period: '2026M08', value: 1.9 },
+        { period: '2026M09', value: 2.5 },
+        { period: '2026M10', value: 2.4 }
+      ]
+    }
   }
 ];
 

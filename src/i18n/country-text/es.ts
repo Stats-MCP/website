@@ -272,5 +272,41 @@ export const es: CountryText = {
       highlight: '3,0 %',
       seriesLabel: consumerPrices
     }
+  },
+  gb: {
+    name: 'Reino Unido',
+    office: 'Oficina Nacional de Estadística del Reino Unido',
+    licence: 'Open Government Licence v3.0',
+    example: {
+      question: '¿Cuál es la tasa de inflación en el Reino Unido?',
+      answer:
+        'Los precios de consumo en el Reino Unido subieron un 3,6 % en los 12 meses hasta octubre de 2026. En noviembre de 2025, la subida anual fue del 3,2 %.',
+      highlight: '3,6 %',
+      seriesLabel: consumerPrices
+    }
+  },
+  be: {
+    name: 'Bélgica',
+    office: 'Statbel, la oficina belga de estadística',
+    licence: 'CC BY 4.0',
+    example: {
+      question: '¿Cuál es la tasa de inflación en Bélgica?',
+      answer:
+        'Los precios de consumo en Bélgica (IPCA) subieron un 5,2 % en los 12 meses hasta octubre de 2026. En noviembre de 2025, la subida anual fue del 2,6 %.',
+      highlight: '5,2 %',
+      seriesLabel: 'Precios de consumo (IPCA), variación en 12 meses, %'
+    }
+  },
+  cz: {
+    name: 'Chequia',
+    office: 'Oficina Checa de Estadística',
+    licence: 'CC BY 4.0',
+    example: {
+      question: '¿Cuál es la tasa de inflación en Chequia?',
+      answer:
+        'Los precios de consumo en Chequia subieron un 2,4 % en los 12 meses hasta octubre de 2026. En noviembre de 2025, la subida anual fue del 2,1 %.',
+      highlight: '2,4 %',
+      seriesLabel: consumerPrices
+    }
   }
 };

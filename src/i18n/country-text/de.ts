@@ -268,5 +268,41 @@ export const de: CountryText = {
       highlight: '3,0 %',
       seriesLabel: 'Verbraucherpreise, Veränderung über 12 Monate, %'
     }
+  },
+  gb: {
+    name: 'Vereinigtes Königreich',
+    office: 'Amt für nationale Statistik',
+    licence: 'Open Government Licence v3.0',
+    example: {
+      question: 'Wie hoch ist die Inflationsrate im Vereinigten Königreich?',
+      answer:
+        'Die Verbraucherpreise im Vereinigten Königreich stiegen in den 12 Monaten bis Oktober 2026 um 3,6 %. Im November 2025 betrug der Anstieg zum Vorjahr 3,2 %.',
+      highlight: '3,6 %',
+      seriesLabel: 'Verbraucherpreise, Veränderung über 12 Monate, %'
+    }
+  },
+  be: {
+    name: 'Belgien',
+    office: 'Statbel, das belgische Statistikamt',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Wie hoch ist die Inflationsrate in Belgien?',
+      answer:
+        'Die Verbraucherpreise in Belgien (HVPI) stiegen in den 12 Monaten bis Oktober 2026 um 5,2 %. Im November 2025 betrug der Anstieg zum Vorjahr 2,6 %.',
+      highlight: '5,2 %',
+      seriesLabel: 'Verbraucherpreise (HVPI), Veränderung über 12 Monate, %'
+    }
+  },
+  cz: {
+    name: 'Tschechien',
+    office: 'Tschechisches Statistikamt',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Wie hoch ist die Inflationsrate in Tschechien?',
+      answer:
+        'Die Verbraucherpreise in Tschechien stiegen in den 12 Monaten bis Oktober 2026 um 2,4 %. Im November 2025 betrug der Anstieg zum Vorjahr 2,1 %.',
+      highlight: '2,4 %',
+      seriesLabel: 'Verbraucherpreise, Veränderung über 12 Monate, %'
+    }
   }
 };

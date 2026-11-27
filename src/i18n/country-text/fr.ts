@@ -271,5 +271,41 @@ export const fr: CountryText = {
       highlight: '3,0 %',
       seriesLabel: 'Prix à la consommation, variation sur 12 mois, %'
     }
+  },
+  gb: {
+    name: 'Royaume-Uni',
+    office: 'Office des statistiques nationales',
+    licence: 'Open Government Licence v3.0',
+    example: {
+      question: 'Quel est le taux d’inflation au Royaume-Uni ?',
+      answer:
+        'Les prix à la consommation au Royaume-Uni ont augmenté de 3,6 % sur les 12 mois jusqu’en octobre 2026. En novembre 2025, la hausse annuelle était de 3,2 %.',
+      highlight: '3,6 %',
+      seriesLabel: 'Prix à la consommation, variation sur 12 mois, %'
+    }
+  },
+  be: {
+    name: 'Belgique',
+    office: 'Statbel, l’office belge de statistique',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Quel est le taux d’inflation en Belgique ?',
+      answer:
+        'Les prix à la consommation en Belgique (IPCH) ont augmenté de 5,2 % sur les 12 mois jusqu’en octobre 2026. En novembre 2025, la hausse annuelle était de 2,6 %.',
+      highlight: '5,2 %',
+      seriesLabel: 'Prix à la consommation (IPCH), variation sur 12 mois, %'
+    }
+  },
+  cz: {
+    name: 'Tchéquie',
+    office: 'Office tchèque de statistique',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Quel est le taux d’inflation en Tchéquie ?',
+      answer:
+        'Les prix à la consommation en Tchéquie ont augmenté de 2,4 % sur les 12 mois jusqu’en octobre 2026. En novembre 2025, la hausse annuelle était de 2,1 %.',
+      highlight: '2,4 %',
+      seriesLabel: 'Prix à la consommation, variation sur 12 mois, %'
+    }
   }
 };

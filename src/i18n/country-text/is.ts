@@ -264,5 +264,41 @@ export const isl: CountryText = {
       highlight: '3,0%',
       seriesLabel: 'Neysluverð, 12 mánaða breyting, %'
     }
+  },
+  gb: {
+    name: 'Bretland',
+    office: 'Hagstofa Bretlands',
+    licence: 'Opið leyfi hins opinbera v3.0',
+    example: {
+      question: 'Hver er verðbólgan í Bretlandi?',
+      answer:
+        'Neysluverð í Bretlandi hækkaði um 3,6% á 12 mánuðum fram að október 2026. Í nóvember 2025 var árshækkunin 3,2%.',
+      highlight: '3,6%',
+      seriesLabel: 'Neysluverð, 12 mánaða breyting, %'
+    }
+  },
+  be: {
+    name: 'Belgía',
+    office: 'Statbel, hagstofa Belgíu',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hver er verðbólgan í Belgíu?',
+      answer:
+        'Samræmd vísitala neysluverðs í Belgíu hækkaði um 5,2% á 12 mánuðum fram að október 2026. Í nóvember 2025 var árshækkunin 2,6%.',
+      highlight: '5,2%',
+      seriesLabel: 'Samræmd vísitala neysluverðs, 12 mánaða breyting, %'
+    }
+  },
+  cz: {
+    name: 'Tékkland',
+    office: 'Hagstofa Tékklands',
+    licence: 'CC BY 4.0',
+    example: {
+      question: 'Hver er verðbólgan í Tékklandi?',
+      answer:
+        'Neysluverð í Tékklandi hækkaði um 2,4% á 12 mánuðum fram að október 2026. Í nóvember 2025 var árshækkunin 2,1%.',
+      highlight: '2,4%',
+      seriesLabel: 'Neysluverð, 12 mánaða breyting, %'
+    }
   }
 };
