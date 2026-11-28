@@ -628,6 +628,13 @@ export const topics: Topic[] = [
         code: 'P1341',
         label: 'Population by singular age and sex, annual',
         url: 'https://bdl.stat.gov.pl/bdl/dane/podgrup/temat/0/0/1341'
+      },
+      {
+        country: 'ch',
+        code: 'px-x-0102010000_101',
+        label:
+          'Permanent and non-permanent resident population by canton, district and commune, annual',
+        url: 'https://www.pxweb.bfs.admin.ch/pxweb/en/px-x-0102010000_101/-/px-x-0102010000_101.px/'
       }
     ]
   },
