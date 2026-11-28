@@ -19,7 +19,8 @@ export const locales = [
   'pt',
   'cs',
   'lt',
-  'pl'
+  'pl',
+  'it'
 ] as const;
 
 export type Locale = (typeof locales)[number];
@@ -40,7 +41,8 @@ export const reviewedLocales: readonly Locale[] = [
   'pt',
   'cs',
   'lt',
-  'pl'
+  'pl',
+  'it'
 ];
 
 /** BCP 47 tags for hreflang and og:locale. */
@@ -65,7 +67,8 @@ export const localeTags: Record<Locale, string> = {
   pt: 'pt-PT',
   cs: 'cs-CZ',
   lt: 'lt-LT',
-  pl: 'pl-PL'
+  pl: 'pl-PL',
+  it: 'it-IT'
 };
 
 /** Each language in its own name, for the language menu. */
@@ -90,7 +93,8 @@ export const localeNames: Record<Locale, string> = {
   pt: 'Português',
   cs: 'Čeština',
   lt: 'Lietuvių',
-  pl: 'Polski'
+  pl: 'Polski',
+  it: 'Italiano'
 };
 
 /** Text per locale; English is required and is the fallback for a missing translation. */
