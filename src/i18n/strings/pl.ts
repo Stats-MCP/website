@@ -5,34 +5,34 @@ export const pl: UiStrings = {
     home: {
       title: 'Oficjalne statystyki dla asystentów AI przez MCP — StatsMCP',
       description:
-        'Połącz Claude, ChatGPT i Cursor z krajowymi urzędami statystycznymi i Eurostatem jednym bezpłatnym serwerem MCP tylko do odczytu. Zawsze ze źródłem.'
+        'Połącz Claude, ChatGPT i Cursor z krajowymi urzędami statystycznymi i Eurostatem jednym bezpłatnym serwerem MCP tylko do odczytu. Zawsze z podaniem źródła.'
     },
     privacy: {
-      title: 'Prywatność: bez logów, plików cookie i rejestracji — StatsMCP',
+      title: 'Prywatność: bez logów, plików cookie i kont — StatsMCP',
       description:
         'StatsMCP niczego nie zapisuje: bez logów żądań, plików cookie i analityki. Sprawdź, co punkt końcowy i ta strona robią z twoimi danymi.'
     },
     countries: {
       title: 'Punkty końcowe MCP urzędów statystycznych — StatsMCP',
       description:
-        'Punkt końcowy MCP, języki danych, liczba tabel i licencja każdego urzędu statystycznego w StatsMCP. Skopiuj jeden punkt końcowy lub połącz wszystkie.'
+        'Punkt końcowy MCP, języki danych, liczba tabel i licencja każdego urzędu statystycznego w StatsMCP. Połącz się ze wszystkimi urzędami albo z jednym.'
     },
     licences: {
-      title: 'Licencje danych oficjalnych statystyk — StatsMCP',
+      title: 'Licencje na dane urzędów statystycznych — StatsMCP',
       description:
-        'Licencja danych i zasady podawania źródła każdego urzędu statystycznego w StatsMCP, z linkami do oficjalnych warunków ponownego wykorzystania.'
+        'Licencja na dane i zasady podawania źródła dla każdego urzędu statystycznego w StatsMCP, z linkami do oficjalnych warunków ponownego wykorzystania.'
     },
     notFound: {
       title: 'Nie znaleziono strony — StatsMCP',
       description: 'Ta strona nie istnieje w serwisie StatsMCP.'
     },
     countryLive: {
-      title: '{country}: oficjalne statystyki przez MCP — StatsMCP',
+      title: '{country}: oficjalne statystyki dla AI — StatsMCP',
       description:
         '{country}: oficjalne statystyki w Claude, ChatGPT i Cursor. Dane: {database} ({office}). Bezpłatny serwer MCP z podaniem źródeł.'
     },
     countryPlanned: {
-      title: '{country}: oficjalne statystyki przez MCP — StatsMCP',
+      title: '{country}: oficjalne statystyki dla AI — StatsMCP',
       description:
         '{country}: oficjalne statystyki dla Claude, ChatGPT i innych asystentów AI wkrótce w StatsMCP. Śledź plan rozwoju na GitHubie.'
     },
@@ -61,7 +61,7 @@ export const pl: UiStrings = {
     countryTabs: 'Kraj',
     status: {
       live: 'Działa',
-      planned: 'Planowany',
+      planned: 'W planach',
       limited: 'Tylko wyszukiwanie'
     },
     limitedNote:
@@ -74,7 +74,7 @@ export const pl: UiStrings = {
     lead: 'Dodaj jeden serwer MCP do swojego asystenta AI. Pytaj o dane dowolnego z {offices} urzędów, od Słowenii po Australię. Asystent przeszukuje {tables} oficjalnych tabel i podaje źródło.',
     compareQuestion: 'Porównaj bezrobocie w Kanadzie i w UE.',
     compareAnswer:
-      'Dane za {period}: stopa bezrobocia wynosiła {canada} w Kanadzie i {eu} w UE. Obie stopy są wyrównane sezonowo.',
+      'Najnowsze dane ({period}): stopa bezrobocia wyniosła {canada} w Kanadzie i {eu} w UE. Obie wartości są wyrównane sezonowo.',
     euShort: 'UE',
     tryTitle: 'Zapytaj na przykład'
   },
@@ -94,7 +94,7 @@ export const pl: UiStrings = {
     { value: '{live}', label: 'liczba działających urzędów statystycznych' },
     { value: '{tables}', label: 'oficjalnych tabel w indeksie wyszukiwania' },
     { value: '0', label: 'logów, kont i kluczy API' },
-    { value: '100 %', label: 'wyników podaje źródło i link do tabeli' }
+    { value: '100 %', label: 'wyników zawiera źródło i link do tabeli' }
   ],
   audiences: {
     title: 'Kto korzysta ze StatsMCP',
@@ -106,7 +106,7 @@ export const pl: UiStrings = {
       },
       {
         who: 'Dziennikarze',
-        text: 'Sprawdź dane i zdobądź link do tabeli do swojego artykułu.',
+        text: 'Sprawdź dane i dodaj do artykułu link do tabeli.',
         prompt: 'Czy bezrobocie w Finlandii jest wyższe niż rok temu?'
       },
       {
@@ -117,7 +117,7 @@ export const pl: UiStrings = {
       {
         who: 'Badacze',
         text: 'Znajdź właściwą tabelę, jej kody i licencję.',
-        prompt: 'W której tabeli są urodzenia na Islandii według wieku matki?'
+        prompt: 'W której tabeli znajdę urodzenia na Islandii według wieku matki?'
       }
     ]
   },
@@ -143,7 +143,7 @@ export const pl: UiStrings = {
     ]
   },
   connect: {
-    title: 'Połącz w niecałą minutę',
+    title: 'Połącz się w niecałą minutę',
     meta: 'Streamable HTTP · tylko odczyt · bez logowania · 60 żądań/min',
     clientTabs: 'Klient',
     otherClients: 'Inne klienty',
@@ -168,7 +168,7 @@ export const pl: UiStrings = {
       country: 'Kraj',
       source: 'Oficjalne źródło',
       languages: 'Języki',
-      licence: 'Licencja danych',
+      licence: 'Licencja na dane',
       endpoint: 'Punkt końcowy',
       status: 'Status',
       tables: 'Tabele'
@@ -196,7 +196,7 @@ export const pl: UiStrings = {
       {
         question: 'Czy StatsMCP jest oficjalny?',
         answer:
-          'Nie. StatsMCP to niezależny projekt. Nie jest powiązany z żadnym urzędem statystycznym ani przez żaden urząd zatwierdzony. Dane pochodzą bezpośrednio z publicznego API każdego urzędu.'
+          'Nie. StatsMCP to niezależny projekt. Nie jest powiązany z żadnym urzędem statystycznym ani przez żaden z nich zatwierdzony. Dane pochodzą bezpośrednio z publicznego API każdego urzędu.'
       },
       {
         question: 'Czy przechowujecie moje pytania?',
@@ -206,7 +206,7 @@ export const pl: UiStrings = {
       {
         question: 'Czy mogę połączyć kilka krajów?',
         answer:
-          'Tak. Połącz raz https://statsmcp.dev/mcp i pytaj o dowolny kraj. Aby korzystać tylko z jednego urzędu, połącz jego własny punkt końcowy ze strony „Kraje”.',
+          'Tak. Dodaj raz adres https://statsmcp.dev/mcp i pytaj o dowolny kraj. Aby korzystać tylko z jednego urzędu, dodaj jego własny punkt końcowy ze strony „Kraje”.',
         link: 'countries/'
       },
       {
@@ -223,12 +223,12 @@ export const pl: UiStrings = {
   },
   footer: {
     disclaimer:
-      'Niezależny projekt, niepowiązany z żadnym urzędem statystycznym i niezatwierdzony przez żaden urząd.',
+      'Niezależny projekt. Nie jest powiązany z żadnym urzędem statystycznym ani przez żaden z nich zatwierdzony.',
     product: 'Produkt',
     openSource: 'Open source',
     legal: 'Informacje prawne',
     documentation: 'Dokumentacja',
-    licences: 'Licencje danych według kraju',
+    licences: 'Licencje na dane według kraju',
     privacy: 'Prywatność',
     security: 'Bezpieczeństwo',
     builtBy: 'Stworzone przez',
@@ -242,18 +242,18 @@ export const pl: UiStrings = {
     intro: 'StatsMCP nie zapisuje twoich żądań.',
     points: [
       'Hostowany punkt końcowy nie zapisuje żadnych logów. Nie przechowujemy twoich pytań, wywołań narzędzi ani wyników.',
-      'Ogranicznik liczby żądań zlicza żądania z każdego adresu IP przez jedną minutę. Potem ich nie przechowuje.',
-      'Ta strona nie używa plików cookie, analityki ani skryptów stron trzecich. Czcionki są na naszym własnym serwerze.',
-      'Punkt końcowy i tę stronę obsługuje Cloudflare. Cloudflare przetwarza żądania jako nasz dostawca hostingu zgodnie z polityką prywatności Cloudflare.',
+      'Mechanizm limitu zlicza żądania z każdego adresu IP przez jedną minutę, a potem ich nie przechowuje.',
+      'Ta strona nie używa plików cookie, analityki ani skryptów stron trzecich. Czcionki wczytujemy z własnego serwera.',
+      'Punkt końcowy i tę stronę obsługuje Cloudflare. Jako nasz dostawca hostingu Cloudflare przetwarza żądania zgodnie ze swoją polityką prywatności.',
       'Urzędy statystyczne otrzymują żądania danych, które serwer wysyła do ich API. Te żądania nie zawierają twojego adresu IP.',
       'Dostawca twojego asystenta AI, na przykład Anthropic lub OpenAI, widzi twoją rozmowę zgodnie z własnymi warunkami.'
     ],
     questions: 'Pytania: utwórz zgłoszenie (issue) na GitHubie.'
   },
   licences: {
-    title: 'Licencje danych',
+    title: 'Licencje na dane',
     intro:
-      'Kod StatsMCP jest udostępniony na licencji MIT. Dane należą do poszczególnych urzędów statystycznych i obowiązują ich warunki.',
+      'Kod StatsMCP jest udostępniony na licencji MIT. Dane należą do poszczególnych urzędów statystycznych i podlegają ich warunkom.',
     attribution:
       'Jeśli obliczasz nowe wartości na podstawie danych, zaznacz to, na przykład: „Źródło: SURS / Obliczenia: <twoje imię>”.'
   },

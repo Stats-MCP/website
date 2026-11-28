@@ -92,13 +92,13 @@ export const pl: CountryText = {
     }
   },
   nl: {
-    name: 'Holandia',
-    office: 'Centralne Biuro Statystyczne Holandii',
+    name: 'Niderlandy',
+    office: 'Centralne Biuro Statystyczne Niderlandów',
     licence: 'CC BY 4.0',
     example: {
-      question: 'Ile osób mieszka w Holandii?',
+      question: 'Ile osób mieszka w Niderlandach?',
       answer:
-        'Pod koniec września 2026 Holandia liczyła 18 192 693 mieszkańców. Rok wcześniej liczyła 18 122 384.',
+        'Pod koniec września 2026 Niderlandy liczyły 18 192 693 mieszkańców. Rok wcześniej liczyły 18 122 384.',
       highlight: '18 192 693',
       seriesLabel: 'Liczba ludności na koniec miesiąca, osoby'
     }
@@ -112,7 +112,7 @@ export const pl: CountryText = {
       answer:
         'We wrześniu 2026 stopa bezrobocia w UE wyniosła 6,2 % (dane wyrównane sezonowo). We wrześniu 2025 wynosiła 6,0 %.',
       highlight: '6,2 %',
-      seriesLabel: 'Stopa bezrobocia w UE27, dane wyrównane sezonowo, %'
+      seriesLabel: 'Stopa bezrobocia w UE-27, dane wyrównane sezonowo, %'
     }
   },
   ca: {

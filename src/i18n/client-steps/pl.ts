@@ -23,7 +23,7 @@ export const pl: ClientSteps = {
   ],
   other: [
     'Dodaj zdalny serwer typu http lub streamable-http.',
-    'Użyj punktu końcowego. Bez uwierzytelniania.'
+    'Podaj punkt końcowy. Uwierzytelnianie nie jest potrzebne.'
   ],
   local: [
     'Potrzebujesz Node.js 20 lub nowszego.',
