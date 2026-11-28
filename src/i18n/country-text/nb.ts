@@ -314,5 +314,17 @@ export const nb: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Registrert arbeidsledighet, %'
     }
+  },
+  ch: {
+    name: 'Sveits',
+    office: 'Sveits’ føderale statistikkontor',
+    licence: 'Fri bruk, kilde må oppgis',
+    example: {
+      question: 'Hvor mange bor i Sveits?',
+      answer:
+        'Sveits hadde 9 127 125 fastboende innbyggere ved utgangen av 2025. Ved utgangen av 2024 var det 9 051 029.',
+      highlight: '9 127 125',
+      seriesLabel: 'Fastboende befolkning, personer'
+    }
   }
 };

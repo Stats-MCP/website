@@ -337,5 +337,17 @@ export const hr: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Stopa registrirane nezaposlenosti, %'
     }
+  },
+  ch: {
+    name: 'Švicarska',
+    office: 'Švicarski savezni statistički ured',
+    licence: 'Slobodno korištenje, uz navođenje izvora',
+    example: {
+      question: 'Koliko ljudi živi u Švicarskoj?',
+      answer:
+        'Švicarska je krajem 2025. imala 9 127 125 stalnih stanovnika. Krajem 2024. imala ih je 9 051 029.',
+      highlight: '9 127 125',
+      seriesLabel: 'Stalno stanovništvo, osobe'
+    }
   }
 };

@@ -340,5 +340,17 @@ export const nl: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Geregistreerde werkloosheid, %'
     }
+  },
+  ch: {
+    name: 'Zwitserland',
+    office: 'Zwitsers federaal bureau voor de statistiek',
+    licence: 'Vrij gebruik, met bronvermelding',
+    example: {
+      question: 'Hoeveel mensen wonen er in Zwitserland?',
+      answer:
+        'Zwitserland had eind 2025 9.127.125 vaste inwoners. Eind 2024 waren het er 9.051.029.',
+      highlight: '9.127.125',
+      seriesLabel: 'Vaste bevolking, personen'
+    }
   }
 };

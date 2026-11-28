@@ -343,5 +343,17 @@ export const sq: CountryText = {
       highlight: '5,8%',
       seriesLabel: 'Shkalla e papunësisë së regjistruar, %'
     }
+  },
+  ch: {
+    name: 'Zvicra',
+    office: 'Zyra Federale e Statistikave e Zvicrës',
+    licence: 'Përdorim i lirë, me përmendjen e burimit',
+    example: {
+      question: 'Sa njerëz jetojnë në Zvicër?',
+      answer:
+        'Në fund të vitit 2025, Zvicra kishte 9 127 125 banorë të përhershëm. Në fund të vitit 2024 kishte 9 051 029.',
+      highlight: '9 127 125',
+      seriesLabel: 'Popullsia e përhershme, persona'
+    }
   }
 };

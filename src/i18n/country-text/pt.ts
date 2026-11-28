@@ -345,5 +345,17 @@ export const pt: CountryText = {
       highlight: '5,8%',
       seriesLabel: 'Taxa de desemprego registado, %'
     }
+  },
+  ch: {
+    name: 'Suíça',
+    office: 'Instituto Federal de Estatística da Suíça',
+    licence: 'Uso livre, com indicação da fonte',
+    example: {
+      question: 'Quantas pessoas vivem na Suíça?',
+      answer:
+        'A Suíça tinha 9 127 125 residentes permanentes no final de 2025. No final de 2024, tinha 9 051 029.',
+      highlight: '9 127 125',
+      seriesLabel: 'População residente permanente, pessoas'
+    }
   }
 };

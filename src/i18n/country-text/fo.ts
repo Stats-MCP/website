@@ -336,5 +336,17 @@ export const fo: CountryText = {
       highlight: '5,8%',
       seriesLabel: 'Skrásett arbeiðsloysi, %'
     }
+  },
+  ch: {
+    name: 'Sveis',
+    office: 'Hagstova Sveisar',
+    licence: 'Fræls nýtsla, kelda skal tilskilast',
+    example: {
+      question: 'Hvussu nógv fólk búgva í Sveis?',
+      answer:
+        'Við árslok 2025 høvdu 9.127.125 fólk fastan bústað í Sveis. Við árslok 2024 vóru tey 9.051.029.',
+      highlight: '9.127.125',
+      seriesLabel: 'Fólk við føstum bústaði, persónar'
+    }
   }
 };

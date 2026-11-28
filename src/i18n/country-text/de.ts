@@ -340,5 +340,17 @@ export const de: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Registrierte Arbeitslosenquote, %'
     }
+  },
+  ch: {
+    name: 'Schweiz',
+    office: 'Bundesamt für Statistik',
+    licence: 'Freie Nutzung, Quellenangabe Pflicht',
+    example: {
+      question: 'Wie viele Menschen leben in der Schweiz?',
+      answer:
+        'Ende 2025 hatte die Schweiz eine ständige Wohnbevölkerung von 9.127.125 Personen. Ende 2024 waren es 9.051.029.',
+      highlight: '9.127.125',
+      seriesLabel: 'Ständige Wohnbevölkerung, Personen'
+    }
   }
 };

@@ -346,5 +346,17 @@ export const lt: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Registruotasis nedarbo lygis, %'
     }
+  },
+  ch: {
+    name: 'Šveicarija',
+    office: 'Šveicarijos federalinė statistikos tarnyba',
+    licence: 'Laisvas naudojimas, būtina nurodyti šaltinį',
+    example: {
+      question: 'Kiek žmonių gyvena Šveicarijoje?',
+      answer:
+        '2025 m. pabaigoje Šveicarijoje buvo 9 127 125 nuolatinių gyventojų. 2024 m. pabaigoje jų buvo 9 051 029.',
+      highlight: '9 127 125',
+      seriesLabel: 'Nuolatiniai gyventojai, asmenys'
+    }
   }
 };

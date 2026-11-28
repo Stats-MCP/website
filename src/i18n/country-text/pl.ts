@@ -343,5 +343,17 @@ export const pl: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Stopa bezrobocia rejestrowanego, %'
     }
+  },
+  ch: {
+    name: 'Szwajcaria',
+    office: 'Federalny Urząd Statystyczny Szwajcarii',
+    licence: 'Swobodne użycie, wymagane podanie źródła',
+    example: {
+      question: 'Ile osób mieszka w Szwajcarii?',
+      answer:
+        'Na koniec 2025 roku Szwajcaria miała 9 127 125 stałych mieszkańców. Na koniec 2024 roku było ich 9 051 029.',
+      highlight: '9 127 125',
+      seriesLabel: 'Ludność stała, osoby'
+    }
   }
 };

@@ -344,5 +344,17 @@ export const fr: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Taux de chômage enregistré, %'
     }
+  },
+  ch: {
+    name: 'Suisse',
+    office: 'Office fédéral de la statistique',
+    licence: 'Utilisation libre, source obligatoire',
+    example: {
+      question: 'Combien de personnes vivent en Suisse ?',
+      answer:
+        'La Suisse comptait 9 127 125 résidents permanents à la fin de 2025. À la fin de 2024, elle en comptait 9 051 029.',
+      highlight: '9 127 125',
+      seriesLabel: 'Population résidante permanente, personnes'
+    }
   }
 };

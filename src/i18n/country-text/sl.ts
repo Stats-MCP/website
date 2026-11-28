@@ -316,5 +316,17 @@ export const sl: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Stopnja registrirane brezposelnosti, %'
     }
+  },
+  ch: {
+    name: 'Švica',
+    office: 'Zvezni statistični urad Švice',
+    licence: 'Prosta uporaba z navedbo vira',
+    example: {
+      question: 'Koliko ljudi živi v Švici?',
+      answer:
+        'Švica je imela konec leta 2025 9.127.125 stalnih prebivalcev. Konec leta 2024 jih je imela 9.051.029.',
+      highlight: '9.127.125',
+      seriesLabel: 'Stalno prebivalstvo, osebe'
+    }
   }
 };

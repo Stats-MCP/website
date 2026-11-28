@@ -337,5 +337,17 @@ export const da: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Registreret ledighedsprocent, %'
     }
+  },
+  ch: {
+    name: 'Schweiz',
+    office: 'Schweiz’ føderale statistikkontor',
+    licence: 'Fri brug, kilde skal angives',
+    example: {
+      question: 'Hvor mange mennesker bor der i Schweiz?',
+      answer:
+        'Schweiz havde 9.127.125 fastboende indbyggere ved udgangen af 2025. Ved udgangen af 2024 var der 9.051.029.',
+      highlight: '9.127.125',
+      seriesLabel: 'Fastboende befolkning, personer'
+    }
   }
 };

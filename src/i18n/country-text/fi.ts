@@ -336,5 +336,17 @@ export const fi: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Rekisteröity työttömyysaste, %'
     }
+  },
+  ch: {
+    name: 'Sveitsi',
+    office: 'Sveitsin liittovaltion tilastovirasto',
+    licence: 'Vapaa käyttö, lähde mainittava',
+    example: {
+      question: 'Kuinka monta ihmistä Sveitsissä asuu?',
+      answer:
+        'Sveitsin vakituinen väestö oli vuoden 2025 lopussa 9 127 125 henkeä. Vuoden 2024 lopussa se oli 9 051 029.',
+      highlight: '9 127 125',
+      seriesLabel: 'Vakituinen väestö, henkeä'
+    }
   }
 };

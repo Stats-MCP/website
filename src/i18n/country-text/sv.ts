@@ -338,5 +338,17 @@ export const sv: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Registrerad arbetslöshet, %'
     }
+  },
+  ch: {
+    name: 'Schweiz',
+    office: 'Schweiz federala statistikbyrå',
+    licence: 'Fri användning, källan ska anges',
+    example: {
+      question: 'Hur många bor i Schweiz?',
+      answer:
+        'Schweiz hade 9 127 125 stadigvarande invånare vid slutet av 2025. Vid slutet av 2024 var de 9 051 029.',
+      highlight: '9 127 125',
+      seriesLabel: 'Stadigvarande befolkning, personer'
+    }
   }
 };

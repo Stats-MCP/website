@@ -1566,6 +1566,56 @@ const baseCountries: Country[] = [
         { period: '2026M10', value: 5.8 }
       ]
     }
+  },
+  {
+    id: 'ch',
+    slug: 'switzerland',
+    code: 'CH',
+    name: { en: 'Switzerland' },
+    database: {
+      name: 'STAT-TAB',
+      url: 'https://www.pxweb.bfs.admin.ch/pxweb/en/'
+    },
+    office: {
+      name: 'FSO',
+      fullName: { en: 'Swiss Federal Statistical Office' },
+      url: 'https://www.bfs.admin.ch/bfs/en/home.html'
+    },
+    licence: {
+      label: { en: 'Open use, source required' },
+      url: 'https://opendata.swiss/en/terms-of-use'
+    },
+    dataLanguages: ['de', 'fr', 'it', 'en'],
+    tables: 619,
+    status: 'live',
+    localPackage: '@statsmcp/bfs',
+    example: {
+      question: { en: 'How many people live in Switzerland?' },
+      answer: {
+        en: 'Switzerland had a permanent resident population of 9,127,125 at the end of 2025. At the end of 2024, it was 9,051,029.'
+      },
+      highlight: { en: '9,127,125' },
+      source:
+        'Swiss Federal Statistical Office, STAT-TAB, table px-x-0102010000_101',
+      sourceUrl:
+        'https://www.pxweb.bfs.admin.ch/pxweb/en/px-x-0102010000_101/-/px-x-0102010000_101.px/',
+      seriesLabel: { en: 'Permanent resident population, persons' },
+      decimals: 0,
+      series: [
+        { period: '2014', value: 8237666 },
+        { period: '2015', value: 8327126 },
+        { period: '2016', value: 8419550 },
+        { period: '2017', value: 8484130 },
+        { period: '2018', value: 8544527 },
+        { period: '2019', value: 8606033 },
+        { period: '2020', value: 8670300 },
+        { period: '2021', value: 8738791 },
+        { period: '2022', value: 8815385 },
+        { period: '2023', value: 8962258 },
+        { period: '2024', value: 9051029 },
+        { period: '2025', value: 9127125 }
+      ]
+    }
   }
 ];
 

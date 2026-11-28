@@ -340,5 +340,17 @@ export const cs: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Míra registrované nezaměstnanosti, %'
     }
+  },
+  ch: {
+    name: 'Švýcarsko',
+    office: 'Švýcarský federální statistický úřad',
+    licence: 'Volné užití, nutno uvést zdroj',
+    example: {
+      question: 'Kolik lidí žije ve Švýcarsku?',
+      answer:
+        'Švýcarsko mělo na konci roku 2025 9 127 125 obyvatel s trvalým pobytem. Na konci roku 2024 jich bylo 9 051 029.',
+      highlight: '9 127 125',
+      seriesLabel: 'Obyvatelstvo s trvalým pobytem, osoby'
+    }
   }
 };

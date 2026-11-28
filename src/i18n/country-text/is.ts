@@ -337,5 +337,17 @@ export const isl: CountryText = {
       highlight: '5,8%',
       seriesLabel: 'Skráð atvinnuleysi, %'
     }
+  },
+  ch: {
+    name: 'Sviss',
+    office: 'Hagstofa Sviss',
+    licence: 'Frjáls notkun, geta skal heimildar',
+    example: {
+      question: 'Hve margir búa í Sviss?',
+      answer:
+        'Í lok árs 2025 voru fastir íbúar í Sviss 9.127.125. Í lok árs 2024 voru þeir 9.051.029.',
+      highlight: '9.127.125',
+      seriesLabel: 'Fastir íbúar, einstaklingar'
+    }
   }
 };

@@ -342,5 +342,17 @@ export const ro: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Rata șomajului înregistrat, %'
     }
+  },
+  ch: {
+    name: 'Elveția',
+    office: 'Oficiul Federal de Statistică al Elveției',
+    licence: 'Utilizare liberă, cu indicarea sursei',
+    example: {
+      question: 'Câți oameni trăiesc în Elveția?',
+      answer:
+        'La sfârșitul anului 2025, Elveția avea 9.127.125 de rezidenți permanenți. La sfârșitul anului 2024, avea 9.051.029.',
+      highlight: '9.127.125',
+      seriesLabel: 'Populație rezidentă permanentă, persoane'
+    }
   }
 };

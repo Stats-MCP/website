@@ -344,5 +344,17 @@ export const es: CountryText = {
       highlight: '5,8 %',
       seriesLabel: 'Tasa de paro registrado, %'
     }
+  },
+  ch: {
+    name: 'Suiza',
+    office: 'Oficina Federal de Estadística de Suiza',
+    licence: 'Uso libre, citando la fuente',
+    example: {
+      question: '¿Cuántas personas viven en Suiza?',
+      answer:
+        'Suiza tenía 9.127.125 residentes permanentes a finales de 2025. A finales de 2024 eran 9.051.029.',
+      highlight: '9.127.125',
+      seriesLabel: 'Población residente permanente, personas'
+    }
   }
 };

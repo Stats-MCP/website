@@ -337,5 +337,17 @@ export const et: CountryText = {
       highlight: '5,8%',
       seriesLabel: 'Registreeritud töötuse määr, %'
     }
+  },
+  ch: {
+    name: 'Šveits',
+    office: 'Šveitsi föderaalne statistikaamet',
+    licence: 'Vaba kasutus, allikas tuleb märkida',
+    example: {
+      question: 'Kui palju inimesi elab Šveitsis?',
+      answer:
+        '2025. aasta lõpus oli Šveitsi alaline elanikkond 9 127 125 inimest. 2024. aasta lõpus oli see 9 051 029.',
+      highlight: '9 127 125',
+      seriesLabel: 'Alaline elanikkond, inimesed'
+    }
   }
 };
