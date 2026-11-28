@@ -117,7 +117,8 @@ export const pl: UiStrings = {
       {
         who: 'Badacze',
         text: 'Znajdź właściwą tabelę, jej kody i licencję.',
-        prompt: 'W której tabeli znajdę urodzenia na Islandii według wieku matki?'
+        prompt:
+          'W której tabeli znajdę urodzenia na Islandii według wieku matki?'
       }
     ]
   },
