@@ -5,7 +5,7 @@ export const de: UiStrings = {
     home: {
       title: 'StatsMCP — Amtliche Statistik für KI-Assistenten',
       description:
-        'Verbinden Sie Claude, ChatGPT, Cursor und andere KI-Assistenten über einen MCP-Endpunkt mit nationalen Statistikämtern und Eurostat. Kostenlos, nur Lesezugriff, Open Source. Jede Antwort nennt die Quelle.'
+        'Verbinden Sie Claude, ChatGPT und Cursor über einen kostenlosen MCP-Endpunkt mit nationalen Statistikämtern und Eurostat. Jede Antwort nennt die Quelle.'
     },
     privacy: {
       title: 'Datenschutz — StatsMCP',
@@ -15,7 +15,7 @@ export const de: UiStrings = {
     countries: {
       title: 'Mit einem Statistikamt verbinden — StatsMCP',
       description:
-        'MCP-Endpunkt, Datensprachen, Anzahl der Tabellen und Lizenz jedes Statistikamts in StatsMCP. Kopieren Sie einen Endpunkt oder verbinden Sie alle Ämter auf einmal.'
+        'MCP-Endpunkt, Datensprachen, Tabellenzahl und Lizenz jedes Statistikamts in StatsMCP. Kopieren Sie einen Endpunkt oder verbinden Sie alle Ämter auf einmal.'
     },
     licences: {
       title: 'Datenlizenzen — StatsMCP',
@@ -27,9 +27,9 @@ export const de: UiStrings = {
       description: 'Diese Seite gibt es auf StatsMCP nicht.'
     },
     countryLive: {
-      title: '{country}: Statistik für KI-Assistenten — StatsMCP',
+      title: '{country}: Statistik für KI — StatsMCP',
       description:
-        '{country}: Fragen Sie Claude, ChatGPT oder Cursor nach amtlichen Statistiken aus {database} ({office}). Kostenloser MCP-Endpunkt, Quellen in jeder Antwort.'
+        '{country}: Fragen Sie Claude, ChatGPT oder Cursor nach amtlichen Statistiken aus {database} ({office}). Kostenloser MCP-Endpunkt.'
     },
     countryPlanned: {
       title: '{country}: Statistik für KI-Assistenten — StatsMCP',

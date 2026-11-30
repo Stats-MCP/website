@@ -5,7 +5,7 @@ export const et: UiStrings = {
     home: {
       title: 'StatsMCP — ametlik statistika tehisintellekti assistentidele',
       description:
-        'Ühenda Claude, ChatGPT, Cursor ja teised tehisintellekti assistendid riiklike statistikaametite ja Eurostatiga ühe MCP lõpp-punkti kaudu. Tasuta, ainult lugemiseks ja avatud lähtekoodiga. Iga vastus viitab allikale.'
+        'Ühenda Claude, ChatGPT ja Cursor riiklike statistikaametite ja Eurostatiga ühe tasuta MCP lõpp-punkti kaudu. Iga vastus viitab allikale.'
     },
     privacy: {
       title: 'Privaatsus — StatsMCP',
@@ -27,9 +27,9 @@ export const et: UiStrings = {
       description: 'Seda lehte StatsMCP-s ei ole.'
     },
     countryLive: {
-      title: '{country}: statistika tehisintellekti assistentidele — StatsMCP',
+      title: '{country}: statistika tehisintellektile — StatsMCP',
       description:
-        "Ametlik statistika ({country}) andmebaasist {database} ({office}) Claude'ile, ChatGPT-le ja Cursorile. Tasuta MCP lõpp-punkt, allikas igas vastuses."
+        "Ametlik statistika ({country}) andmebaasist {database} ({office}) Claude'ile, ChatGPT-le ja Cursorile. Tasuta MCP lõpp-punkt."
     },
     countryPlanned: {
       title: '{country}: statistika tehisintellekti assistentidele — StatsMCP',

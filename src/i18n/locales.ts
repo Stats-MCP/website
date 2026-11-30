@@ -42,7 +42,15 @@ export const reviewedLocales: readonly Locale[] = [
   'cs',
   'lt',
   'pl',
-  'it'
+  'it',
+  'fi',
+  'is',
+  'fo',
+  'et',
+  'hr',
+  'nl',
+  'de',
+  'fr'
 ];
 
 /** BCP 47 tags for hreflang and og:locale. */

@@ -5,7 +5,7 @@ export const fi: UiStrings = {
     home: {
       title: 'StatsMCP — Virallinen tilastotieto tekoälyavustajille',
       description:
-        'Yhdistä Claude, ChatGPT, Cursor ja muut tekoälyavustajat kansallisiin tilastovirastoihin ja Eurostatiin yhdellä MCP-päätepisteellä. Maksuton, vain luku ja avoin lähdekoodi. Jokainen vastaus kertoo lähteen.'
+        'Yhdistä Claude, ChatGPT ja Cursor kansallisiin tilastovirastoihin ja Eurostatiin yhdellä maksuttomalla MCP-päätepisteellä. Jokainen vastaus kertoo lähteen.'
     },
     privacy: {
       title: 'Tietosuoja — StatsMCP',
@@ -27,9 +27,9 @@ export const fi: UiStrings = {
       description: 'Tätä sivua ei ole StatsMCP:ssä.'
     },
     countryLive: {
-      title: '{country}: tilastot tekoälyavustajille — StatsMCP',
+      title: '{country}: tilastot tekoälylle — StatsMCP',
       description:
-        '{country}: kysy Claudelta, ChatGPT:ltä tai Cursorilta virallisia tilastoja tietokannasta {database} ({office}). Maksuton MCP-päätepiste, lähde jokaisessa vastauksessa.'
+        '{country}: kysy Claudelta, ChatGPT:ltä tai Cursorilta tilastoja lähteestä {database} ({office}). Maksuton MCP-päätepiste.'
     },
     countryPlanned: {
       title: '{country}: tilastot tekoälyavustajille — StatsMCP',

@@ -5,7 +5,7 @@ export const isl: UiStrings = {
     home: {
       title: 'StatsMCP — Opinberar hagtölur fyrir gervigreindaraðstoðarmenn',
       description:
-        'Tengdu Claude, ChatGPT, Cursor og aðra gervigreindaraðstoðarmenn við hagstofur ríkja og Eurostat með einum MCP-endapunkti. Ókeypis, aðeins lestur og opinn hugbúnaður. Hvert svar vísar í heimildina.'
+        'Tengdu Claude, ChatGPT og Cursor við hagstofur ríkja og Eurostat með einum ókeypis MCP-endapunkti. Hvert svar vísar í heimildina.'
     },
     privacy: {
       title: 'Persónuvernd — StatsMCP',
@@ -27,9 +27,9 @@ export const isl: UiStrings = {
       description: 'Þessi síða er ekki til á StatsMCP.'
     },
     countryLive: {
-      title: '{country}: hagtölur fyrir gervigreindaraðstoðarmenn — StatsMCP',
+      title: '{country}: hagtölur fyrir gervigreind — StatsMCP',
       description:
-        '{country}: spurðu Claude, ChatGPT eða Cursor um opinberar hagtölur úr {database} ({office}). Ókeypis MCP-endapunktur, heimild í hverju svari.'
+        '{country}: spurðu Claude, ChatGPT eða Cursor um hagtölur úr {database} ({office}). Ókeypis MCP-endapunktur, heimild í hverju svari.'
     },
     countryPlanned: {
       title: '{country}: hagtölur fyrir gervigreindaraðstoðarmenn — StatsMCP',

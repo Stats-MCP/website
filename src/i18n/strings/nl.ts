@@ -5,7 +5,7 @@ export const nl: UiStrings = {
     home: {
       title: 'StatsMCP — Officiële statistiek voor AI-assistenten',
       description:
-        'Verbind Claude, ChatGPT, Cursor en andere AI-assistenten met nationale statistische bureaus en Eurostat via één MCP-endpoint. Gratis, alleen-lezen en open source. Elk antwoord noemt de bron.'
+        'Verbind Claude, ChatGPT en Cursor met nationale statistische bureaus en Eurostat via één gratis MCP-endpoint. Elk antwoord noemt de bron.'
     },
     privacy: {
       title: 'Privacy — StatsMCP',
@@ -15,7 +15,7 @@ export const nl: UiStrings = {
     countries: {
       title: 'Verbinden met één statistisch bureau — StatsMCP',
       description:
-        'Het MCP-endpoint, de datatalen, het aantal tabellen en de licentie van elk statistisch bureau in StatsMCP. Kopieer één endpoint of verbind alle bureaus tegelijk.'
+        'Het MCP-endpoint, de datatalen, het aantal tabellen en de licentie van elk statistisch bureau in StatsMCP. Kopieer één endpoint of verbind alle bureaus.'
     },
     licences: {
       title: 'Datalicenties — StatsMCP',
@@ -27,9 +27,9 @@ export const nl: UiStrings = {
       description: 'Deze pagina bestaat niet op StatsMCP.'
     },
     countryLive: {
-      title: '{country}: statistiek voor AI-assistenten — StatsMCP',
+      title: '{country}: statistiek voor AI — StatsMCP',
       description:
-        '{country}: vraag Claude, ChatGPT of Cursor naar de officiële statistiek uit {database} ({office}). Gratis MCP-endpoint, bronnen in elk antwoord.'
+        '{country}: vraag Claude, ChatGPT of Cursor naar officiële statistiek uit {database} ({office}). Gratis MCP-endpoint met bronnen.'
     },
     countryPlanned: {
       title: '{country}: statistiek voor AI-assistenten — StatsMCP',

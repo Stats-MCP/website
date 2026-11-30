@@ -5,7 +5,7 @@ export const fo: UiStrings = {
     home: {
       title: 'StatsMCP — Almenn hagtøl til vitlíkishjálparar',
       description:
-        'Knýt Claude, ChatGPT, Cursor og aðrar vitlíkishjálparar at hagstovum landanna og Eurostat við einum MCP-endapunkti. Ókeypis, bert til lesingar og opin keldukota. Hvørt svar greiðir frá keldu.'
+        'Knýt Claude, ChatGPT og Cursor at hagstovum landanna og Eurostat við einum ókeypis MCP-endapunkti. Hvørt svar greiðir frá keldu.'
     },
     privacy: {
       title: 'Privatlív — StatsMCP',

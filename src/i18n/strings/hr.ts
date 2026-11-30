@@ -5,7 +5,7 @@ export const hr: UiStrings = {
     home: {
       title: 'StatsMCP — Službena statistika za AI asistente',
       description:
-        'Povežite Claude, ChatGPT, Cursor i druge AI asistente s nacionalnim statističkim uredima i Eurostatom jednom MCP krajnjom točkom. Besplatno, samo za čitanje i otvorenog koda. Svaki odgovor navodi izvor.'
+        'Povežite Claude, ChatGPT i Cursor s nacionalnim statističkim uredima i Eurostatom jednom besplatnom MCP krajnjom točkom. Svaki odgovor navodi izvor.'
     },
     privacy: {
       title: 'Privatnost — StatsMCP',
@@ -15,7 +15,7 @@ export const hr: UiStrings = {
     countries: {
       title: 'Povežite se s jednim statističkim uredom — StatsMCP',
       description:
-        'MCP krajnja točka, jezici podataka, broj tablica i licencija svakog statističkog ureda u StatsMCP-u. Kopirajte jednu krajnju točku ili odjednom povežite sve urede.'
+        'MCP krajnja točka, jezici podataka, broj tablica i licencija svakog statističkog ureda u StatsMCP-u. Kopirajte jednu krajnju točku ili povežite sve urede.'
     },
     licences: {
       title: 'Licencije za podatke — StatsMCP',
@@ -29,7 +29,7 @@ export const hr: UiStrings = {
     countryLive: {
       title: '{country}: statistika za AI asistente — StatsMCP',
       description:
-        'Službena statistika ({country}) iz baze {database} ({office}) za Claude, ChatGPT i Cursor. Besplatna MCP krajnja točka, izvor u svakom odgovoru.'
+        'Službena statistika ({country}) iz baze {database} ({office}) za Claude, ChatGPT i Cursor. Besplatna MCP krajnja točka s izvorima.'
     },
     countryPlanned: {
       title: '{country}: statistika za AI asistente — StatsMCP',

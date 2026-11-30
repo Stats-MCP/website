@@ -5,7 +5,7 @@ export const fr: UiStrings = {
     home: {
       title: 'StatsMCP — Statistiques officielles pour les assistants IA',
       description:
-        'Connectez Claude, ChatGPT, Cursor et d’autres assistants IA aux offices statistiques nationaux et à Eurostat avec un seul point d’accès MCP. Gratuit, en lecture seule et open source. Chaque réponse cite sa source.'
+        'Connectez Claude, ChatGPT et Cursor aux offices statistiques nationaux et à Eurostat avec un point d’accès MCP gratuit. Chaque réponse cite sa source.'
     },
     privacy: {
       title: 'Confidentialité — StatsMCP',
@@ -15,21 +15,21 @@ export const fr: UiStrings = {
     countries: {
       title: 'Se connecter à un seul office statistique — StatsMCP',
       description:
-        'Le point d’accès MCP, les langues des données, le nombre de tableaux et la licence de chaque office statistique de StatsMCP. Copiez un point d’accès ou connectez tous les offices à la fois.'
+        'Point d’accès MCP, langues des données, nombre de tableaux et licence de chaque office statistique de StatsMCP. Copiez un point d’accès ou connectez-les tous.'
     },
     licences: {
       title: 'Licences des données — StatsMCP',
       description:
-        'La licence des données et les règles d’attribution de chaque office statistique de StatsMCP, avec des liens vers les conditions officielles de réutilisation de chaque pays.'
+        'La licence des données et les règles d’attribution de chaque office statistique de StatsMCP, avec les conditions officielles de réutilisation par pays.'
     },
     notFound: {
       title: 'Page introuvable — StatsMCP',
       description: 'Cette page n’existe pas sur StatsMCP.'
     },
     countryLive: {
-      title: '{country} : statistiques pour les assistants IA — StatsMCP',
+      title: '{country} : statistiques pour l’IA — StatsMCP',
       description:
-        '{country} : interrogez Claude, ChatGPT ou Cursor sur les statistiques officielles de {database} ({office}). Point d’accès MCP gratuit, sources dans chaque réponse.'
+        '{country} : interrogez Claude, ChatGPT ou Cursor sur les statistiques officielles de {database} ({office}). Point d’accès MCP gratuit.'
     },
     countryPlanned: {
       title: '{country} : statistiques pour les assistants IA — StatsMCP',
